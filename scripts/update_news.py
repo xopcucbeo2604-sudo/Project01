@@ -19,14 +19,18 @@ NEWS = ROOT / "data" / "news.json"
 VN = timezone(timedelta(hours=7))
 KEEP_DAYS, KEEP_MAX = 180, 600
 
-# Tin phải nhắc tới một dự án hoặc khu đô thị thì mới lấy.
-RELEVANT = re.compile(
-    r"khu đô thị|đô thị mới|đại đô thị|siêu đô thị|khu dân cư|khu nhà ở|nhà ở thương mại|nhà ở xã hội|"
-    r"dự án (?:nhà ở|căn hộ|chung cư|bất động sản|đô thị)|phân khu|căn hộ|chung cư|biệt thự|nhà phố|shophouse|"
-    r"trung tâm thương mại|vinhomes|vingroup|sun group|masterise|novaland|nam long|ecopark|sunshine|geleximco|"
-    r"gamuda|capitaland|khang điền|phú mỹ hưng", re.I)
-# Tin đời sống, tranh chấp, trang trí nhà thường không phải tin dự án.
-SKIP = re.compile(r"phần mộ|thua kiện|nội thất|trang trí|phong thủy|thay áo|cải tạo căn|ly hôn|thừa kế", re.I)
+# Tiêu đề nhắc thẳng tới dự án, khu đô thị hoặc chủ đầu tư thì lấy.
+PROJECT = re.compile(
+    r"khu đô thị|\bkđt\b|đô thị mới|đại đô thị|siêu đô thị|đô thị biển|khu dân cư|khu nhà ở|khu nhà phố|dự án|phân khu|"
+    r"nhà ở thương mại|trung tâm thương mại|\d ?ha\b|tòa tháp|\bcity\b|\bpark\b|residence|plaza|"
+    r"vinhomes|sun group|masterise|novaland|nam long|ecopark|sunshine|geleximco|gamuda|capitaland|khang điền|phú mỹ hưng",
+    re.I)
+# Từ chung chung thì chỉ lấy khi tiêu đề có thêm dấu hiệu giai đoạn (mở bán, khởi công...).
+GENERIC = re.compile(r"căn hộ|chung cư|biệt thự|nhà phố|nhà ở xã hội|\bnoxh\b|căn nhà xã hội|shophouse", re.I)
+# Tin đời sống, tranh chấp, trang trí nhà, tài chính doanh nghiệp thường không phải tin dự án.
+SKIP = re.compile(
+    r"phần mộ|thua kiện|chữ ký|nội thất|trang trí|phong thủy|đường cong|cải tạo căn|ly hôn|thừa kế|nước 'bẩn'|vốn hóa|"
+    r"lợi nhuận|thủy điện|mỏ sắt|cao tốc|quốc lộ|metro|sân bay|giáng sinh|bãi đỗ xe|tri ân|nên mua|người trẻ|môi giới|quan điểm|tồn kho|\d+ ?m2 (?:dành|được|có)", re.I)
 # Thứ tự có ý nghĩa: nhóm khớp trước được chọn.
 STAGES = [
     ("mo-ban", r"mở bán|ra mắt|ra hàng|bảng giá|nhận hồ sơ|công bố .*căn hộ|giới thiệu|bán hàng|đủ điều kiện bán|booking"),
@@ -56,9 +60,17 @@ def first(rules, *texts):
     """Ưu tiên tiêu đề, không khớp mới xét tới trích đoạn."""
     for t in texts:
         for key, pat in rules:
-            if re.search(pat, t, re.I):
+            if re.search(rf"(?<!\w)(?:{pat})(?!\w)", t, re.I):
                 return key
     return None
+
+
+def parse_date(s):
+    try:
+        d = parsedate_to_datetime(s)
+    except (TypeError, ValueError):
+        d = datetime.strptime(s, "%m/%d/%Y %I:%M:%S %p")  # kiểu của Tuổi Trẻ, giờ Việt Nam
+    return d if d.tzinfo else d.replace(tzinfo=VN)
 
 
 def parse(xml, source, now):
@@ -68,11 +80,10 @@ def parse(xml, source, now):
         desc = clean(it.findtext("description"))
         if not title or not link.startswith(("http://", "https://")):
             continue
-        if not RELEVANT.search(title + " " + desc) or SKIP.search(title):
+        if SKIP.search(title) or not (PROJECT.search(title) or GENERIC.search(title) and first(STAGES, title)):
             continue
         try:
-            d = parsedate_to_datetime(it.findtext("pubDate"))
-            d = d if d.tzinfo else d.replace(tzinfo=VN)
+            d = parse_date((it.findtext("pubDate") or "").strip())
         except (TypeError, ValueError):
             continue  # không rõ ngày đăng thì bỏ, không tự đoán
         out.append({
