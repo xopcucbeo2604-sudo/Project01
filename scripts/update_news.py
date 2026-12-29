@@ -56,6 +56,16 @@ def shorten(s, n=170):
     return s if len(s) <= n else s[:n].rsplit(" ", 1)[0].rstrip(",.;:") + "…"
 
 
+def image(it):
+    """Ảnh đại diện mà báo gửi kèm trong RSS, chỉ lưu đường dẫn."""
+    enc = it.find("enclosure")
+    url = enc.get("url") if enc is not None else None
+    if not url:
+        m = re.search(r'<img[^>]+src="([^"]+)"', it.findtext("description") or "")
+        url = html.unescape(m[1]) if m else None
+    return url if url and url.startswith("https://") else None
+
+
 def first(rules, *texts):
     """Ưu tiên tiêu đề, không khớp mới xét tới trích đoạn."""
     for t in texts:
@@ -91,6 +101,7 @@ def parse(xml, source, now):
             "date": min(d, now).astimezone(VN).isoformat(timespec="seconds"),
             "stage": first(STAGES, title, desc) or "thi-truong",
             "region": first(REGIONS, title, desc), "summary": shorten(desc),
+            **({"image": img} if (img := image(it)) else {}),
         })
     return out
 
@@ -98,6 +109,9 @@ def parse(xml, source, now):
 def merge(old, new, now):
     by = {i["url"].split("?")[0]: i for i in new}
     by.update({i["url"].split("?")[0]: i for i in old})  # bản đã có, nhất là tin biên tập tay, được giữ
+    for i in new:  # tin cũ chưa có ảnh thì bổ sung
+        if i.get("image"):
+            by[i["url"].split("?")[0]].setdefault("image", i["image"])
     cut = now - timedelta(days=KEEP_DAYS)
     items = [i for i in by.values() if i.get("curated") or datetime.fromisoformat(i["date"]) >= cut]
     return sorted(items, key=lambda i: datetime.fromisoformat(i["date"]), reverse=True)[:KEEP_MAX]

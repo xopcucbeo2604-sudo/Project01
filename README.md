@@ -1,10 +1,15 @@
 # Bản đồ đô thị mới
 
-Website nghiên cứu thị trường khu đô thị mới, gồm ba cửa sổ:
+Website nghiên cứu thị trường khu đô thị mới và chung cư:
 
-1. **Tin dự án**: tin khởi công, xây dựng, mở bán lấy từ RSS các báo, hai lần mỗi ngày.
-2. **So sánh trong nước**: chọn dự án gốc hoặc nhập dự án của mình, xem đối thủ theo concept, phân khúc giá, khu vực và diện tích cho thuê.
-3. **So sánh thế giới**: đặt dự án Việt Nam cạnh sáu đô thị quốc tế.
+1. **Tổng quan**: chỉ số thị trường, biểu đồ giá và quy mô, tin mới nhất.
+2. **Tin dự án**: tin khởi công, xây dựng, mở bán lấy từ RSS các báo, hai lần mỗi ngày.
+3. **Khu đô thị**: danh mục có ảnh và bộ lọc, mỗi khu có hồ sơ riêng (`#du-an/<id>`).
+4. **Chung cư**: từng tòa hoặc phân khu trong khu đô thị, bảng sắp xếp được, so sánh tối đa 4 dự án (`#can-ho/<id>`).
+5. **So sánh**: chọn dự án gốc hoặc nhập dự án của mình, xem đối thủ theo concept, phân khúc giá, khu vực và diện tích cho thuê.
+6. **Thế giới**: đặt dự án Việt Nam cạnh sáu đô thị quốc tế.
+
+Ô tìm kiếm ở đầu trang tìm trong tất cả các mục, không cần gõ dấu.
 
 ## Chạy trên máy
 
@@ -22,10 +27,15 @@ Vào **Settings → Pages → Source**, chọn **GitHub Actions**. Sau đó mỗ
 
 | Việc | File |
 | --- | --- |
-| Dự án trong nước, tỷ giá | `data/projects.json` |
+| Khu đô thị, chỉ số thị trường, tỷ giá | `data/projects.json` |
+| Chung cư (`kdt` là id khu đô thị, `null` nếu độc lập) | `data/apartments.json` |
 | Dự án thế giới | `data/world.json` |
 | Tin tức (tin có `"curated": true` không bị xóa) | `data/news.json` |
 | Nguồn báo RSS | `scripts/sources.json` |
 | Ngưỡng phân khúc giá | `SEG` trong `js/app.js` |
 
 Giá tính bằng triệu đồng/m², vốn bằng tỷ đồng. Để `null` khi chưa có nguồn, và luôn ghi link vào `src`.
+
+## Ảnh
+
+Mỗi dự án có trường `img` gồm `url`, `credit`, `link` (trang gốc) và `cap` (chú thích). Ảnh trong nước hiển thị trực tiếp từ bài báo và luôn ghi nguồn, không sao chép về kho. Khi có ảnh chính thức từ chủ đầu tư, bỏ file vào `img/` rồi đổi `url` thành `img/ten-file.jpg`. Ảnh dự án quốc tế trong `img/` theo giấy phép Creative Commons ghi ở `data/world.json`.

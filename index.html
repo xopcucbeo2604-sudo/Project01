@@ -4,103 +4,143 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bản đồ đô thị mới</title>
-<meta name="claude:search" content="Website nghiên cứu thị trường khu đô thị mới tại Việt Nam với ba cửa sổ: tin dự án hằng ngày, so sánh dự án trong nước và so sánh với đô thị thế giới. Người dùng lọc tin, chọn dự án gốc, xem các lựa chọn tương đồng theo concept, giá, khu vực và diện tích cho thuê. Giao diện vàng đỏ theo màu bản đồ quy hoạch, có hình minh họa concept.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23ffd23f' d='M0 0h16v16H0z'/%3E%3Cpath fill='%23c4261d' d='M3 6h4v8H3zM9 2h4v12H9z'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap">
+<meta name="description" content="Nghiên cứu thị trường khu đô thị mới và chung cư tại Việt Nam: tin dự án hằng ngày, giá, quy mô, so sánh trong nước và quốc tế.">
+<meta name="claude:search" content="Website nghiên cứu thị trường khu đô thị mới và chung cư tại Việt Nam: trang tổng quan, tin dự án hằng ngày, danh mục khu đô thị có ảnh, bảng chung cư theo từng khu, so sánh dự án trong nước và so sánh với đô thị thế giới. Có ô tìm kiếm chung và hồ sơ riêng cho từng dự án.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%230a5b4f' d='M0 0h16v16H0z'/%3E%3Cpath fill='%23fff' d='M3 7h4v6H3zM9 3h4v10H9z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="#tin-tuc">Bản đồ đô thị mới</a>
-    <nav aria-label="Ba cửa sổ">
-      <a href="#tin-tuc">Tin dự án</a>
-      <a href="#so-sanh">So sánh trong nước</a>
-      <a href="#the-gioi">So sánh thế giới</a>
-    </nav>
+    <a class="brand" href="#tong-quan">Bản đồ đô thị mới</a>
+    <div class="search" role="search">
+      <input id="q" type="search" autocomplete="off" placeholder="Tìm dự án, chung cư, chủ đầu tư, tin tức" aria-label="Tìm trên toàn website" role="combobox" aria-expanded="false" aria-controls="qres">
+      <div id="qres" role="listbox" hidden></div>
+    </div>
   </div>
+  <nav class="wrap" aria-label="Các cửa sổ">
+    <a href="#tong-quan">Tổng quan</a>
+    <a href="#tin-tuc">Tin dự án</a>
+    <a href="#khu-do-thi">Khu đô thị</a>
+    <a href="#chung-cu">Chung cư</a>
+    <a href="#so-sanh">So sánh</a>
+    <a href="#the-gioi">Thế giới</a>
+  </nav>
 </header>
-<main>
+<main class="wrap">
 
-<section id="v-tin-tuc" class="view">
-  <div class="hero">
-    <div class="wrap">
-      <h1>Khu đô thị mới đang đi tới đâu?</h1>
-      <p id="newsMeta"></p>
+<section id="v-tong-quan">
+  <h1>Tổng quan thị trường</h1>
+  <p class="lead" id="ovLead"></p>
+  <div id="kpi" class="kpi"></div>
+  <p class="note" id="kpiNote"></p>
+  <div class="two">
+    <div>
+      <h2>Giá căn hộ theo khu đô thị</h2>
+      <p class="note">Triệu đồng/m², từ mức thấp nhất tới cao nhất đang rao hoặc được báo đăng.</p>
+      <div class="legend" id="lgA"></div>
+      <div id="ovPrice"></div>
     </div>
-    <div id="skyline" aria-hidden="true"></div>
-  </div>
-  <div class="wrap body">
-    <div class="filters">
-      <div class="chips" id="stageChips" role="group" aria-label="Giai đoạn"></div>
-      <label>Khu vực <select id="newsRegion"></select></label>
-      <label>Tìm tin <input id="newsQ" type="search" placeholder="Tên dự án, chủ đầu tư"></label>
+    <div>
+      <h2>Quy mô và giá căn hộ</h2>
+      <p class="note">Mỗi chấm là một khu đô thị, đặt ở giữa khoảng giá. Bấm vào chấm để xem hồ sơ.</p>
+      <div class="legend" id="lgB"></div>
+      <div id="ovScatter" class="chart"></div>
     </div>
-    <div id="newsList"></div>
   </div>
+  <div class="sec"><h2>Tin mới nhất</h2><a href="#tin-tuc">Xem tất cả tin</a></div>
+  <div id="ovNews" class="news"></div>
+  <div class="sec"><h2>Khu đô thị quy mô lớn nhất</h2><a href="#khu-do-thi">Xem danh mục</a></div>
+  <div id="ovBig" class="cards"></div>
 </section>
 
-<section id="v-so-sanh" class="view" hidden>
-  <div class="wrap body">
-    <h1>So sánh dự án trong nước</h1>
-    <p class="lead">Chọn một dự án làm gốc, hoặc nhập dự án của bạn. Trang sẽ gợi ý bốn nhóm đối thủ theo bốn tiêu chí.</p>
-    <div class="filters">
-      <label>Dự án gốc <select id="base"></select></label>
-    </div>
-    <form id="mine" class="mine" hidden>
-      <label>Tên dự án <input id="m-name" maxlength="60"></label>
-      <label>Concept <select id="m-concept"></select></label>
-      <label>Khu vực <select id="m-region"><option>Bắc</option><option>Trung</option><option>Nam</option></select></label>
-      <label>Quy mô (ha) <input id="m-ha" type="number" min="0" step="any" inputmode="decimal"></label>
-      <label>Số căn <input id="m-units" type="number" min="0" inputmode="numeric"></label>
-      <label>Giá căn hộ (triệu/m²) <input id="m-apt" type="number" min="0" step="any" inputmode="decimal"></label>
-      <label>Giá thấp tầng (triệu/m²) <input id="m-low" type="number" min="0" step="any" inputmode="decimal"></label>
-      <label>Diện tích cho thuê (m²) <input id="m-gla" type="number" min="0" inputmode="numeric"></label>
-    </form>
-    <div id="options" class="options"></div>
-
-    <h2>Bảng so sánh</h2>
-    <p class="note" id="cmpHint"></p>
-    <div class="scroll" id="cmp"></div>
-
-    <h2>Mặt bằng giá</h2>
-    <div class="filters">
-      <div class="chips" id="priceType" role="group" aria-label="Loại sản phẩm"></div>
-    </div>
-    <div id="prices" class="ranges"></div>
-
-    <h2>Thư viện dự án theo concept</h2>
-    <div class="filters">
-      <label>Concept <select id="f-concept"></select></label>
-      <label>Phân khúc giá <select id="f-seg"></select></label>
-      <label>Khu vực <select id="f-region"></select></label>
-      <label>Diện tích cho thuê <select id="f-gla"></select></label>
-    </div>
-    <div id="lib" class="cards"></div>
-    <p class="note">Hình là minh họa cho concept, không phải mặt bằng hay phối cảnh thật. Ảnh chính thức xem ở link nguồn của từng dự án.</p>
+<section id="v-tin-tuc" hidden>
+  <h1>Tin dự án</h1>
+  <p class="lead" id="newsMeta"></p>
+  <div class="filters">
+    <div class="chips" id="stageChips" role="group" aria-label="Giai đoạn"></div>
+    <label>Khu vực <select id="newsRegion"></select></label>
+    <label>Lọc tin <input id="newsQ" type="search" placeholder="Tên dự án, chủ đầu tư"></label>
   </div>
+  <div id="newsList"></div>
 </section>
 
-<section id="v-the-gioi" class="view" hidden>
-  <div class="wrap body">
-    <h1>So sánh với thế giới</h1>
-    <p class="lead">Đặt một dự án Việt Nam cạnh sáu đô thị quốc tế. Dự án cùng concept được xếp lên đầu.</p>
-    <div class="filters"><label>Dự án Việt Nam <select id="wbase"></select></label></div>
-    <div id="wcharts" class="wcharts"></div>
-    <p class="note" id="fxNote"></p>
-    <h2>Bài học từng dự án</h2>
-    <div id="wcards" class="cards wide"></div>
+<section id="v-khu-do-thi" hidden>
+  <h1>Danh mục khu đô thị</h1>
+  <p class="lead" id="libMeta"></p>
+  <div class="filters">
+    <label>Concept <select id="f-concept"></select></label>
+    <label>Phân khúc giá <select id="f-seg"></select></label>
+    <label>Khu vực <select id="f-region"></select></label>
+    <label>Diện tích cho thuê <select id="f-gla"></select></label>
+    <label>Xếp theo <select id="f-sort"></select></label>
   </div>
+  <div id="lib" class="cards"></div>
 </section>
+
+<section id="v-chung-cu" hidden>
+  <h1>Chung cư</h1>
+  <p class="lead" id="aptMeta"></p>
+  <div class="filters">
+    <label>Khu đô thị <select id="a-kdt"></select></label>
+    <label>Chủ đầu tư <select id="a-dev"></select></label>
+    <label>Phân khúc giá <select id="a-seg"></select></label>
+    <label>Tình trạng <select id="a-st"></select></label>
+  </div>
+  <div id="aKdt"></div>
+  <h2>Khoảng giá từng dự án</h2>
+  <p class="note" id="aPriceNote"></p>
+  <div id="aPrice"></div>
+  <h2>Bảng dữ liệu</h2>
+  <p class="note">Bấm tên cột để sắp xếp. Đánh dấu tối đa 4 dự án để so sánh bên dưới.</p>
+  <div class="scroll" id="aTable"></div>
+  <h2 id="aCmpH">So sánh chung cư đã chọn</h2>
+  <div class="scroll" id="aCmp"></div>
+</section>
+
+<section id="v-so-sanh" hidden>
+  <h1>So sánh khu đô thị</h1>
+  <p class="lead">Chọn một dự án làm gốc, hoặc nhập dự án của bạn. Trang gợi ý bốn nhóm đối thủ theo bốn tiêu chí.</p>
+  <div class="filters"><label>Dự án gốc <select id="base"></select></label></div>
+  <form id="mine" class="mine" hidden>
+    <label>Tên dự án <input id="m-name" maxlength="60"></label>
+    <label>Concept <select id="m-concept"></select></label>
+    <label>Khu vực <select id="m-region"><option>Bắc</option><option>Trung</option><option>Nam</option></select></label>
+    <label>Quy mô (ha) <input id="m-ha" type="number" min="0" step="any" inputmode="decimal"></label>
+    <label>Số căn <input id="m-units" type="number" min="0" inputmode="numeric"></label>
+    <label>Giá căn hộ (triệu/m²) <input id="m-apt" type="number" min="0" step="any" inputmode="decimal"></label>
+    <label>Giá thấp tầng (triệu/m²) <input id="m-low" type="number" min="0" step="any" inputmode="decimal"></label>
+    <label>Diện tích cho thuê (m²) <input id="m-gla" type="number" min="0" inputmode="numeric"></label>
+  </form>
+  <div id="options" class="options"></div>
+  <h2>Bảng so sánh</h2>
+  <p class="note" id="cmpHint"></p>
+  <div class="scroll" id="cmp"></div>
+  <h2>Mặt bằng giá</h2>
+  <div class="filters"><div class="chips" id="priceType" role="group" aria-label="Loại sản phẩm"></div></div>
+  <div id="prices"></div>
+</section>
+
+<section id="v-the-gioi" hidden>
+  <h1>So sánh với thế giới</h1>
+  <p class="lead">Đặt một dự án Việt Nam cạnh sáu đô thị quốc tế. Dự án cùng concept được xếp lên đầu.</p>
+  <div class="filters"><label>Dự án Việt Nam <select id="wbase"></select></label></div>
+  <div id="wcharts" class="wcharts"></div>
+  <p class="note" id="fxNote"></p>
+  <h2>Bài học từng dự án</h2>
+  <div id="wcards" class="cards wide"></div>
+</section>
+
+<section id="v-ho-so" hidden></section>
 </main>
 
 <footer><div class="wrap">
   <p id="dataMeta"></p>
   <p>Giá phần lớn là giá rao bán hoặc giá báo chí đăng, không phải giá giao dịch. Ô ghi “Chưa có” nghĩa là chưa tìm được nguồn, không phải bằng 0.</p>
+  <p>Ảnh dự án trong nước được hiển thị trực tiếp từ bài báo ghi dưới ảnh, bản quyền thuộc báo và tác giả. Ảnh dự án quốc tế lấy từ Wikimedia Commons theo giấy phép Creative Commons.</p>
 </div></footer>
-
-<dialog id="dlg" aria-labelledby="dlgT"><div id="dlgBody"></div></dialog>
-<script src="js/scenes.js"></script>
+<div id="tip" hidden></div>
 <script src="js/app.js"></script>
 </body>
 </html>
