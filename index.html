@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bản đồ đô thị mới</title>
 <meta name="description" content="Nghiên cứu thị trường khu đô thị mới và chung cư tại Việt Nam: tin dự án hằng ngày, giá, quy mô, so sánh trong nước và quốc tế.">
-<meta name="claude:search" content="Website nghiên cứu thị trường khu đô thị mới và chung cư tại Việt Nam: trang tổng quan, tin dự án hằng ngày, danh mục khu đô thị có ảnh, bảng chung cư theo từng khu, so sánh dự án trong nước và so sánh với đô thị thế giới. Có ô tìm kiếm chung và hồ sơ riêng cho từng dự án.">
+<meta name="claude:search" content="Website nghiên cứu thị trường khu đô thị mới và chung cư tại Việt Nam: trang tổng quan, tin dự án hằng ngày, danh mục khu đô thị có ảnh, bảng chung cư theo từng khu, so sánh loại căn hộ theo số phòng ngủ, phòng tắm, diện tích và mặt bằng, so sánh dự án trong nước và so sánh với đô thị thế giới. Có ô tìm kiếm chung và hồ sơ riêng cho từng dự án.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%230a5b4f' d='M0 0h16v16H0z'/%3E%3Cpath fill='%23fff' d='M3 7h4v6H3zM9 3h4v10H9z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="css/style.css">
@@ -24,6 +24,7 @@
     <a href="#tin-tuc">Tin dự án</a>
     <a href="#khu-do-thi">Khu đô thị</a>
     <a href="#chung-cu">Chung cư</a>
+    <a href="#loai-can">Loại căn hộ</a>
     <a href="#so-sanh">So sánh</a>
     <a href="#the-gioi">Thế giới</a>
   </nav>
@@ -97,6 +98,31 @@
   <div class="scroll" id="aTable"></div>
   <h2 id="aCmpH">So sánh chung cư đã chọn</h2>
   <div class="scroll" id="aCmp"></div>
+  <p><a href="#loai-can">So sánh mặt bằng, số phòng ngủ và phòng tắm từng loại căn</a></p>
+</section>
+
+<section id="v-loai-can" hidden>
+  <h1>Loại căn hộ và mặt bằng</h1>
+  <p class="lead" id="uMeta"></p>
+  <div class="filters"><div class="chips" id="uType" role="group" aria-label="Loại căn"></div></div>
+  <div class="filters">
+    <label>Khu đô thị <select id="u-kdt"></select></label>
+    <label>Số phòng tắm <select id="u-wc"></select></label>
+    <label>Bản vẽ <select id="u-plan"></select></label>
+    <label>Xếp theo <select id="u-sort"></select></label>
+  </div>
+  <h2 id="uAreaH"></h2>
+  <p class="note" id="uAreaNote"></p>
+  <div id="uArea"></div>
+  <h2>Bảng so sánh từng căn</h2>
+  <p class="note">Đánh dấu tối đa 3 dự án để đặt cạnh nhau ở cuối trang.</p>
+  <div class="scroll" id="uTable"></div>
+  <h2 id="uPlanH"></h2>
+  <p class="note">Bấm vào bản vẽ để phóng to. Bản quyền thuộc chủ đầu tư hoặc trang ghi dưới ảnh.</p>
+  <div id="uPlans" class="cards plans"></div>
+  <h2>Đặt cạnh nhau tất cả loại căn</h2>
+  <div class="scroll" id="uCmp"></div>
+  <p class="note">Số phòng tắm lấy từ bản vẽ, nguồn công bố hoặc tin rao, ghi rõ trong bảng. Giá một căn là giá rao, dòng có chữ “ước tính” là diện tích nhân với giá mỗi m² của dự án. Diện tích các nguồn có thể đo khác nhau (thông thủy hoặc tim tường), nên chênh vài m² là bình thường.</p>
 </section>
 
 <section id="v-so-sanh" hidden>
@@ -141,6 +167,7 @@
   <p>Ảnh dự án trong nước được hiển thị trực tiếp từ bài báo ghi dưới ảnh, bản quyền thuộc báo và tác giả. Ảnh dự án quốc tế lấy từ Wikimedia Commons theo giấy phép Creative Commons.</p>
 </div></footer>
 <div id="tip" hidden></div>
+<dialog id="zoom" aria-label="Mặt bằng phóng to"></dialog>
 <script src="js/app.js"></script>
 </body>
 </html>
