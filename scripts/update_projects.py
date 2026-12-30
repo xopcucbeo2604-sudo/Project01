@@ -46,6 +46,7 @@ REREAD, PRICE_DAYS, NEW_DAYS = 120, 180, 120           # ngày: đọc lại bà
 T0 = time.monotonic()
 state = {a[0]: {"last": -999.0, "off": False, "n": 0} for a in AIS}
 tavily = {"off": False}
+gnews = {"loi": 0}                                    # số lần liên tiếp không giải được link Google News
 UA = {"User-Agent": "Mozilla/5.0 (ban-do-do-thi-moi)"}
 # trường: (tên, nhỏ nhất, lớn nhất, độ lệch cho phép giữa các nguồn, từ khóa cho biết bài có nhắc tới)
 F = {"ha": ("tổng diện tích toàn dự án, ha", 5, 20000, .05, "quy mo|dien tich"),
@@ -139,6 +140,7 @@ def real_link(url):
     """Link Google News -> link báo gốc."""
     m = re.search(r"news\.google\.com/(?:rss/)?(?:articles|read)/([\w\-]+)", url)
     if not m: return url
+    if gnews["loi"] >= 3: return ""                     # Google đang chặn, thôi thử trong lượt này
     gid = m[1]
     try:
         raw = base64.urlsafe_b64decode(gid + "=" * (-len(gid) % 4)); mm = re.search(rb"https?://[\x21-\x7e]+", raw)
@@ -154,8 +156,8 @@ def real_link(url):
         for line in r.splitlines():
             if line.startswith("[["):
                 for it in json.loads(line):
-                    if len(it) > 2 and it[0] == "wrb.fr" and it[2]: return json.loads(it[2])[1]
-    except Exception as ex: log(f"    không giải được link Google News: {ex}")
+                    if len(it) > 2 and it[0] == "wrb.fr" and it[2]: gnews["loi"] = 0; return json.loads(it[2])[1]
+    except Exception as ex: gnews["loi"] += 1; log(f"    không giải được link Google News: {ex}")
     return ""
 
 
@@ -255,6 +257,9 @@ def merge(facts):
 
 
 # ---------------------------------------------------------------- các bước
+PART = r"\btieu khu\b|\bphan khu\b|\btrong do\b|\bgiai doan [0-9i]"      # câu trích nói về một phần dự án
+
+
 def missing(p, FS): return [k for k in FS if p.get(k) is None and not (k == "capital" and p.get("capitalText"))]
 
 
@@ -269,10 +274,15 @@ def read(p, FS, c, u, text, st, apt):
                                  no="cả khu đô thị, một tòa riêng" if apt else "một phân khu, một tòa", fields="\n".join(f'- "{k}": {v[0]}' for k, v in fields.items())), i)
         if j is None: break
         ok, who, i = True, AIS[i][0], i + 1
+        x = j.get("ha") if isinstance(j.get("ha"), dict) else {}
+        h = None if apt or not p.get("ha") else valid("ha", x.get("v"), str(x.get("q", "")), text)
+        if h and abs(h - p["ha"]) > .25 * p["ha"]:
+            log(f"    bỏ cả bài: bài ghi {h} ha, dự án rộng {p['ha']} ha, có thể là dự án khác trùng tên ({c['s'] or host(u)})"); return True
         for k, x in j.items():
             if k not in fields or not isinstance(x, dict) or x.get("v") in (None, "", []): continue
             v = valid(k, x["v"], str(x.get("q", "")), text)
             if v is None: log(f"    bỏ {k}={x['v']} ({who}: câu trích không khớp bài)"); continue
+            if not apt and k not in ("ha", "low", "apt") and re.search(PART, fold(x.get("q"))): log(f"    bỏ {k}={x['v']} ({who}: số của một phần dự án)"); continue
             f = {"v": v, "u": u, "s": c["s"] or host(u), "d": c["d"] or TODAY.isoformat(), "q": str(x["q"])[:200], "ai": who}
             if k == "units" and not apt: f["loai"] = x.get("loai") if x.get("loai") in ("thap-tang", "can-ho") else "tong"
             l = st.setdefault("facts", {}).setdefault(k, [])
@@ -305,7 +315,7 @@ def enrich(p, st, FS, apt=False):
         except Exception as ex: log(f"    không đọc được {u}: {ex}"); seen[c["u"]] = seen[u] = TODAY.isoformat(); continue
         n += 1
         if read(p, FS, c, u, text, st, apt): seen[c["u"]] = seen[u] = TODAY.isoformat(); got = True
-    if got or not ai_off(): st["tra"] = TODAY.isoformat()
+    if got or not ai_off(): st["tra"] = (TODAY - timedelta(days=0 if got else AGAIN)).isoformat()   # không đọc được bài nào -> hôm sau tra lại
 
 
 def discover(A, PJ):
