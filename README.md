@@ -34,6 +34,7 @@ Vào **Settings → Pages → Source**, chọn **GitHub Actions**. Sau đó mỗ
 | Loại căn và mặt bằng (theo id chung cư) | `data/units.json` |
 | Dự án thế giới | `data/world.json` |
 | Tin tức (tin có `"curated": true` không bị xóa) | `data/news.json` |
+| Số liệu máy tự điền và dự án mới phát hiện (không sửa tay; muốn thay số thì nhập vào `data/projects.json`) | `data/auto.json` |
 | Nguồn báo RSS | `scripts/sources.json` |
 | Ngưỡng phân khúc giá | `SEG` trong `js/app.js` |
 
