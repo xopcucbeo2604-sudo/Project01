@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Tự bổ sung số liệu dự án và phát hiện dự án mới, ghi vào data/auto.json.
+"""Tự bổ sung số liệu khu đô thị, chung cư và phát hiện dự án mới, ghi vào data/auto.json.
 
-Cần biến môi trường GEMINI_API_KEY (gói miễn phí). Không có khóa thì chỉ tính lại từ dữ liệu đã có.
+Tìm nguồn: Tavily (tìm đúng chỉ số còn thiếu; không có TAVILY_API_KEY thì dùng chế độ không cần khóa) và Google News.
+Đọc bài: nhiều AI, khai báo trong AIS bên dưới. AI nào có khóa thì dùng. AI thứ nhất đọc; nếu lỗi, hết hạn mức,
+hoặc bài có nhắc tới chỉ số còn thiếu mà AI đó không lấy ra được thì AI kế tiếp đọc lại.
+Không có khóa AI nào thì chỉ tính lại từ dữ liệu đã có.
 Nguyên tắc:
-- KHÔNG sửa data/projects.json. Số nhập tay luôn được ưu tiên, web chỉ dùng số tự động cho ô còn trống.
+- KHÔNG sửa data/projects.json, data/apartments.json. Số nhập tay luôn được ưu tiên, web chỉ dùng số tự động cho ô còn trống.
 - Mỗi số phải kèm câu trích có thật trong bài, và con số phải nằm trong câu trích đó, nếu không thì bỏ.
 - Các nguồn khớp nhau (lệch ít) -> tự điền kèm link. Các nguồn lệch nhau -> để trống, liệt kê cho người xem chọn.
 - Dự án mới chỉ vào danh sách "mới phát hiện", không tự thêm vào danh mục chính.
@@ -24,26 +27,53 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-AUTO, PROJECTS, NEWS = (ROOT / "data" / f for f in ("auto.json", "projects.json", "news.json"))
+AUTO, PROJECTS, APTS, NEWS = (ROOT / "data" / f for f in ("auto.json", "projects.json", "apartments.json", "news.json"))
 TODAY = datetime.now(timezone(timedelta(hours=7))).date()
-KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-MODELS = os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest,gemini-flash-latest").split(",")
-PER_RUN = int(os.environ.get("MAX_PROJECTS", "7"))     # số dự án tra mỗi lượt, dự án lâu chưa tra làm trước
-DOCS = int(os.environ.get("MAX_DOCS", "5"))            # số bài đọc tối đa cho mỗi dự án mỗi lượt
+KEYS = {k: os.environ.get(k, "").strip() for k in ("GEMINI_API_KEY", "MISTRAL_API_KEY", "GROQ_API_KEY", "OPENROUTER_API_KEY", "TAVILY_API_KEY")}
+# (tên, khóa, địa chỉ kiểu OpenAI hoặc "" nếu là Gemini, model, giây giãn cách, số ký tự bài tối đa). Thứ tự = thứ tự ưu tiên.
+AIS = [a for a in (
+    ("Gemini Lite", "GEMINI_API_KEY", "", "gemini-flash-lite-latest", 5, 16000),
+    ("Mistral", "MISTRAL_API_KEY", "https://api.mistral.ai/v1", "mistral-small-latest", 31, 16000),
+    ("Groq", "GROQ_API_KEY", "https://api.groq.com/openai/v1", "openai/gpt-oss-120b", 60, 9000),
+    ("OpenRouter", "OPENROUTER_API_KEY", "https://openrouter.ai/api/v1", "openrouter/free", 10, 16000),
+    ("Gemini Flash", "GEMINI_API_KEY", "", "gemini-flash-latest", 13, 16000),
+) if KEYS[a[1]]]
+PER_RUN, APT_RUN = int(os.environ.get("MAX_PROJECTS", "6")), int(os.environ.get("MAX_APARTMENTS", "5"))   # số dự án mỗi lượt
+DOCS = int(os.environ.get("MAX_DOCS", "6"))            # số bài đọc tối đa cho mỗi dự án mỗi lượt
+AGAIN = 7                                              # tra xong thì ít nhất 7 ngày sau mới tra lại dự án đó
 BUDGET = float(os.environ.get("TIME_BUDGET_MIN", "15")) * 60
 REREAD, PRICE_DAYS, NEW_DAYS = 120, 180, 120           # ngày: đọc lại bài cũ, hạn của giá, hạn của dự án mới phát hiện
-T0, state = time.monotonic(), {"model": 0, "last": 0.0, "off": not KEY}
+T0 = time.monotonic()
+state = {a[0]: {"last": -999.0, "off": False, "n": 0} for a in AIS}
+tavily = {"off": False}
 UA = {"User-Agent": "Mozilla/5.0 (ban-do-do-thi-moi)"}
-# trường: (tên, nhỏ nhất, lớn nhất, độ lệch cho phép giữa các nguồn)
-F = {"ha": ("tổng diện tích toàn dự án, ha", 5, 20000, .05), "capital": ("tổng vốn đầu tư, TỶ ĐỒNG", 100, 2e6, .05),
-     "units": ("số căn/sản phẩm", 50, 200000, .05), "population": ("quy mô dân số dự kiến, người", 500, 2e6, .05),
-     "density": ("mật độ xây dựng toàn khu, %", 3, 90, .05), "green": ("tỷ lệ cây xanh và mặt nước, %", 3, 95, .05),
-     "gla": ("diện tích sàn thương mại cho thuê, m²", 1000, 2e6, .05),
-     "apt": ("giá căn hộ, TRIỆU ĐỒNG/m², dạng [thấp, cao]", 10, 1000, .25), "low": ("giá nhà thấp tầng, TRIỆU ĐỒNG/m² đất, dạng [thấp, cao]", 10, 2000, .25)}
-PRICE = ("apt", "low")
+# trường: (tên, nhỏ nhất, lớn nhất, độ lệch cho phép giữa các nguồn, từ khóa cho biết bài có nhắc tới)
+F = {"ha": ("tổng diện tích toàn dự án, ha", 5, 20000, .05, "quy mo|dien tich"),
+     "capital": ("tổng vốn đầu tư, TỶ ĐỒNG", 100, 2e6, .05, "von dau tu|tong von|tong muc dau tu"),
+     "units": ("tổng số căn/sản phẩm", 50, 200000, .05, r"so luong|\d can\b|san pham"),
+     "population": ("quy mô dân số dự kiến, người", 500, 2e6, .05, "dan so|cu dan"),
+     "density": ("mật độ xây dựng toàn khu, %", 3, 90, .05, "mat do xay dung"),
+     "green": ("tỷ lệ cây xanh và mặt nước, %", 3, 95, .05, "cay xanh|mat nuoc"),
+     "gla": ("diện tích sàn thương mại cho thuê, m²", 1000, 2e6, .05, "san thuong mai|cho thue|trung tam thuong mai"),
+     "apt": ("giá căn hộ, TRIỆU ĐỒNG/m², dạng [thấp, cao]", 10, 1000, .25, "trieu dong m|trieu m|trieu dong 1m"),
+     "low": ("giá nhà thấp tầng (liền kề, biệt thự, shophouse), TRIỆU ĐỒNG/m² đất, dạng [thấp, cao]", 10, 2000, .25, "trieu dong m|trieu m|trieu dong 1m")}
+FA = {"units": ("số căn hộ của chính dự án/phân khu này", 20, 20000, .05, r"\d can\b|so luong|can ho"),
+      "towers": ("số tòa", 1, 100, 0, r"\d toa\b|so toa"),
+      "price": F["apt"], "size": ("diện tích căn hộ, m², dạng [nhỏ nhất, lớn nhất]", 20, 1000, .3, r"dien tich"),
+      "handover": ("thời điểm bàn giao, chuỗi ngắn như \"quý IV/2027\" hoặc \"2027\"", 2005, 2045, 0, "ban giao")}
+ALL = {**F, **FA}
+PRICE, RANGE = ("apt", "low", "price"), ("apt", "low", "price", "size")
+ASK = {"ha": "quy mô ha", "capital": "tổng vốn đầu tư tỷ đồng", "units": "số lượng căn", "population": "quy mô dân số người", "density": "mật độ xây dựng %",
+       "green": "tỷ lệ cây xanh mặt nước", "gla": "diện tích sàn thương mại m2", "apt": "giá căn hộ triệu/m2", "low": "giá liền kề biệt thự triệu/m2",
+       "towers": "số tòa", "price": "giá bán triệu/m2", "size": "diện tích căn hộ m2", "handover": "thời gian bàn giao"}
+# chỉ nhận số liệu từ báo, cổng thông tin bất động sản lớn và trang chính thức
+TRUST = ("cafeland.vn cafef.vn cafebiz.vn vnexpress.net tuoitre.vn thanhnien.vn dantri.com.vn vietnamfinance.vn vneconomy.vn baodautu.vn tienphong.vn laodong.vn "
+         "znews.vn vietnamnet.vn viettimes.vn nguoiquansat.vn reatimes.vn markettimes.vn vtv.vn vov.vn nld.com.vn plo.vn baoxaydung.vn thesaigontimes.vn theleader.vn "
+         "nhadautu.vn vietnambiz.vn vietnammoi.vn doanhnhan.vn kinhtedothi.vn hanoimoi.vn baochinhphu.vn chinhphu.vn moc.gov.vn thuviennhadat.vn thuvienphapluat.vn "
+         "batdongsan.com.vn vinhomes.vn masterisehomes.com ecopark.com.vn novaland.com.vn namlongvn.com phumyhung.vn sungroup.com.vn").split()
 
-PROMPT = """Trích số liệu của TOÀN BỘ dự án "{name}" ({dev}, {place}) từ bài dưới đây.
-Chỉ lấy số bài ghi rõ là của chính dự án này. Không lấy số của một phân khu, một tòa, dự án khác hay mức trung bình khu vực. Không suy đoán.
+PROMPT = """Trích số liệu của {what} "{name}" ({dev}, {place}) từ bài dưới đây.
+Chỉ lấy số bài ghi rõ là của chính {what} này. Không lấy số của {no}, dự án khác hay mức trung bình khu vực. Không suy đoán.
 Trả về DUY NHẤT JSON, chỉ gồm các khóa bài có nêu, mỗi khóa là {{"v": giá trị, "q": "câu trích NGUYÊN VĂN chứa con số"}}:
 {fields}
 Riêng "units" thêm "loai": "tong" (mọi loại), "thap-tang" hoặc "can-ho". Bài không có số nào thì trả {{}}.
@@ -75,25 +105,34 @@ def get(url, headers=None, data=None, timeout=40):
         return r.read().decode(r.headers.get_content_charset() or "utf-8", "replace")
 
 
-def gemini(prompt):
-    """Trả dict, hoặc None khi lỗi. Hết hạn mức thì dừng hẳn lượt này."""
-    for attempt in range(4):
-        if state["off"]: return None
-        time.sleep(max(0, 6 - (time.monotonic() - state["last"]))); state["last"] = time.monotonic()
-        body = json.dumps({"contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                           "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}).encode()
-        try:
-            j = json.loads(get(f"https://generativelanguage.googleapis.com/v1beta/models/{MODELS[state['model']].strip()}:generateContent",
-                               {"x-goog-api-key": KEY, "content-type": "application/json"}, body, 120))
-            out = json.loads("".join(p.get("text", "") for p in j["candidates"][0]["content"]["parts"]))
-            return out if isinstance(out, dict) else None
-        except Exception as ex:
-            code = getattr(ex, "code", 0); log(f"    Gemini lỗi: {ex}")
-            if code in (429, 404) and state["model"] + 1 < len(MODELS): state["model"] += 1
-            elif code in (400, 401, 403, 404, 429): state["off"] = True; log("    Dừng Gemini lượt này (hết hạn mức hoặc khóa sai).")
-            elif code in (500, 502, 503, 504): time.sleep(8 * (attempt + 1))
-            else: return None
-    return None
+def ask(prompt, start=0):
+    """Hỏi AI đầu tiên còn dùng được, tính từ vị trí start. Trả (dict hoặc None, vị trí AI đã trả lời)."""
+    for i in range(start, len(AIS)):
+        name, key, base, model, gap, _ = AIS[i]; st = state[name]
+        for attempt in range(3):
+            if st["off"]: break
+            time.sleep(max(0, gap - (time.monotonic() - st["last"]))); st["last"] = time.monotonic()
+            try:
+                if base:
+                    j = json.loads(get(base + "/chat/completions", {"Authorization": "Bearer " + KEYS[key], "Content-Type": "application/json"}, json.dumps(
+                        {"model": model, "temperature": 0, "response_format": {"type": "json_object"}, "messages": [{"role": "user", "content": prompt}]}).encode(), 120))
+                    out = j["choices"][0]["message"]["content"]
+                else:
+                    j = json.loads(get(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", {"x-goog-api-key": KEYS[key], "content-type": "application/json"},
+                                       json.dumps({"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}).encode(), 120))
+                    out = "".join(p.get("text", "") for p in j["candidates"][0]["content"]["parts"])
+                out = json.loads(re.search(r"\{.*\}", out, re.S)[0]); st["n"] += 1; st["err"] = 0
+                return out, i
+            except Exception as ex:
+                code = getattr(ex, "code", 0); log(f"    {name} lỗi: {ex}")
+                if code in (500, 502, 503, 504) and attempt < 2: time.sleep(6 * (attempt + 1)); continue
+                st["err"] = st.get("err", 0) + 1
+                if code in (400, 401, 402, 403, 404, 429) or st["err"] >= 4: st["off"] = True; log(f"    Ngừng dùng {name} trong lượt này.")
+                break
+    return None, len(AIS)
+
+
+def ai_off(): return all(st["off"] for st in state.values())
 
 
 def real_link(url):
@@ -142,6 +181,24 @@ def search(q):
     return out
 
 
+def web(q):
+    """Tìm bằng Tavily, trả kèm toàn văn trang. Hết lượt thì thôi, vẫn còn Google News."""
+    if tavily["off"]: return []
+    h = {"Content-Type": "application/json", **({"Authorization": "Bearer " + KEYS["TAVILY_API_KEY"]} if KEYS["TAVILY_API_KEY"] else {"X-Tavily-Access-Mode": "keyless"})}
+    body = {"query": q[:390], "search_depth": "basic", "max_results": 6, "include_raw_content": "text", "country": "vietnam", "include_domains": TRUST}
+    try: r = json.loads(get("https://api.tavily.com/search", h, json.dumps(body).encode(), 90)).get("results", [])
+    except Exception as ex:
+        log(f"    Tavily lỗi: {ex}")
+        if getattr(ex, "code", 0) in (400, 401, 403, 429, 432, 433): tavily["off"] = True; log("    Ngừng dùng Tavily trong lượt này.")
+        return []
+    return [{"t": x.get("title") or "", "u": x["url"], "s": SRC.get(host(x["url"]), host(x["url"])), "d": TODAY.isoformat(), "x": x.get("raw_content") or x.get("content") or ""} for x in r]
+
+
+SRC = {"cafeland.vn": "CafeLand", "cafef.vn": "CafeF", "vnexpress.net": "VnExpress", "tuoitre.vn": "Tuổi Trẻ", "thanhnien.vn": "Thanh Niên", "dantri.com.vn": "Dân trí",
+       "vietnamfinance.vn": "VietnamFinance", "vneconomy.vn": "VnEconomy", "baodautu.vn": "Báo Đầu tư", "tienphong.vn": "Tiền Phong", "viettimes.vn": "VietTimes",
+       "thuviennhadat.vn": "Thư Viện Nhà Đất", "batdongsan.com.vn": "Batdongsan.com.vn", "laodong.vn": "Lao Động", "znews.vn": "Znews", "vietnamnet.vn": "VietNamNet"}
+
+
 # ---------------------------------------------------------------- kiểm tra số
 def numbers(q):
     """Mọi con số trong câu trích, đọc theo cả kiểu Việt lẫn kiểu Anh."""
@@ -158,18 +215,22 @@ def valid(k, v, q, text):
     """Chuẩn hóa giá trị; None nếu câu trích không có trong bài hoặc con số không nằm trong câu trích."""
     fq = fold(q)
     if len(fq) < 8 or fq not in fold(text): return None
+    if k == "handover":                                             # chuỗi: năm bàn giao phải có trong câu trích
+        y = re.search(r"20[0-4]\d", str(v))
+        return str(v).strip()[:40] if y and y[0] in q and len(str(v)) <= 40 else None
     try: l = [float(x) for x in (v if isinstance(v, list) else [v])]
     except (TypeError, ValueError): return None
-    if not 1 <= len(l) <= 2 or (k not in PRICE and len(l) > 1): return None
+    if not 1 <= len(l) <= 2 or (k not in RANGE and len(l) > 1): return None
     ns = numbers(q)
     # 1000: tỷ <-> nghìn tỷ, triệu <-> tỷ; 1e4: ha <-> m²; 1e6: đồng <-> triệu; 1e9: đồng <-> tỷ
     if not all(any(abs(n * m - x) <= .011 * x for n in ns for m in (1, 1000, .001, 1e-6, 1e-9, 1e4, 1e-4, 1e6)) for x in l): return None
-    if not all(F[k][1] <= x <= F[k][2] for x in l): return None
+    if k in ("units", "towers", "population", "density", "green", "size") and not all(x in ns for x in l): return None   # các số này không cần đổi đơn vị
+    if not all(ALL[k][1] <= x <= ALL[k][2] for x in l): return None
     l = [int(x) if x == int(x) else round(x, 1) for x in l]
-    return [min(l), max(l)] if k in PRICE else l[0]
+    return [min(l), max(l)] if k in RANGE else l[0]
 
 
-def mid(v): return sum(v) / len(v) if isinstance(v, list) else v
+def mid(v): return sum(v) / len(v) if isinstance(v, list) else int(re.search(r"20[0-4]\d", v)[0]) if isinstance(v, str) else v
 
 
 def merge(facts):
@@ -186,48 +247,65 @@ def merge(facts):
         l = sorted(by.values(), key=lambda x: x["d"], reverse=True)
         if not l: continue
         ms = [mid(x["v"]) for x in l]; src = [[x["s"], x["u"]] for x in l][:4]
-        if max(ms) - min(ms) <= F[k][3] * max(ms):
-            v = [min(x["v"][0] for x in l), max(x["v"][1] for x in l)] if k in PRICE else max(l, key=lambda x: (sum(y["v"] == x["v"] for y in l), x["d"]))["v"]
+        if max(ms) - min(ms) <= ALL[k][3] * max(ms):
+            v = [min(x["v"][0] for x in l), max(x["v"][1] for x in l)] if k in RANGE else max(l, key=lambda x: (sum(y["v"] == x["v"] for y in l), x["d"]))["v"]
             fill[k] = {"v": v, "src": src, "d": l[0]["d"], **({"note": note} if note else {})}
         else: diff[k] = [{"v": x["v"], "s": x["s"], "u": x["u"], "d": x["d"]} for x in l[:5]]
     return fill, diff
 
 
 # ---------------------------------------------------------------- các bước
-def enrich(p, st):
+def missing(p, FS): return [k for k in FS if p.get(k) is None and not (k == "capital" and p.get("capitalText"))]
+
+
+def read(p, FS, c, u, text, st, apt):
+    """Các AI đọc một bài, chỉ giữ số có câu trích thật. Trả True nếu có AI đọc được."""
+    need, i, ok = missing(p, FS), 0, False
+    ft = fold(text)
+    for turn in range(2):                                       # tối đa hai AI cho mỗi bài
+        if i >= len(AIS): break
+        fields = FS if turn == 0 else {k: FS[k] for k in need}
+        j, i = ask(PROMPT.format(name=p["name"], dev=p["dev"], place=p["place"], title=c["t"], text=text[:AIS[i][5]], what="chung cư / phân khu" if apt else "TOÀN BỘ dự án",
+                                 no="cả khu đô thị, một tòa riêng" if apt else "một phân khu, một tòa", fields="\n".join(f'- "{k}": {v[0]}' for k, v in fields.items())), i)
+        if j is None: break
+        ok, who, i = True, AIS[i][0], i + 1
+        for k, x in j.items():
+            if k not in fields or not isinstance(x, dict) or x.get("v") in (None, "", []): continue
+            v = valid(k, x["v"], str(x.get("q", "")), text)
+            if v is None: log(f"    bỏ {k}={x['v']} ({who}: câu trích không khớp bài)"); continue
+            f = {"v": v, "u": u, "s": c["s"] or host(u), "d": c["d"] or TODAY.isoformat(), "q": str(x["q"])[:200], "ai": who}
+            if k == "units" and not apt: f["loai"] = x.get("loai") if x.get("loai") in ("thap-tang", "can-ho") else "tong"
+            l = st.setdefault("facts", {}).setdefault(k, [])
+            l[:] = [y for y in l if y["u"] != u] + [f]; log(f"    + {k} = {v} ({f['s']}, {who})")
+            if k in need: need.remove(k)
+        need = [k for k in need if re.search(FS[k][4], ft)]      # bài có nhắc tới mà chưa lấy được -> AI khác đọc lại
+        if not need: break
+    return ok
+
+
+def enrich(p, st, FS, apt=False):
     name = re.sub(r"^KĐT\s+", "", p["name"]).replace("–", " ")
-    q = f'"{name}"' if "  " not in name else name
     keys = [fold(name)] + [fold(k) for k in p.get("kw", [])]
+    seen, need, n, got = st.setdefault("docs", {}), missing(p, FS), 0, False
     cands = [{"t": p["name"], "u": u, "s": s, "d": TODAY.isoformat()} for s, u in p.get("src", [])]
-    seen = st.setdefault("docs", {})
-    news = []
-    for extra in ('"tổng vốn" OR "dân số" OR "mật độ xây dựng" OR "quy mô"', '"triệu đồng/m2" OR "triệu/m2" OR "giá bán"'):
-        news += [x for x in search(f"{q} ({extra})") if any(k and k in fold(x["t"]) for k in keys)]
-        time.sleep(1)
-    news.sort(key=lambda x: (keys[0] in fold(x["t"]), x["d"]), reverse=True)
-    n = 0
-    for c in cands + news:
-        if n >= DOCS or state["off"] or not left(.8): break
+    where = p["place"].split(",")[-1].strip()
+    for part in ([need] if apt else [[k for k in need if k not in PRICE], [k for k in need if k in PRICE]]):
+        if part: cands = [x for x in web(f"{name} {where} " + ", ".join(ASK[k] for k in part)) if keys[0] in fold(x["t"] + " " + x["x"])] + cands
+    if not apt:
+        q = f'"{name}"' if "  " not in name else name
+        news = [x for x in search(f'{q} ("tổng vốn" OR "dân số" OR "quy mô" OR "triệu đồng/m2" OR "giá bán")') if any(k and k in fold(x["t"]) for k in keys)]
+        cands += sorted(news, key=lambda x: (keys[0] in fold(x["t"]), x["d"]), reverse=True)
+    for c in cands:
+        if n >= DOCS or ai_off() or not left(.85): break
         if c["u"] in seen: continue
         u = real_link(c["u"])
         if not u: continue
         if u in seen: seen[c["u"]] = TODAY.isoformat(); continue
-        try: text = article(u)
+        try: text = c["x"][:16000] if len(c.get("x", "")) > 500 else article(u)
         except Exception as ex: log(f"    không đọc được {u}: {ex}"); seen[c["u"]] = seen[u] = TODAY.isoformat(); continue
         n += 1
-        j = gemini(PROMPT.format(name=p["name"], dev=p["dev"], place=p["place"], title=c["t"], text=text,
-                                 fields="\n".join(f'- "{k}": {v[0]}' for k, v in F.items())))
-        if j is None: continue
-        seen[c["u"]] = seen[u] = TODAY.isoformat()
-        for k, x in j.items():
-            if k not in F or not isinstance(x, dict): continue
-            v = valid(k, x.get("v"), str(x.get("q", "")), text)
-            if v is None: log(f"    bỏ {k}={x.get('v')} (câu trích không khớp bài)"); continue
-            f = {"v": v, "u": u, "s": c["s"] or host(u), "d": c["d"] or TODAY.isoformat(), "q": str(x["q"])[:200]}
-            if k == "units": f["loai"] = x.get("loai") if x.get("loai") in ("thap-tang", "can-ho") else "tong"
-            l = st.setdefault("facts", {}).setdefault(k, [])
-            l[:] = [y for y in l if y["u"] != u] + [f]; log(f"    + {k} = {v} ({f['s']})")
-    st["last"] = TODAY.isoformat()
+        if read(p, FS, c, u, text, st, apt): seen[c["u"]] = seen[u] = TODAY.isoformat(); got = True
+    if got or not ai_off(): st["tra"] = TODAY.isoformat()
 
 
 def discover(A, PJ):
@@ -236,9 +314,9 @@ def discover(A, PJ):
     known = [fold(p["name"]) for p in PJ] + [fold(re.sub(r"^KĐT\s+", "", p["name"])) for p in PJ]
     log(f"Tìm dự án mới trong {len(todo)} tin")
     for a in range(0, len(todo), 60):
-        if state["off"] or not left(): break
+        if ai_off() or not left(.4): break
         part = todo[a:a + 60]
-        j = gemini(FIND.format(known=", ".join(p["name"] for p in PJ), news="\n".join(f"{n}. {i['title']}. {i['summary']}" for n, i in enumerate(part, 1))))
+        j, _ = ask(FIND.format(known=", ".join(p["name"] for p in PJ), news="\n".join(f"{n}. {i['title']}. {i['summary']}" for n, i in enumerate(part, 1))))
         if not j or not isinstance(j.get("du_an"), list): continue
         for i in part: seen[i["url"]] = TODAY.isoformat()
         for x in j["du_an"]:
@@ -262,22 +340,28 @@ def discover(A, PJ):
 def main():
     PJ = json.loads(PROJECTS.read_text("utf-8"))["projects"]
     A = json.loads(AUTO.read_text("utf-8")) if AUTO.exists() else {}
+    AP = json.loads(APTS.read_text("utf-8"))["items"]; by = {p["id"]: p for p in PJ}
+    for a in AP: a["place"] = a.get("place") or by[a["kdt"]]["name"] + ", " + by[a["kdt"]]["place"]
     A.setdefault("moi", []); S = A.setdefault("nguon", {})
-    if KEY:
+    log("AI dùng được: " + (", ".join(a[0] for a in AIS) or "chưa có, bỏ qua phần tra số liệu"))
+    if AIS:
         discover(A, PJ)
-        for p in sorted(PJ, key=lambda p: S.get(p["id"], {}).get("last", ""))[:PER_RUN]:
-            if state["off"] or not left(.8): break
-            log(f"• {p['name']}"); enrich(p, S.setdefault(p["id"], {}))
-    else: log("Chưa có GEMINI_API_KEY (Settings → Secrets and variables → Actions), bỏ qua phần tra số liệu.")
+        cu = (TODAY - timedelta(days=AGAIN)).isoformat()
+        for l, FS, m, apt in ((PJ, F, PER_RUN, False), (AP, FA, APT_RUN, True)):
+            todo = [p for p in l if missing(p, FS) and S.get(p["id"], {}).get("tra", "") < cu]
+            for p in sorted(todo, key=lambda p: (S.get(p["id"], {}).get("tra", ""), -len(missing(p, FS))))[:m]:
+                if ai_off() or not left(.65 if not apt else .85): break
+                log(f"• {p['name']} (thiếu {len(missing(p, FS))})"); enrich(p, S.setdefault(p["id"], {}), FS, apt)
+        log("Lượt gọi AI: " + ", ".join(f"{k} {v['n']}" for k, v in state.items()))
     old = (TODAY - timedelta(days=REREAD)).isoformat(); A["dien"], A["lech"] = {}, {}
-    for p in PJ:
-        st = S.get(p["id"], {}); st["docs"] = {u: d for u, d in st.get("docs", {}).items() if d >= old}
-        fill, diff = merge(st.get("facts", {}))
-        fill = {k: v for k, v in fill.items() if p.get(k) is None and not (k == "capital" and p.get("capitalText"))}
-        diff = {k: v for k, v in diff.items() if p.get(k) is None}
+    for p, FS in [(p, F) for p in PJ] + [(p, FA) for p in AP]:
+        if p["id"] not in S: continue
+        st = S[p["id"]]; st["docs"] = {u: d for u, d in st.get("docs", {}).items() if d >= old}
+        fill, diff = merge(st.get("facts", {})); m = missing(p, FS)
+        fill, diff = {k: v for k, v in fill.items() if k in m}, {k: v for k, v in diff.items() if k in m}
         if fill: A["dien"][p["id"]] = fill
         if diff: A["lech"][p["id"]] = diff
-    if KEY: A["updated"] = datetime.now(timezone(timedelta(hours=7))).isoformat(timespec="minutes")
+    if AIS: A["updated"] = datetime.now(timezone(timedelta(hours=7))).isoformat(timespec="minutes")
     AUTO.write_text(json.dumps(A, ensure_ascii=False, indent=1) + "\n", "utf-8")
     log(f"Xong: tự điền {sum(map(len, A['dien'].values()))} ô, {sum(map(len, A['lech'].values()))} ô các nguồn lệch nhau, {len(A['moi'])} dự án mới phát hiện.")
 
