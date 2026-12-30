@@ -27,11 +27,17 @@ jobs:
       - name: Tra số liệu dự án và tìm dự án mới
         if: github.event_name != 'push'
         continue-on-error: true
-        timeout-minutes: 25
+        timeout-minutes: 35
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }} # khóa miễn phí ở aistudio.google.com/apikey
-          MAX_PROJECTS: "7" # số dự án tra mỗi lượt
-          TIME_BUDGET_MIN: "15"
+          # Các khóa dưới đây không bắt buộc. Có khóa nào thì dùng thêm AI đó.
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }} # công cụ tìm nguồn, 1.000 lượt miễn phí mỗi tháng
+          MAX_PROJECTS: "6" # số khu đô thị tra mỗi lượt
+          MAX_APARTMENTS: "5" # số chung cư tra mỗi lượt
+          TIME_BUDGET_MIN: "25"
         run: python3 scripts/update_projects.py
       - name: Lưu tin vào kho
         if: github.event_name != 'push'
