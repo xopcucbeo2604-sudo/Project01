@@ -24,13 +24,22 @@ jobs:
         if: github.event_name != 'push'
         continue-on-error: true
         run: python3 scripts/update_news.py
+      - name: Tra số liệu dự án và tìm dự án mới
+        if: github.event_name != 'push'
+        continue-on-error: true
+        timeout-minutes: 25
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }} # khóa miễn phí ở aistudio.google.com/apikey
+          MAX_PROJECTS: "7" # số dự án tra mỗi lượt
+          TIME_BUDGET_MIN: "15"
+        run: python3 scripts/update_projects.py
       - name: Lưu tin vào kho
         if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/news.json
-          git diff --cached --quiet || (git commit -m "Cập nhật tin dự án" && git push)
+          git add data/news.json data/auto.json
+          git diff --cached --quiet || (git commit -m "Cập nhật tin và số liệu dự án" && git pull --rebase && git push)
       - name: Gom file website
         run: mkdir _site && cp -r index.html css js data img _site/
       - uses: actions/configure-pages@v5
