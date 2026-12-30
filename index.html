@@ -71,12 +71,15 @@
   <h1>Danh mục khu đô thị</h1>
   <p class="lead" id="libMeta"></p>
   <div class="filters">
+    <label>Quận, huyện cũ <select id="f-dist"></select></label>
+    <label>Nhóm theo <select id="f-group"></select></label>
     <label>Concept <select id="f-concept"></select></label>
     <label>Phân khúc giá <select id="f-seg"></select></label>
     <label>Khu vực <select id="f-region"></select></label>
     <label>Diện tích cho thuê <select id="f-gla"></select></label>
     <label>Xếp theo <select id="f-sort"></select></label>
   </div>
+  <p class="note">Quận, huyện là địa giới trước ngày 1/7/2025. Dự án nằm trên nhiều quận, huyện được xếp vào địa bàn ghi đầu tiên.</p>
   <div id="lib" class="cards"></div>
 </section>
 
@@ -84,11 +87,13 @@
   <h1>Chung cư</h1>
   <p class="lead" id="aptMeta"></p>
   <div class="filters">
+    <label>Quận, huyện cũ <select id="a-dist"></select></label>
     <label>Khu đô thị <select id="a-kdt"></select></label>
     <label>Chủ đầu tư <select id="a-dev"></select></label>
     <label>Phân khúc giá <select id="a-seg"></select></label>
     <label>Tình trạng <select id="a-st"></select></label>
   </div>
+  <div id="aDist"></div>
   <div id="aKdt"></div>
   <h2>Khoảng giá từng dự án</h2>
   <p class="note" id="aPriceNote"></p>

@@ -29,6 +29,7 @@ Vào **Settings → Pages → Source**, chọn **GitHub Actions**. Sau đó mỗ
 | Việc | File |
 | --- | --- |
 | Khu đô thị, chỉ số thị trường, tỷ giá | `data/projects.json` |
+| Quận, huyện cũ (`cu`: tỉnh và quận huyện trước 1/7/2025, địa bàn chính ghi đầu; chung cư trong khu đô thị tự lấy theo khu) | `data/projects.json`, `data/apartments.json` |
 | Chung cư (`kdt` là id khu đô thị, `null` nếu độc lập) | `data/apartments.json` |
 | Loại căn và mặt bằng (theo id chung cư) | `data/units.json` |
 | Dự án thế giới | `data/world.json` |
