@@ -1,6 +1,285 @@
 {
- "updated": null,
- "moi": [],
+ "updated": "2026-12-30T15:51+07:00",
+ "moi": [
+  {
+   "name": "The Park Avenue",
+   "dev": "Novaland",
+   "place": "",
+   "ha": null,
+   "src": [
+    [
+     "Động thái mới nhất của Novaland tại lô \"đất vàng\" trung tâm TPHCM",
+     "https://cafef.vn/dong-thai-moi-nhat-cua-novaland-tai-lo-dat-vang-trung-tam-tphcm-188261230153024586.chn",
+     "CafeF",
+     "2026-12-30"
+    ],
+    [
+     "Ra mắt khu căn hộ thương mại The Park Avenue",
+     "https://vnexpress.net/ra-mat-khu-can-ho-thuong-mai-the-park-avenue-5160555.html",
+     "VnExpress",
+     "2026-12-26"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-30"
+  },
+  {
+   "name": "Đô thị mới Phú Tân",
+   "dev": "",
+   "place": "",
+   "ha": 4187.0,
+   "src": [
+    [
+     "An Giang duyệt quy hoạch đô thị hơn 4.100 ha tại Phú Tân",
+     "https://vnexpress.net/an-giang-duyet-quy-hoach-do-thi-hon-4-100-ha-tai-phu-tan-5161688.html",
+     "VnExpress",
+     "2026-12-30"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-30"
+  },
+  {
+   "name": "One Central Saigon",
+   "dev": "",
+   "place": "",
+   "ha": null,
+   "src": [
+    [
+     "Tòa tháp đôi cao nhất Việt Nam vừa được nâng chiều cao lên 240m, một tháp đã thi công tới tầng 48, dưới lòng đất có một điểm hiếm có",
+     "https://cafef.vn/toa-thap-doi-cao-nhat-viet-nam-vua-duoc-nang-chieu-cao-len-240m-mot-thap-da-thi-cong-toi-tang-48-duoi-long-dat-co-mot-diem-hiem-co-188261230110412594.chn",
+     "CafeF",
+     "2026-12-30"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-30"
+  },
+  {
+   "name": "Khu Đô thị Du lịch Sinh thái Đại Phước",
+   "dev": "DIC Corp",
+   "place": "",
+   "ha": null,
+   "src": [
+    [
+     "DIC Corp hoàn tất chuyển nhượng một phần Khu Đô thị Du lịch Sinh thái Đại Phước",
+     "https://cafef.vn/dic-corp-hoan-tat-chuyen-nhuong-mot-phan-khu-do-thi-du-lich-sinh-thai-dai-phuoc-188261230082428007.chn",
+     "CafeF",
+     "2026-12-30"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-30"
+  },
+  {
+   "name": "Meyhomes Capital Phú Quốc",
+   "dev": "",
+   "place": "",
+   "ha": null,
+   "src": [
+    [
+     "Khu nhà phố mang cảm hứng Nam Bộ giữa đô thị biển Phú Quốc",
+     "https://vnexpress.net/khu-nha-pho-mang-cam-hung-nam-bo-giua-do-thi-bien-phu-quoc-5159646.html",
+     "VnExpress",
+     "2026-12-28"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-28"
+  },
+  {
+   "name": "Hồng Hạc City",
+   "dev": "Phú Mỹ Hưng",
+   "place": "",
+   "ha": null,
+   "src": [
+    [
+     "Phú Mỹ Hưng bàn giao những biệt thự đầu tiên tại Hồng Hạc City",
+     "https://vnexpress.net/phu-my-hung-ban-giao-nhung-biet-thu-dau-tien-tai-hong-hac-city-5160277.html",
+     "VnExpress",
+     "2026-12-28"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-28"
+  },
+  {
+   "name": "Cocobay",
+   "dev": "",
+   "place": "",
+   "ha": null,
+   "src": [
+    [
+     "Sau gần 5 năm ‘đắp chiếu’, siêu dự án Cocobay 11.000 tỉ đồng vừa được giao đất để triển khai",
+     "https://tuoitre.vn/sau-gan-5-nam-dap-chieu-sieu-du-an-cocobay-11000-ti-dong-vua-duoc-giao-dat-de-trien-khai-100261228163405502.htm",
+     "Tuổi Trẻ",
+     "2026-12-28"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-28"
+  },
+  {
+   "name": "Đảo Kim Quy",
+   "dev": "TTC Land",
+   "place": "Đồng Nai",
+   "ha": null,
+   "src": [
+    [
+     "TTC Land hoàn tất nhận chuyển nhượng 51% cổ phần doanh nghiệp sở hữu dự án Đảo Kim Quy tại Đồng Nai",
+     "https://cafef.vn/ttc-land-hoan-tat-nhan-chuyen-nhuong-51-co-phan-doanh-nghiep-so-huu-du-an-dao-kim-quy-tai-dong-nai-188261228162323795.chn",
+     "CafeF",
+     "2026-12-28"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-28"
+  },
+  {
+   "name": "LA Home",
+   "dev": "",
+   "place": "",
+   "ha": null,
+   "src": [
+    [
+     "LA Home bàn giao phân khu đầu tiên",
+     "https://vnexpress.net/la-home-ban-giao-phan-khu-dau-tien-5160750.html",
+     "VnExpress",
+     "2026-12-27"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-27"
+  },
+  {
+   "name": "Khu đô thị mới phố 5, phường Quảng Phú",
+   "dev": "",
+   "place": "",
+   "ha": 54.6,
+   "src": [
+    [
+     "Thanh Hóa chấp thuận khu đô thị mới phố 5, phường Quảng Phú",
+     "https://docnhanh.vn/kinh-te/thanh-hoa-chap-thuan-dau-tu-khu-do-thi-gan-10000-ty-dong-du-kien-cung-cap-hon-4800-can-ho-tintuc1061831",
+     "Đọc Nhanh",
+     "2026-12-27"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-27"
+  },
+  {
+   "name": "Khu đô thị sinh thái và sân golf Mộc Châu",
+   "dev": "",
+   "place": "",
+   "ha": 686.0,
+   "src": [
+    [
+     "Sơn La gọi đầu tư khu đô thị sinh thái và sân golf Mộc Châu",
+     "https://vietstock.vn/2026/12/du-an-goi-dau-tu-19-25122026-khu-do-thi-sinh-thai-gan-429-ngan-ty-3-nha-may-dien-gio-hon-400mw-4222-1528102.htm",
+     "Vietstock",
+     "2026-12-27"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-27"
+  },
+  {
+   "name": "Hanoi Melody Residences",
+   "dev": "Hưng Thịnh",
+   "place": "",
+   "ha": null,
+   "src": [
+    [
+     "Hưng Thịnh rút vốn góp khỏi dự án Hanoi Melody Residences",
+     "https://vnexpress.net/hung-thinh-rut-von-gop-khoi-du-an-hanoi-melody-residences-5160210.html",
+     "VnExpress",
+     "2026-12-25"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-25"
+  },
+  {
+   "name": "Khu đô thị phức hợp sinh thái Phú Thọ",
+   "dev": "",
+   "place": "Phú Thọ",
+   "ha": null,
+   "src": [
+    [
+     "Phú Thọ tìm chủ đầu tư đại đô thị hơn 112.000 tỷ đồng",
+     "https://vnexpress.net/phu-tho-tim-chu-dau-tu-dai-do-thi-hon-112-000-ty-dong-5159768.html",
+     "VnExpress",
+     "2026-12-24"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-24"
+  },
+  {
+   "name": "Vin New Horizon Tuyên Quang",
+   "dev": "",
+   "place": "Tuyên Quang",
+   "ha": 1.8,
+   "src": [
+    [
+     "Bên trong tổ hợp lưu trú 1,8 ha cho cộng đồng hưu trí tại Tuyên Quang",
+     "https://vnexpress.net/ben-trong-to-hop-luu-tru-1-8-ha-cho-cong-dong-huu-tri-tai-tuyen-quang-5159357.html",
+     "VnExpress",
+     "2026-12-23"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-23"
+  },
+  {
+   "name": "Vinhomes Global Centre",
+   "dev": "",
+   "place": "Hà Nội",
+   "ha": 2850.0,
+   "src": [
+    [
+     "Hà Nội giao hơn 2.850 ha đất làm khu đô thị lớn nhất Việt Nam",
+     "https://vnexpress.net/ha-noi-giao-hon-2-850-ha-dat-lam-khu-do-thi-lon-nhat-viet-nam-5159208.html",
+     "VnExpress",
+     "2026-12-23"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-23"
+  },
+  {
+   "name": "Sun Glory Residence",
+   "dev": "",
+   "place": "",
+   "ha": null,
+   "src": [
+    [
+     "Sun Glory Residence tích hợp tiện ích chăm sóc sức khỏe đa thế hệ",
+     "https://vnexpress.net/sun-glory-residence-tich-hop-tien-ich-cham-soc-suc-khoe-da-the-he-5159195.html",
+     "VnExpress",
+     "2026-12-23"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-23"
+  },
+  {
+   "name": "Khu đô thị Chu Lai",
+   "dev": "",
+   "place": "Đà Nẵng",
+   "ha": 188.56,
+   "src": [
+    [
+     "Đà Nẵng sắp khởi công 3 khu đô thị hơn 40.000 tỷ đồng",
+     "https://cafef.vn/thanh-pho-dang-song-bac-nhat-viet-nam-sap-khoi-cong-3-khu-do-thi-hon-40000-ty-dong-trai-rong-tren-dien-tich-hon-550-ha-188261104235145621.chn",
+     "CafeF",
+     "2026-11-05"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-11-05"
+  }
+ ],
  "nguon": {
   "wonder-city": {
    "facts": {
@@ -55,6 +334,443 @@
     ]
    },
    "docs": {}
+  },
+  "green-paradise": {
+   "docs": {
+    "https://batdongsan.com.vn/du-an-khu-do-thi-moi-can-gio/vinhomes-green-paradise-pj5789": "2026-12-30",
+    "https://saigonluxury.com.vn/en/latest-progress-update-2026-vinhomes-green-paradise-can-gio-2-870ha-coastal-megacity/": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYW1wb2R4bzRpZVI0MktpaFoxOEdsQ0xwaTItelRCSmhjR1gyYVVNV1o2QmlpdXVNM2NPcEtzWDctZjdHZDJ1anYzRW9YRldaLWJEVWR3ZW4tMnNqTjVteEZ5d1Y0MExZdm81bjdhTWRTV05hSm9jdlhzZXljUHNKVGVPOTJGbGpOd2wyZ1dQRzRiczk1eTBNYjZfNGNyOEZhdnVybmEzeUw2bm40ZG41NVpUSDhMem8wV1Z3bnk3ekdiZk9NS3g3MGgxZw?oc=5": "2026-12-30",
+    "https://cafef.vn/dau-an-toan-cau-cua-vinhomes-green-paradise-trong-cuoc-binh-chon-7-ky-quan-do-thi-tuong-lai-188261215174903552.chn": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFk4dkFQOWx3S2lpbW5PM0tMV0pqN1FvMlI4WGtzcGhvS2dpb3lWLUctRldYMXp1VWk0SVN6MVdjQm5tS254bjlyZDdJZmZYbnNtemVfWW1aRlQ3RDNoM3JiUkcwV0oxN1lSckd4bUpIc1loZ05uc2tsUHNtY0FxdnVLeFFOeVR2a19FUGNvV3FnZw?oc=5": "2026-12-30",
+    "https://vnexpress.net/vinhomes-green-paradise-mo-cua-biet-thu-mau-vinh-ngoc-5154703.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNzd0NzFhSFh1Zkkxam5qa0pDb0FRVUlSOXNuSldpNUI0bDJWa20xbHZlU2xYdE1FcVdaTUNXVmRrMUFFNGtleHFKS0tDNjJRZm1WSmJQZXZGclQxTmNFZHBmODZzUnhYeTJha19Vdy1nVVdSVDFtcFgzTkZkdTBhRkVFdmJCSGx4MFFDX2t4QjdpUkJ3WllWaTVZSmRlVGNYY3ViUA?oc=5": "2026-12-30",
+    "https://tapchianninhmang.vn/dem-nguoc-10-12-trai-nghiem-biet-thu-mau-vinh-ngoc-vinhomes-green-paradise": "2026-12-30"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 2870,
+      "u": "https://saigonluxury.com.vn/en/latest-progress-update-2026-vinhomes-green-paradise-can-gio-2-870ha-coastal-megacity/",
+      "s": "Saigon Luxury",
+      "d": "2026-12-30",
+      "q": "Scale: 2,870 hectares – expected population of nearly 230,000 people"
+     },
+     {
+      "v": 2870,
+      "u": "https://cafef.vn/dau-an-toan-cau-cua-vinhomes-green-paradise-trong-cuoc-binh-chon-7-ky-quan-do-thi-tuong-lai-188261215174903552.chn",
+      "s": "CafeF",
+      "d": "2026-12-15",
+      "q": "Trên quy mô 2.870 ha, những công trình kiến trúc biểu tượng, hệ sinh thái nghỉ dưỡng, giải trí và cảnh quan sinh thái nguyên bản hội tụ, kiến tạo chuẩn sống khác biệt, thu hút giới thượng lưu và cộng "
+     },
+     {
+      "v": 2870,
+      "u": "https://vnexpress.net/vinhomes-green-paradise-mo-cua-biet-thu-mau-vinh-ngoc-5154703.html",
+      "s": "VnExpress",
+      "d": "2026-12-10",
+      "q": "Với quy mô 2.870 ha tại khu vực ven biển Cần Giờ (TP HCM), Vinhomes Green Paradise phát triển theo mô hình đô thị kết hợp an cư, du lịch, nghỉ dưỡng và thương mại, dịch vụ."
+     },
+     {
+      "v": 2870,
+      "u": "https://tapchianninhmang.vn/dem-nguoc-10-12-trai-nghiem-biet-thu-mau-vinh-ngoc-vinhomes-green-paradise",
+      "s": "Tạp chí An ninh mạng Việt Nam",
+      "d": "2026-12-09",
+      "q": "Trên siêu công trường 2.870ha, hơn 95% khối lượng san lấp đã hoàn tất"
+     }
+    ],
+    "capital": [
+     {
+      "v": 217050,
+      "u": "https://saigonluxury.com.vn/en/latest-progress-update-2026-vinhomes-green-paradise-can-gio-2-870ha-coastal-megacity/",
+      "s": "Saigon Luxury",
+      "d": "2026-12-30",
+      "q": "Total investment capital: ~217,050 billion VND (nearly 9 billion USD)"
+     }
+    ],
+    "population": [
+     {
+      "v": 230000,
+      "u": "https://saigonluxury.com.vn/en/latest-progress-update-2026-vinhomes-green-paradise-can-gio-2-870ha-coastal-megacity/",
+      "s": "Saigon Luxury",
+      "d": "2026-12-30",
+      "q": "Scale: 2,870 hectares – expected population of nearly 230,000 people"
+     }
+    ],
+    "green": [
+     {
+      "v": 70,
+      "u": "https://saigonluxury.com.vn/en/latest-progress-update-2026-vinhomes-green-paradise-can-gio-2-870ha-coastal-megacity/",
+      "s": "Saigon Luxury",
+      "d": "2026-12-30",
+      "q": "The project plans 70% of the area for trees and water, uses renewable energy, operates with AI – IoT – Big Data, green transportation with electric vehicles."
+     }
+    ],
+    "low": [
+     {
+      "v": [
+       89.2,
+       162.5
+      ],
+      "u": "https://saigonluxury.com.vn/en/latest-progress-update-2026-vinhomes-green-paradise-can-gio-2-870ha-coastal-megacity/",
+      "s": "Saigon Luxury",
+      "d": "2026-12-30",
+      "q": "Phase 1 selling prices range from 89.2 – 162.5 million VND/m² (excluding VAT & maintenance costs), depending on product type and location:"
+     }
+    ]
+   },
+   "last": "2026-12-30"
+  },
+  "ocean-park-2": {
+   "docs": {
+    "https://batdongsan.com.vn/nha-dat-ban-vinhomes-ocean-park-2": "2026-12-30",
+    "https://nguoiquansat.vn/vincom-retail-vre-du-kien-khai-truong-3-trung-tam-thuong-mai-moi-trong-nam-2025-tong-dien-tich-san-gan-117-000m2-198032.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMGsyUWdHcXoxZ0lldVhsR3Z3X1lUMUJZYU9TYUhsZUFjaUZTVGNKbWRZZklIeU1DSEp6Z3NzWXFZZUpVbTRBUGhURldSNG5TTnY3VXJhWmx6d0JGcXZMc3lXelZrX3FDemx5LVVpMjZJemdlNVFmR3JSN0UtbU1fZ3VaQnpZelRlR2VVbkI0UW4yREVNa1pWa1F4QlNkQnRXTm5hZWZiS0FmOGs?oc=5": "2026-12-30",
+    "https://cafeland.vn/du-an/imperia-ocean-city-phan-khu-can-ho-thuoc-vinhomes-ocean-park-2-hung-yen-4979.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVmMwREYyRXdxb3hfX3hkYXhtMGtDWGt2bk1Fa1dxOUxoejVfTEt5NThRYjlhQ0xyM1hxd0ZLSUNDSWhUUlFNU3lfLTQya1JqTkk5YnlGbHJkQ2toV2RKU2VLbnNHOGlvc2pjV2Q3SEJyWUlnS3BPeUZfOFBoRnhob1c1UFRnY1NpRmJJT0tlTmNfUnJYZ2RxNWk3QXlfdnBaWGtCQURELThWc2tkdUUtQkFjaw?oc=5": "2026-12-30",
+    "https://baothanhhoa.vn/phan-tich-chi-phi-dau-tu-vao-vinhomes-ocean-park-2-theo-danh-gia-cua-chuyen-gia-270533.htm": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWHVzbE5pdk9PUUpTVy1wY0c1R2lmaWVaNWpzM0VMVldtUUMzeDdQSnVWeW9aZ2E0VjdVNUw0V1p0OERTemJzR0V3SjBLYXZVTmpLVFRsN0hLTWxiRFU4bDhRXzRReUlYWVk3NUtCTG9SdmZCa2RnX2wyNUJReUoxWTRkYTdJYWFnMWMwZ1Q5UWNuVXdENU8ycHdoU1hIVUJYR1VfWDk2bmstbTZ1Z21LTmNGcjE3VGxYdXBrbA?oc=5": "2026-12-30",
+    "https://vietnammoi.vn/toan-canh-cong-truong-du-an-sunshine-legend-city-doi-dien-vinhomes-ocean-park-2-20259309103317.htm": "2026-12-30"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 458,
+      "u": "https://baothanhhoa.vn/phan-tich-chi-phi-dau-tu-vao-vinhomes-ocean-park-2-theo-danh-gia-cua-chuyen-gia-270533.htm",
+      "s": "Báo Thanh Hóa",
+      "d": "2025-12-02",
+      "q": "nhờ quy mô 458 ha"
+     }
+    ]
+   },
+   "last": "2026-12-30"
+  },
+  "royal-island": {
+   "docs": {
+    "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-royal-island-1983.html": "2026-12-30",
+    "https://viettimes.vn/giua-3-dong-song-vu-yen-dinh-hinh-chuan-song-xanh-khac-biet-cho-gioi-thanh-dat-hai-phong-post206911.html": "2026-12-30",
+    "https://nguoiquansat.vn/vincom-retail-vre-du-kien-khai-truong-3-trung-tam-thuong-mai-moi-trong-nam-2025-tong-dien-tich-san-gan-117-000m2-198032.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLURlMGJBSDBNM2pTS0xidnQ2aXh0MkNqX1F1bVNGV3h5UE9HUnRkMjFWbVRTOXRDa3FkemE5U3B4YkdMdGJsYmY3U3VMQ0NlVEtERHVmdXYwSDJyTzJlWVFDRGJuZWtXbnRoNkRoS2RtRlVfR0ExanpMcjF4ZXR6Uk5mU1k0U1hQUXM2YXQzZ1BPVWVYOXBxNVJ0Sm5FM1ZPWXZZRTg0REhyZUh2ZE1xNXAxcEhodFZFVkxjTDZ3WDhOdkZPbENZRGFnN3I?oc=5": "2026-12-30",
+    "https://kinhtemoitruong.vn/so-huu-dinh-thu-tai-khu-dong-vip-kinh-do-vinhomes-royal-island-ve-nha-cung-la-bat-dau-ky-nghi-120938.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSkRRUWYxdXp4aXNhbjR2VWh3WFBHTTJkYVZfeld3TkxSVTVqOFBtYlNiNEtqMEVQaHJNeG9zaW9lTTEtT0FIdXBpb1MxeFR2VEtHVUtyUVVWRTl6RWluaVZCaDhkR29mWTNNTTF5OHlDLVFzWmdXbzlvb2ZiR0c1ejUwU1REWmw4U2FUSzJaOUNTZ2hlQWN6M2E0YmcxcGxQWEc1WDU1c1pXaUtzYW1idW1FbmIzTUZ6YzNEMjNraw?oc=5": "2026-12-30",
+    "https://www.vietnam.vn/chuan-song-tinh-hoa-dua-vinhomes-royal-island-thanh-chon-an-cu-xung-tam-cho-gioi-thanh-dat-dat-cang": "2026-12-30"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 877,
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-royal-island-1983.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2026-12-30",
+      "q": "Diện tích quy hoạch:877 ha."
+     },
+     {
+      "v": 877,
+      "u": "https://viettimes.vn/giua-3-dong-song-vu-yen-dinh-hinh-chuan-song-xanh-khac-biet-cho-gioi-thanh-dat-hai-phong-post206911.html",
+      "s": "VietTimes",
+      "d": "2026-12-30",
+      "q": "Tại Hải Phòng, Vinhomes Royal Island mở ra lựa chọn an cư trên đảo đô thị rộng 877ha, được ba dòng sông bao bọc, với hệ sinh thái cây xanh, mặt nước quy mô lớn."
+     },
+     {
+      "v": 880,
+      "u": "https://www.vietnam.vn/chuan-song-tinh-hoa-dua-vinhomes-royal-island-thanh-chon-an-cu-xung-tam-cho-gioi-thanh-dat-dat-cang",
+      "s": "Vietnam.vn",
+      "d": "2026-12-29",
+      "q": "Trên đảo Vũ Yên rộng khoảng 880 ha, mỗi ngày sống trở thành hành trình tận hưởng, đồng thời bồi đắp giá trị tài sản và di sản cho nhiều thế hệ."
+     }
+    ],
+    "capital": [
+     {
+      "v": 44000,
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-royal-island-1983.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2026-12-30",
+      "q": "Tổng mức đầu tư dự kiến:44 nghìn tỷ đồng"
+     }
+    ],
+    "population": [
+     {
+      "v": 33600,
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-royal-island-1983.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2026-12-30",
+      "q": "Số lượng dân số dự kiến: khoảng 33,600 người"
+     }
+    ]
+   },
+   "last": "2026-12-30"
+  },
+  "sun-urban-city": {
+   "docs": {
+    "https://cafef.vn/toan-canh-dai-do-thi-35000-ty-cua-sun-group-rong-xap-xi-ho-tay-gia-can-ho-chua-den-30-trieu-dong-m2-188260324173224044.chn": "2026-12-30",
+    "https://viettimes.vn/sau-hon-2-nam-do-thi-nghi-duong-hon-420-ha-cua-sun-group-o-nam-ha-noi-chuyen-minh-ra-sao-post207950.html": "2026-12-30",
+    "https://batdongsan.com.vn/nha-dat-ban-sun-urban-city/gia-tu-3-ty-den-5-ty": "2026-12-30",
+    "https://theleader.vn/can-ho-sun-group-nam-ha-noi-lap-day-hon-90-chi-sau-mot-nam-d48063.html": "2026-12-30",
+    "https://baophapluat.vn/nha-dau-tu-thong-minh-chon-park-residence-can-ho-chi-tu-25-trieu-m2-giua-trung-tam-tien-ich.html": "2026-12-30"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 420,
+      "u": "https://cafef.vn/toan-canh-dai-do-thi-35000-ty-cua-sun-group-rong-xap-xi-ho-tay-gia-can-ho-chua-den-30-trieu-dong-m2-188260324173224044.chn",
+      "s": "CafeF",
+      "d": "2026-12-30",
+      "q": "Dự án có diện tích hơn 420 ha (4,2 km²) gần bằng diện tích hồ Tây ( 5 km2 - Hà Nội)."
+     },
+     {
+      "v": 420,
+      "u": "https://viettimes.vn/sau-hon-2-nam-do-thi-nghi-duong-hon-420-ha-cua-sun-group-o-nam-ha-noi-chuyen-minh-ra-sao-post207950.html",
+      "s": "VietTimes",
+      "d": "2026-12-30",
+      "q": "Ngày 8/8/2024, Sun Group chính thức khởi công khu đô thị Sun Urban City quy mô 420 ha, tổng mức đầu tư khoảng 35.000 tỷ đồng."
+     }
+    ],
+    "capital": [
+     {
+      "v": 35000,
+      "u": "https://cafef.vn/toan-canh-dai-do-thi-35000-ty-cua-sun-group-rong-xap-xi-ho-tay-gia-can-ho-chua-den-30-trieu-dong-m2-188260324173224044.chn",
+      "s": "CafeF",
+      "d": "2026-12-30",
+      "q": "Đại đô thị Sun Urban City (phường Hà Nam, tỉnh Ninh Bình) có tổng mức đầu tư khoảng 35.000 tỷ đồng."
+     },
+     {
+      "v": 35000,
+      "u": "https://viettimes.vn/sau-hon-2-nam-do-thi-nghi-duong-hon-420-ha-cua-sun-group-o-nam-ha-noi-chuyen-minh-ra-sao-post207950.html",
+      "s": "VietTimes",
+      "d": "2026-12-30",
+      "q": "Ngày 8/8/2024, Sun Group chính thức khởi công khu đô thị Sun Urban City quy mô 420 ha, tổng mức đầu tư khoảng 35.000 tỷ đồng."
+     }
+    ],
+    "density": [
+     {
+      "v": 18,
+      "u": "https://cafef.vn/toan-canh-dai-do-thi-35000-ty-cua-sun-group-rong-xap-xi-ho-tay-gia-can-ho-chua-den-30-trieu-dong-m2-188260324173224044.chn",
+      "s": "CafeF",
+      "d": "2026-12-30",
+      "q": "Dự án có mật độ xây dựng chỉ khoảng 18%."
+     },
+     {
+      "v": 18,
+      "u": "https://baophapluat.vn/nha-dau-tu-thong-minh-chon-park-residence-can-ho-chi-tu-25-trieu-m2-giua-trung-tam-tien-ich.html",
+      "s": "Báo Pháp Luật",
+      "d": "2026-12-30",
+      "q": "Nằm trong phân khu Flora Avenue của đô thị Sun Urban City, chủ nhân các căn hộ cao tầng Park Residence được thừa hưởng hệ sinh thái cảnh quan đa dạng của dự án, với mật độ xây dựng chỉ 18%."
+     }
+    ],
+    "apt": [
+     {
+      "v": [
+       26,
+       38
+      ],
+      "u": "https://cafef.vn/toan-canh-dai-do-thi-35000-ty-cua-sun-group-rong-xap-xi-ho-tay-gia-can-ho-chua-den-30-trieu-dong-m2-188260324173224044.chn",
+      "s": "CafeF",
+      "d": "2026-12-30",
+      "q": "Theo chị Ngọc Huyền, môi giới tại dự án, giá căn hộ tại đây giao động từ 26 đến 38 triệu đồng/m2."
+     }
+    ]
+   },
+   "last": "2026-12-30"
+  },
+  "trump-hung-yen": {
+   "docs": {
+    "https://cafef.vn/sieu-du-an-ty-usd-dau-tien-cua-tap-doan-trump-tai-viet-nam-duoc-du-bao-ban-biet-thu-voi-gia-100-200-trieu-dong-m2-188261228141755715.chn": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEFzOTF1YnBTTEQyWEh4MVgwV3Y0Vk1IR3NDUXFfU1pHazBtc3lnOUZHMk9HQUctSWdYUkhPaldmM09hUXd3d2gwM2xsSXQxRmxzRzd3Rzh2Z2JpSUV2RW5nWFZUZFhUUXBLSEJPSFRIUVNWa1ZjUkNodmRHR2N6dTdpWk9Dd0t2Z1ozeUg5SkViZHBfRHRSUzZpem1jREZzcTJCSExjcW8yd2tuWmZjQklaQ1pNVnM?oc=5": "2026-12-30",
+    "https://nguoiquansat.vn/mbs-research-du-bao-trump-international-hung-yen-co-gia-ban-100-200-trieu-dong-m-335625.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTzM1NENHZkhmM09nZFJRRnc2VjJtNzdNVE9XZndXNnNmS0lyYUZXR1RlTG5vUDlhWnpxOWlZX3hOZmJxZXN2ell5THhGbEJVWDJKVHRqU3owODczMDV6RUFfbUJ6RS05c05zaFB3YTFDRHNZMXNUMmJrMmxudHVVLTF4WmdxMkFCQ1cyY1BUS3FyV25iRWd0NXMzY2hCNzlhREQyd1NZZk43LTlIbE1oUkJtZkVuMTRi?oc=5": "2026-12-30",
+    "https://tuoitre.vn/du-bao-trump-international-hung-yen-co-gia-ban-khoang-100-200-trieu-dong-m2-100261228174220953.htm": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZVdCSkJvRWgxMDBfMjIzbW1GcHM5N1BVQnZ5cmtJU1N0S1JEcm1vQnB4c2dkazFBNThXSFlhSXJKcV9aQWNzbFhSZGd0a1RzMGJYWjNFS0pQQ2Y4RVhrVVRMS0JTLUE1UzI0S3RRWDAxMXRpRlNWX3hYNmFiNUlpZXJ4Uk94azZJYXBHazJEcWNZekE5MlpYOTR6S1N3cmdCOFpB?oc=5": "2026-12-30",
+    "https://24hmoney.vn/news/trump-international-hung-yen-co-gia-ban-100-200-trieu-dong-m-c3a2875460.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSy1rYlpRWU9zWThtNHM3WHpMVVJtTG1qRU5uX0xkM2kwbFRqUDBwVllDWEstWmF5OHdxa3RuR0VBSDZyakQ4cVpvSUR4ZFVoM0x0cmRrOG90X1RubXFVN0wwMFpTNDhLOV9lcFZpVUMtVF92ZVZyQjlxcHlrVk9KZVZ3UDJfX3gx?oc=5": "2026-12-30",
+    "https://www.tradingview.com/news/nguoiquansat:94ccbcc38833d:0/?mobileapp_new=true": "2026-12-30"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 889,
+      "u": "https://cafef.vn/sieu-du-an-ty-usd-dau-tien-cua-tap-doan-trump-tai-viet-nam-duoc-du-bao-ban-biet-thu-voi-gia-100-200-trieu-dong-m2-188261228141755715.chn",
+      "s": "CafeF",
+      "d": "2026-12-30",
+      "q": "Dự án Trump International Hung Yen có quy mô 889 ha, trong đó chỉ khoảng 100 ha đất được quy hoạch làm sản phẩm thương mại."
+     },
+     {
+      "v": 889,
+      "u": "https://nguoiquansat.vn/mbs-research-du-bao-trump-international-hung-yen-co-gia-ban-100-200-trieu-dong-m-335625.html",
+      "s": "Người Quan Sát",
+      "d": "2026-12-28",
+      "q": "Khu phức hợp đô thị, du lịch sinh thái và sân golf Trump International tại Hưng Yên, có quy mô 889ha, tổng vốn đầu tư gần 40.000 tỷ đồng."
+     },
+     {
+      "v": 889,
+      "u": "https://tuoitre.vn/du-bao-trump-international-hung-yen-co-gia-ban-khoang-100-200-trieu-dong-m2-100261228174220953.htm",
+      "s": "Báo Tuổi Trẻ",
+      "d": "2026-12-28",
+      "q": "Có tên đầy đủ là Khu phức hợp đô thị, du lịch sinh thái và sân golf Khoái Châu, dự án có quy mô khoảng 889ha, tổng vốn đầu tư gần 39.800 tỉ đồng, gồm các khu dân cư sinh thái gắn với sân golf, khu đô "
+     },
+     {
+      "v": 889,
+      "u": "https://24hmoney.vn/news/trump-international-hung-yen-co-gia-ban-100-200-trieu-dong-m-c3a2875460.html",
+      "s": "24HMoney",
+      "d": "2026-12-28",
+      "q": "Dự án có quy mô 889ha, tổng vốn đầu tư gần 40.000 tỷ đồng, được chia thành bốn phân khu gồm khu dân cư sinh thái gắn với sân golf, khu đô thị thương mại dịch vụ và hệ thống cây xanh, công viên."
+     },
+     {
+      "v": 889,
+      "u": "https://www.tradingview.com/news/nguoiquansat:94ccbcc38833d:0/?mobileapp_new=true",
+      "s": "TradingView",
+      "d": "2026-12-28",
+      "q": "Khu phức hợp đô thị, du lịch sinh thái và sân golf Trump International tại Hưng Yên, có quy mô 889ha, tổng vốn đầu tư gần 40.000 tỷ đồng."
+     }
+    ],
+    "capital": [
+     {
+      "v": 40000,
+      "u": "https://cafef.vn/sieu-du-an-ty-usd-dau-tien-cua-tap-doan-trump-tai-viet-nam-duoc-du-bao-ban-biet-thu-voi-gia-100-200-trieu-dong-m2-188261228141755715.chn",
+      "s": "CafeF",
+      "d": "2026-12-30",
+      "q": "Dự án có tổng vốn đầu tư gần 40.000 tỷ đồng, trong đó Kinh Bắc sở hữu 96% vốn."
+     },
+     {
+      "v": 40000,
+      "u": "https://nguoiquansat.vn/mbs-research-du-bao-trump-international-hung-yen-co-gia-ban-100-200-trieu-dong-m-335625.html",
+      "s": "Người Quan Sát",
+      "d": "2026-12-28",
+      "q": "Khu phức hợp đô thị, du lịch sinh thái và sân golf Trump International tại Hưng Yên, có quy mô 889ha, tổng vốn đầu tư gần 40.000 tỷ đồng."
+     },
+     {
+      "v": 39800,
+      "u": "https://tuoitre.vn/du-bao-trump-international-hung-yen-co-gia-ban-khoang-100-200-trieu-dong-m2-100261228174220953.htm",
+      "s": "Báo Tuổi Trẻ",
+      "d": "2026-12-28",
+      "q": "Có tên đầy đủ là Khu phức hợp đô thị, du lịch sinh thái và sân golf Khoái Châu, dự án có quy mô khoảng 889ha, tổng vốn đầu tư gần 39.800 tỉ đồng, gồm các khu dân cư sinh thái gắn với sân golf, khu đô "
+     },
+     {
+      "v": 40000,
+      "u": "https://24hmoney.vn/news/trump-international-hung-yen-co-gia-ban-100-200-trieu-dong-m-c3a2875460.html",
+      "s": "24HMoney",
+      "d": "2026-12-28",
+      "q": "Dự án có quy mô 889ha, tổng vốn đầu tư gần 40.000 tỷ đồng, được chia thành bốn phân khu gồm khu dân cư sinh thái gắn với sân golf, khu đô thị thương mại dịch vụ và hệ thống cây xanh, công viên."
+     },
+     {
+      "v": 40000,
+      "u": "https://www.tradingview.com/news/nguoiquansat:94ccbcc38833d:0/?mobileapp_new=true",
+      "s": "TradingView",
+      "d": "2026-12-28",
+      "q": "Khu phức hợp đô thị, du lịch sinh thái và sân golf Trump International tại Hưng Yên, có quy mô 889ha, tổng vốn đầu tư gần 40.000 tỷ đồng."
+     }
+    ],
+    "low": [
+     {
+      "v": [
+       100,
+       200
+      ],
+      "u": "https://cafef.vn/sieu-du-an-ty-usd-dau-tien-cua-tap-doan-trump-tai-viet-nam-duoc-du-bao-ban-biet-thu-voi-gia-100-200-trieu-dong-m2-188261228141755715.chn",
+      "s": "CafeF",
+      "d": "2026-12-30",
+      "q": "Theo ước tính của MBS, giá bán có thể dao động 100-200 triệu đồng/m2."
+     },
+     {
+      "v": [
+       100,
+       200
+      ],
+      "u": "https://24hmoney.vn/news/trump-international-hung-yen-co-gia-ban-100-200-trieu-dong-m-c3a2875460.html",
+      "s": "24HMoney",
+      "d": "2026-12-28",
+      "q": "Các sản phẩm dự kiến chủ yếu là biệt thự cao cấp và siêu sang, với mức giá khoảng 100-200 triệu đồng/m²."
+     },
+     {
+      "v": [
+       100,
+       200
+      ],
+      "u": "https://www.tradingview.com/news/nguoiquansat:94ccbcc38833d:0/?mobileapp_new=true",
+      "s": "TradingView",
+      "d": "2026-12-28",
+      "q": "Các sản phẩm bất động sản tại Trump International Hưng Yên, chủ yếu là biệt thự, được định vị ở phân khúc cao cấp và siêu sang (premium và ultra-luxury), với mức giá dự kiến khoảng 100-200 triệu đồng/"
+     }
+    ]
+   },
+   "last": "2026-12-30"
+  },
+  "aqua-city": {
+   "docs": {
+    "https://nguoiquansat.vn/du-an-8-ty-usd-cua-novaland-chinh-thuc-mo-ban-tro-lai-322393.html": "2026-12-30",
+    "https://cafef.vn/aqua-city-dong-loat-tang-toc-he-lo-chuyen-bien-moi-cua-novaland-188261029123406302.chn": "2026-12-30",
+    "https://batdongsan.com.vn/du-an-khu-do-thi-moi-bien-hoa-dna/aqua-city-pj4282": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmNEZ0dFOERCT0VDM2Q4VVljUXE4STk1VS1pLTA0d1RpWGRXOVEwaXNJOGx2VkdPWXdTclJmN1BFamRvZFdRLXBPSDJHcmR1dUo3YTBtN0o2S1NyRUJ5SWhXdkI4S2p4Zm5JSUdLeWdySzJXV0paWmNuZ29nVkVGdXJBcTVRMXR3YW9uVmphM2hSVEVmVmNSTFU0aWRHTEpTdlRHS1Z0RXVhMHM0VnhF?oc=5": "2026-12-30",
+    "https://doanhnghiepkinhtexanh.vn/khu-do-thi-aqua-city-phat-trien-he-sinh-thai-trai-nghiem-ben-song-a58202.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMlVSYXV0b2lfT3V1Nk9uSGdGLUhsaUFLUWt5aFpSR1ZwX21QWDlXZUROc25GeXhhR3R0QWdsZVp2dVhmcWxXZm5sbmd6U0w3R2w1NEg2ZmJ2VE1HTmxobTdSVndmZFhwQW9rdkc2eWRrMjhTbEVMeGtlSFh1S3RfbW5PNWExa1pzU2lXbVNWRGhJSTVQNjJBOVl5cEVJMzRXeTY2WkU1dm0zVm80?oc=5": "2026-12-30",
+    "https://thuongtruong.com.vn/news/hon-10000-nguoi-den-aqua-city-tham-gia-chuoi-su-kien-giang-sinh-173801.html": "2026-12-30"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 1000,
+      "u": "https://nguoiquansat.vn/du-an-8-ty-usd-cua-novaland-chinh-thuc-mo-ban-tro-lai-322393.html",
+      "s": "Người Quan Sát",
+      "d": "2026-12-30",
+      "q": "Aqua City có quy mô khoảng 1.000ha, được quy hoạch trở thành khu đô thị vệ tinh phía Đông TP. HCM."
+     },
+     {
+      "v": 1000,
+      "u": "https://cafef.vn/aqua-city-dong-loat-tang-toc-he-lo-chuyen-bien-moi-cua-novaland-188261029123406302.chn",
+      "s": "CafeF",
+      "d": "2026-12-30",
+      "q": "Đô thị Aqua City quy mô 1.000ha, sở hữu vị trí đắc địa bên sông Đồng Nai."
+     },
+     {
+      "v": 1000,
+      "u": "https://doanhnghiepkinhtexanh.vn/khu-do-thi-aqua-city-phat-trien-he-sinh-thai-trai-nghiem-ben-song-a58202.html",
+      "s": "Tạp chí Doanh nghiệp & Kinh tế xanh",
+      "d": "2026-12-27",
+      "q": "Với quy mô khoảng 1.000 ha, trong đó có hơn 380 ha mặt nước và khoảng 32 km đường sông tự nhiên, Aqua City được định hướng phát triển theo mô hình đô thị sinh thái ven sông, kết hợp không gian sống vớ"
+     },
+     {
+      "v": 1000,
+      "u": "https://thuongtruong.com.vn/news/hon-10000-nguoi-den-aqua-city-tham-gia-chuoi-su-kien-giang-sinh-173801.html",
+      "s": "Tạp chí Thương trường",
+      "d": "2026-12-26",
+      "q": "Được quy hoạch trên diện tích gần 1.000 ha tại tỉnh Đồng Nai, thuộc khu vực phía Đông TP.HCM, Aqua City có cảnh quan sông nước tự nhiên với hơn 380 ha mặt nước, 32 km đường sông bao quanh."
+     }
+    ]
+   },
+   "last": "2026-12-30"
+  },
+  "waterpoint": {
+   "docs": {
+    "https://batdongsan.com.vn/nha-dat-ban-khu-do-thi-waterpoint": "2026-12-30",
+    "https://residential.cbrevietnam.com/en-US/waterpoint-1": "2026-12-30",
+    "https://thitruongtaichinhtiente.vn/nam-long-day-manh-gio-hang-nam-2026-tiep-tuc-chien-luoc-do-thi-tich-hop-80970.html": "2026-12-30"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 355,
+      "u": "https://residential.cbrevietnam.com/en-US/waterpoint-1",
+      "s": "CBRE Residential",
+      "d": "2026-12-30",
+      "q": "Project scale: Land area: 355 ha"
+     },
+     {
+      "v": 355,
+      "u": "https://thitruongtaichinhtiente.vn/nam-long-day-manh-gio-hang-nam-2026-tiep-tuc-chien-luoc-do-thi-tich-hop-80970.html",
+      "s": "Thị trường Tài chính Tiền tệ",
+      "d": "2026-12-30",
+      "q": "Ở phía Tây TP. Hồ Chí Minh, khu đô thị tích hợp Waterpoint quy mô 355 ha, tọa lạc tại Bến Lức - Tây Ninh."
+     }
+    ],
+    "units": [
+     {
+      "v": 10000,
+      "u": "https://residential.cbrevietnam.com/en-US/waterpoint-1",
+      "s": "CBRE Residential",
+      "d": "2026-12-30",
+      "q": "Total unit: 10.000 units",
+      "loai": "tong"
+     }
+    ]
+   },
+   "last": "2026-12-30"
   }
  },
  "dien": {
@@ -113,5 +829,81 @@
    }
   }
  },
- "lech": {}
+ "lech": {},
+ "tin_da_xet": {
+  "https://cafef.vn/dong-thai-moi-nhat-cua-novaland-tai-lo-dat-vang-trung-tam-tphcm-188261230153024586.chn": "2026-12-30",
+  "https://cafef.vn/ke-hoach-tiep-nhan-ho-so-dang-ky-mua-thue-thue-mua-nha-o-xa-hoi-thuoc-du-an-dau-tu-xay-dung-khu-nha-o-xa-hoi-xa-tien-duong-1-xa-phuc-thinh-thanh-pho-ha-noi-188261230150049623.chn": "2026-12-30",
+  "https://cafef.vn/sieu-cang-gan-51000-ty-dong-cua-lien-danh-geleximco-dau-tu-tai-thanh-pho-giau-nhat-viet-nam-co-dien-bien-moi-188261230143941038.chn": "2026-12-30",
+  "https://cafef.vn/ha-noi-tham-dinh-124-quy-hoach-muc-tieu-hoan-thanh-18000-can-nha-o-xa-hoi-188261230142013605.chn": "2026-12-30",
+  "https://vnexpress.net/an-giang-duyet-quy-hoach-do-thi-hon-4-100-ha-tai-phu-tan-5161688.html": "2026-12-30",
+  "https://cafef.vn/sieu-du-an-gan-8-ty-usd-cua-lien-danh-vingroup-tai-tphcm-lo-dien-2-phan-khu-rong-1757ha-mot-noi-lam-logistics-rong-khoang-906ha-mot-noi-phat-trien-kcn-du-kien-tao-40000-viec-lam-188261230111614685.chn": "2026-12-30",
+  "https://cafef.vn/dien-bien-moi-tai-sieu-du-an-hon-75000-ty-dong-cai-tao-dong-song-o-nhiem-bac-nhat-thu-do-do-geleximco-cua-dai-gia-vu-van-tien-dau-tu-188261230110759354.chn": "2026-12-30",
+  "https://cafef.vn/toa-thap-doi-cao-nhat-viet-nam-vua-duoc-nang-chieu-cao-len-240m-mot-thap-da-thi-cong-toi-tang-48-duoi-long-dat-co-mot-diem-hiem-co-188261230110412594.chn": "2026-12-30",
+  "https://cafef.vn/khoi-cong-du-an-nha-o-cho-luc-luong-vu-trang-cong-an-nhan-dan-tai-long-truong-thanh-pho-ho-chi-minh-188261230104951248.chn": "2026-12-30",
+  "https://vnexpress.net/tan-a-dai-thanh-de-xuat-du-an-lan-bien-4-1-ty-usd-tai-phu-quoc-5161662.html": "2026-12-30",
+  "https://cafef.vn/quy-hoach-hon-412-ha-hai-ben-song-han-he-lo-dien-mao-moi-188261230082610686.chn": "2026-12-30",
+  "https://cafef.vn/nam-long-chua-dung-het-von-huy-dong-tu-dot-chao-ban-hon-100-trieu-co-phieu-188261230082512634.chn": "2026-12-30",
+  "https://cafef.vn/dic-corp-hoan-tat-chuyen-nhuong-mot-phan-khu-do-thi-du-lich-sinh-thai-dai-phuoc-188261230082428007.chn": "2026-12-30",
+  "https://cafef.vn/co-gi-trong-4-du-an-hang-hieu-vua-duoc-sunshine-group-ra-mat-tai-ciputra-va-starlake-188261230075817822.chn": "2026-12-30",
+  "https://cafef.vn/du-an-dat-vang-6-8-chua-boc-cua-tong-cong-ty-36-duoc-co-dong-thong-qua-tong-von-dau-tu-hon-5000-ty-dong-188261230072335135.chn": "2026-12-30",
+  "https://cafef.vn/doanh-nghiep-cua-ong-pham-nhat-vuong-sap-tung-ra-hang-nghin-can-ho-gia-sieu-re-co-can-chua-den-600-trieu-dong-188261229224928762.chn": "2026-12-30",
+  "https://cafef.vn/nam-duoc-mat-cua-cac-ty-phu-viet-nam-188261229200115992.chn": "2026-12-30",
+  "https://cafef.vn/sieu-du-an-40000-ty-dong-do-vinhomes-dau-tu-tai-que-cua-ty-phu-pham-nhat-vuong-co-dien-bien-moi-188261229153916519.chn": "2026-12-30",
+  "https://vnexpress.net/khang-dien-du-kien-rot-38-400-ty-dong-lam-nha-o-xa-hoi-tai-tp-hcm-5161428.html": "2026-12-30",
+  "https://cafef.vn/viet-nam-co-mot-noi-quanh-nam-mat-me-1820-do-c-nam-o-do-cao-1200m-duoc-vi-nhu-da-lat-thu-hai-cua-tay-nguyen-vua-de-xuat-chuyen-doi-40-ha-rung-de-lam-khu-do-thi-hon-10200-ty-dong-188261229135014408.chn": "2026-12-30",
+  "https://cafef.vn/chuan-bi-thu-hoi-hon-360ha-dat-tai-12-xa-phuong-cua-tinh-ninh-binh-de-lam-tuyen-duong-gan-14000-ty-dong-se-xay-7-cay-cau-va-13-nut-giao-188261229113345666.chn": "2026-12-30",
+  "https://cafef.vn/happy-one-elite-nhung-du-an-da-ban-giao-noi-gi-ve-nang-luc-van-xuan-group-188261229100319203.chn": "2026-12-30",
+  "https://vnexpress.net/de-xuat-chuyen-khoang-40-ha-rung-o-mang-den-lam-khu-do-thi-hon-10-000-ty-dong-5161322.html": "2026-12-30",
+  "https://cafef.vn/go-diem-nghen-trong-cong-tac-giai-phong-mat-bang-du-an-trong-diem-o-xa-thuong-tin-188261229093805554.chn": "2026-12-30",
+  "https://cafef.vn/nha-o-xa-hoi-tien-duong-1-viglacera-cong-bo-2931-can-ho-nhan-ho-so-tu-quy-i-2027-188261229073614247.chn": "2026-12-30",
+  "https://cafef.vn/noxh-tai-kdt-handico-sunshine-new-ha-noi-se-co-tieu-chuan-nhu-nha-singapore-giai-bai-toan-an-cu-cho-hon-31000-cu-dan-188261229081605459.chn": "2026-12-30",
+  "https://cafef.vn/shop-khoi-de-pearl-residence-tai-san-thuong-mai-huu-han-tai-trung-tam-cua-lo-188261228192722509.chn": "2026-12-30",
+  "https://cafef.vn/sieu-cong-vien-300ha-do-sun-group-dau-tu-co-chuyen-dong-moi-188261229075831706.chn": "2026-12-30",
+  "https://tuoitre.vn/ha-tang-chien-luoc-tphcm-chao-2027-ky-7-bon-du-an-41000-ti-dong-noi-thang-vanh-dai-3-giup-ca-vung-huong-loi-100261224011012109.htm": "2026-12-30",
+  "https://cafef.vn/masterise-group-ra-mat-toa-sky-tower-b-tai-trung-tam-wonder-city-188261228203102492.chn": "2026-12-30",
+  "https://vietstock.vn/2026/12/tphcm-thong-qua-them-23-khu-dat-lam-nha-o-thuong-mai-thi-diem-von-dang-ky-hon-33500-ty-4222-1528619.htm": "2026-12-30",
+  "https://vnexpress.net/phu-my-hung-ban-giao-nhung-biet-thu-dau-tien-tai-hong-hac-city-5160277.html": "2026-12-30",
+  "https://tuoitre.vn/sau-gan-5-nam-dap-chieu-sieu-du-an-cocobay-11000-ti-dong-vua-duoc-giao-dat-de-trien-khai-100261228163405502.htm": "2026-12-30",
+  "https://cafef.vn/ttc-land-hoan-tat-nhan-chuyen-nhuong-51-co-phan-doanh-nghiep-so-huu-du-an-dao-kim-quy-tai-dong-nai-188261228162323795.chn": "2026-12-30",
+  "https://vnexpress.net/tp-hcm-giao-gan-1-7-ha-dat-lam-hai-du-an-nha-o-cho-cong-an-5161034.html": "2026-12-30",
+  "https://cafef.vn/he-lo-nhung-tuyen-pho-vua-o-vua-kinh-doanh-mang-dam-chat-ha-noi-tai-dai-do-thi-465ha-cua-lien-danh-sunshine-group-188261228154218202.chn": "2026-12-30",
+  "https://cafef.vn/sieu-du-an-ty-usd-dau-tien-cua-tap-doan-trump-tai-viet-nam-duoc-du-bao-ban-biet-thu-voi-gia-100-200-trieu-dong-m2-188261228141755715.chn": "2026-12-30",
+  "https://vnexpress.net/ra-mat-toa-thap-sky-tower-b-tai-wonder-city-5160956.html": "2026-12-30",
+  "https://cafef.vn/lo-dien-phuong-an-thiet-ke-khu-can-ho-thuong-mai-gia-tu-4x-trieu-m2-tai-du-an-100000-ty-cua-lien-danh-sunshine-group-188261228133153158.chn": "2026-12-30",
+  "https://cafef.vn/khi-vingroup-sun-group-sunshine-group-dong-loat-kich-hoat-nhung-chien-luoc-lon-kien-tao-dien-mao-do-thi-viet-nam-trong-nam-2027-188261228130857277.chn": "2026-12-30",
+  "https://vnexpress.net/khu-nha-pho-mang-cam-hung-nam-bo-giua-do-thi-bien-phu-quoc-5159646.html": "2026-12-30",
+  "https://vnexpress.net/du-an-trump-international-hung-yen-du-kien-nop-ngan-sach-gan-12-000-ty-dong-5160800.html": "2026-12-30",
+  "https://vnexpress.net/ha-noi-giao-1-5-ha-dat-giap-vinhomes-riverside-de-xay-nha-thap-tang-5160698.html": "2026-12-30",
+  "https://vnexpress.net/la-home-ban-giao-phan-khu-dau-tien-5160750.html": "2026-12-30",
+  "https://vnexpress.net/bo-xay-dung-gia-chung-cu-nha-rieng-le-giam-den-20-5160709.html": "2026-12-30",
+  "https://docnhanh.vn/kinh-te/thanh-hoa-chap-thuan-dau-tu-khu-do-thi-gan-10000-ty-dong-du-kien-cung-cap-hon-4800-can-ho-tintuc1061831": "2026-12-30",
+  "https://vietstock.vn/2026/12/du-an-goi-dau-tu-19-25122026-khu-do-thi-sinh-thai-gan-429-ngan-ty-3-nha-may-dien-gio-hon-400mw-4222-1528102.htm": "2026-12-30",
+  "https://vnexpress.net/lam-dong-tim-nha-dau-tu-8-du-an-hon-1-700-ha-o-bac-phan-thiet-5160513.html": "2026-12-30",
+  "https://vnexpress.net/ra-mat-khu-can-ho-thuong-mai-the-park-avenue-5160555.html": "2026-12-30",
+  "https://tuoitre.vn/ra-mat-sky-tower-b-manh-ghep-cuoi-cua-du-an-masteri-sky-quarter-100261226162816619.htm": "2026-12-30",
+  "https://vnexpress.net/sun-group-dua-khoang-nong-vao-noi-khu-du-an-tai-nha-trang-5160278.html": "2026-12-30",
+  "https://tuoitre.vn/phu-quoc-46-ho-ban-giao-hon-37ha-mat-bang-lam-du-an-duong-gom-phuc-vu-apec-2027-100261225185842798.htm": "2026-12-30",
+  "https://vnexpress.net/hung-thinh-rut-von-gop-khoi-du-an-hanoi-melody-residences-5160210.html": "2026-12-30",
+  "https://vnexpress.net/khu-do-thi-da-muc-tieu-cua-vinhomes-du-kien-co-86-toa-chung-cu-5160040.html": "2026-12-30",
+  "https://tuoitre.vn/ha-noi-sap-mo-ban-hang-nghin-can-nha-o-xa-hoi-gia-gan-30-trieu-dong-m-100261225095245695.htm": "2026-12-30",
+  "https://vnexpress.net/vinhomes-khai-truong-trung-tam-ban-hang-hon-21-000-m2-tai-tp-hcm-5160067.html": "2026-12-30",
+  "https://tuoitre.vn/tphcm-tim-phan-mem-quan-ly-nguon-cung-vat-lieu-cho-loat-du-an-lon-100261225092815568.htm": "2026-12-30",
+  "https://dantri.com.vn/bat-dong-san/vinhomes-ra-mat-trung-tam-ban-hang-lon-nhat-khu-vuc-phia-nam-20261224202625234.htm": "2026-12-30",
+  "https://vnexpress.net/phu-tho-tim-chu-dau-tu-dai-do-thi-hon-112-000-ty-dong-5159768.html": "2026-12-30",
+  "https://tuoitre.vn/3-du-an-bach-dat-an-khien-gan-1000-khach-hang-lao-dao-da-nang-uu-tien-xu-ly-du-an-nao-truoc-100261224090235479.htm": "2026-12-30",
+  "https://vnexpress.net/ha-noi-sap-mo-ban-hon-2-600-can-nha-xa-hoi-gan-30-trieu-dong-moi-m2-5159393.html": "2026-12-30",
+  "https://vnexpress.net/ben-trong-to-hop-luu-tru-1-8-ha-cho-cong-dong-huu-tri-tai-tuyen-quang-5159357.html": "2026-12-30",
+  "https://vnexpress.net/chat-luong-cuoc-song-uu-tien-trong-quy-hoach-thiet-ke-cua-masterise-group-5159341.html": "2026-12-30",
+  "https://vnexpress.net/khoi-cong-du-an-rita-vo-plaza-hon-3-000-ty-dong-5159336.html": "2026-12-30",
+  "https://vnexpress.net/ha-noi-giao-hon-2-850-ha-dat-lam-khu-do-thi-lon-nhat-viet-nam-5159208.html": "2026-12-30",
+  "https://vnexpress.net/sun-glory-residence-tich-hop-tien-ich-cham-soc-suc-khoe-da-the-he-5159195.html": "2026-12-30",
+  "https://tuoitre.vn/da-nang-yeu-cau-chu-dau-tu-du-an-da-phuoc-doi-thoai-lam-ro-trach-nhiem-voi-khach-hang-100261222171941696.htm": "2026-12-30",
+  "https://voh.com.vn/xa-hoi/tp-ho-chi-minh-se-khoi-cong-7-du-an-trong-diem-vao-cuoi-thang-122026-685964.html": "2026-12-30",
+  "https://dantri.com.vn/bat-dong-san/hang-loat-du-an-mo-ban-thang-cuoi-nam-gia-can-ho-tphcm-tu-45-trieum2-20261211000810172.htm": "2026-12-30",
+  "https://cafef.vn/ha-noi-duyet-khu-do-thi-111000-ty-dong-cua-vinhomes-he-lo-quy-dat-khung-tai-dinh-cu-mo-rong-quoc-lo-1a-188261116180942812.chn": "2026-12-30",
+  "https://cafef.vn/khu-do-thi-rong-hon-736ha-quy-mo-200000-nguoi-tai-tp-giau-nhat-mien-bac-dang-tang-toc-trien-khai-da-gpmb-khoang-530ha-chuan-bi-xay-dung-khu-nha-o-voi-chi-phi-gan-19000-ty-dong-188261110103438958.chn": "2026-12-30",
+  "https://cafef.vn/thanh-pho-dang-song-bac-nhat-viet-nam-sap-khoi-cong-3-khu-do-thi-hon-40000-ty-dong-trai-rong-tren-dien-tich-hon-550-ha-188261104235145621.chn": "2026-12-30",
+  "https://viettimes.vn/sau-hon-2-nam-do-thi-nghi-duong-hon-420-ha-cua-sun-group-o-nam-ha-noi-chuyen-minh-ra-sao-post207950.html": "2026-12-30",
+  "https://cafef.vn/aqua-city-dong-loat-tang-toc-he-lo-chuyen-bien-moi-cua-novaland-188261029123406302.chn": "2026-12-30"
+ }
 }
