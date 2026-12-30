@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:51+07:00",
+ "updated": "2026-12-30T16:11+07:00",
  "moi": [
   {
    "name": "The Park Avenue",
@@ -311,6 +311,15 @@
       "s": "VietnamFinance",
       "d": "2026-12-30",
       "loai": "thap-tang"
+     },
+     {
+      "v": 2250,
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-wonder-city-6090.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2026-12-30",
+      "q": "Khoảng 2.250 căn thấp tầng, gồm: biệt thự đơn lập, biệt thự song lập và nhà liền kề.",
+      "ai": "Gemini Lite",
+      "loai": "thap-tang"
      }
     ],
     "population": [
@@ -331,9 +340,33 @@
       "s": "Batdongsan.com.vn",
       "d": "2026-12-30"
      }
+    ],
+    "ha": [
+     {
+      "v": 133.4,
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-wonder-city-6090.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2026-12-30",
+      "q": "Dự án có tổng diện tích lên đến 133,4 ha, trong đó mật độ xây dựng chỉ 26,7%, phần lớn diện tích được quy hoạch cho mảng xanh, mặt nước và tiện ích cộng đồng.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "density": [
+     {
+      "v": 26.7,
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-wonder-city-6090.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2026-12-30",
+      "q": "Mật độ xây dựng 26.7 %",
+      "ai": "Gemini Lite"
+     }
     ]
    },
-   "docs": {}
+   "docs": {
+    "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-wonder-city-6090.html": "2026-12-30",
+    "https://cafef.vn/masterise-group-ra-mat-toa-sky-tower-b-tai-trung-tam-wonder-city-188261228203102492.chn": "2026-12-30"
+   },
+   "tra": "2026-12-30"
   },
   "green-paradise": {
    "docs": {
@@ -580,7 +613,19 @@
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZVdCSkJvRWgxMDBfMjIzbW1GcHM5N1BVQnZ5cmtJU1N0S1JEcm1vQnB4c2dkazFBNThXSFlhSXJKcV9aQWNzbFhSZGd0a1RzMGJYWjNFS0pQQ2Y4RVhrVVRMS0JTLUE1UzI0S3RRWDAxMXRpRlNWX3hYNmFiNUlpZXJ4Uk94azZJYXBHazJEcWNZekE5MlpYOTR6S1N3cmdCOFpB?oc=5": "2026-12-30",
     "https://24hmoney.vn/news/trump-international-hung-yen-co-gia-ban-100-200-trieu-dong-m-c3a2875460.html": "2026-12-30",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSy1rYlpRWU9zWThtNHM3WHpMVVJtTG1qRU5uX0xkM2kwbFRqUDBwVllDWEstWmF5OHdxa3RuR0VBSDZyakQ4cVpvSUR4ZFVoM0x0cmRrOG90X1RubXFVN0wwMFpTNDhLOV9lcFZpVUMtVF92ZVZyQjlxcHlrVk9KZVZ3UDJfX3gx?oc=5": "2026-12-30",
-    "https://www.tradingview.com/news/nguoiquansat:94ccbcc38833d:0/?mobileapp_new=true": "2026-12-30"
+    "https://www.tradingview.com/news/nguoiquansat:94ccbcc38833d:0/?mobileapp_new=true": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVzIzY3pFaWlHVjM5VmxRUWpiN2ZldDM3MHNBRk5adERZTWVEdVdoTFNsQjFjajdGZU1qMS0zcDVweWlFU0YwXzRaSFlBSmNRWEFzc1hGVmw1cmYyZ3VVMTYwbnJEMXF1Uk5fSDlWU1kxeHUtbkVkWHdIM0VWRXdoV2VCYUZlWjFxakt0M3NFMGtlNWw3VHAyYklPdFplYU5TeDZVZWQzLVVwQQ?oc=5": "2026-12-30",
+    "https://tin.skydoor.net/news/hung-yen/du-bao-trump-international-hung-yen-co-gia-ban-khoang-100200-8505634": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3lWNFZVMDVZMXlIZXRDWTRvUXBtVEdQVkZiWVFwRDFHbWtNVndDdTMyVG1xRHJtRDlfa3FheVNSTGdqSlVUeEpTOVEwUWs4ZGg5Nm5fUjJmM3o4eENiVVdKYUFZWmpxZXpnOW5KNF84dmZ3N2hRX0Z3TnhXUlUxUUVZYWc4YjA1UWpOb3ZEVWxRWEFyYVlNb19MVzhOR0hHbmgycjBXNkllUmljYVdQNXdHbTVrcWNVUUxhYm0zME82djFHNFE?oc=5": "2026-12-30",
+    "https://cafeland.vn/tin-tuc/kinh-bac-dung-co-phan-dam-bao-cho-khoan-vay-cua-chu-dau-tu-trump-international-hung-yen-152749.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWRNWXRXVlJzd2k5ODRXRjFBZkY4TDhHM1hwT2RHT1hmSDZEZmtUbjhPWjNXZkpnUm5xa2d6bXJ0TGxzV0tBdWNUYTNMVUtKM2hwM3hGRUdZVGJYOHphZVA1RWlraEtOa2FPaDVNTHluUlQ5aHpNd0prWktrdXlzYV82Qnk2REJXakloTjJsZVhOQm9GMkU1WHBROEhWVEF5c24welR3?oc=5": "2026-12-30",
+    "https://fili.vn/2026/06/du-an-trump-international-hung-yen-duoc-giao-them-hon-80ha-dat-4222-1457463.htm": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS21GRms3ZTRBV3NpRkJpUE94UGRqUW4yNzBzUjVUdUxCZkR4aWtSeGNESWwzUUlBWWJNNVNEd2gycHRkVXRvT1JLbXRzRjVjanQ3WjVNYTMwazRhcjlEamlnMS1JZXV0dVNwdW1xOGVOajkwblh3ZHlreU1KYkFNM0FqZUJlY29LNGFnWmR6OU5vZllYQWJTX1dZUFlVT25SM2c?oc=5": "2026-12-30",
+    "https://taichinhdoanhnghiep.net.vn/du-an-trump-international-hung-yen-duoc-giao-them-dat-d67669.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZG85cnN5X3QyV3RXY2kyZVl6N1R0S3B0Tk1jclBGYzdKcHBBaE4wNmw3Tm1Uenp3dHdvcEhpSnFsZHd0VGVGWktVVTVNZUlvdWxFLVcxMDNHQ3hsd3pnTk9yZmRQSXdPNWRYd3NRWmlid3JFaHFPSEVTb2pFOXZTZndueWxUeDA5VTNHRUUxNnE0bkNFdld6MVJKckpUTHc?oc=5": "2026-12-30",
+    "https://vnexpress.net/du-an-trump-international-hung-yen-duoc-giao-them-gan-81-ha-dat-5088158.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTDF5ek13bFFtLXBYYlZHeFR5d1lTeUowVVVXT0JncXMybDZqa3Y0dFFPYkxHbFRhUDlId0NmM0lPcmNqZnlqYUJ4VGdyUEthVDFWRHBYUllIQmxtOWo0c2ozSGdkbnZFUjhfTkVnb2RLMlNIVnE0VDBiRklWTlkzcUluVHE2MmFBSTRvdGh2RmtWOHhQeGtN?oc=5": "2026-12-30",
+    "https://znews.vn/du-an-trump-international-hung-yen-nhan-them-hon-80-ha-dat-post1661847.html": "2026-12-30"
    },
    "facts": {
     "ha": [
@@ -618,6 +663,30 @@
       "s": "TradingView",
       "d": "2026-12-28",
       "q": "Khu phức hợp đô thị, du lịch sinh thái và sân golf Trump International tại Hưng Yên, có quy mô 889ha, tổng vốn đầu tư gần 40.000 tỷ đồng."
+     },
+     {
+      "v": 990.4,
+      "u": "https://cafeland.vn/tin-tuc/kinh-bac-dung-co-phan-dam-bao-cho-khoan-vay-cua-chu-dau-tu-trump-international-hung-yen-152749.html",
+      "s": "CafeLand",
+      "d": "2026-06-26",
+      "q": "Dự án đầu tư khu phức hợp đô thị, nghỉ dưỡng, du lịch sinh thái, thể thao và sân golf tại Hưng Yên có tổng diện tích quy hoạch 990,43 ha, triển khai trên địa bàn các xã Châu Ninh, Khoái Châu và Chí Mi",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 888,
+      "u": "https://vnexpress.net/du-an-trump-international-hung-yen-duoc-giao-them-gan-81-ha-dat-5088158.html",
+      "s": "VnExpress",
+      "d": "2026-06-21",
+      "q": "Dự án Trump International Hưng Yên có tổng diện tích quy hoạch hơn 888 ha, thuộc địa bàn 3 xã Châu Ninh, Khoái Châu và Chí Minh.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 888,
+      "u": "https://znews.vn/du-an-trump-international-hung-yen-nhan-them-hon-80-ha-dat-post1661847.html",
+      "s": "Znews",
+      "d": "2026-06-21",
+      "q": "Trump International Hưng Yên là dự án có quy mô hơn 888 ha, nằm trên địa bàn các xã Châu Ninh, Khoái Châu và Chí Minh của tỉnh Hưng Yên.",
+      "ai": "Gemini Lite"
      }
     ],
     "capital": [
@@ -688,9 +757,20 @@
       "d": "2026-12-28",
       "q": "Các sản phẩm bất động sản tại Trump International Hưng Yên, chủ yếu là biệt thự, được định vị ở phân khúc cao cấp và siêu sang (premium và ultra-luxury), với mức giá dự kiến khoảng 100-200 triệu đồng/"
      }
+    ],
+    "population": [
+     {
+      "v": 3500,
+      "u": "https://vnexpress.net/du-an-trump-international-hung-yen-duoc-giao-them-gan-81-ha-dat-5088158.html",
+      "s": "VnExpress",
+      "d": "2026-06-21",
+      "q": "Theo quy hoạch, dự án gồm 4 tiểu khu, trong đó hai khu dân cư sinh thái gắn với sân golf cao cấp và sân golf sinh thái có quy mô dân số lần lượt 3.500 và 1.800 người.",
+      "ai": "Gemini Lite"
+     }
     ]
    },
-   "last": "2026-12-30"
+   "last": "2026-12-30",
+   "tra": "2026-12-30"
   },
   "aqua-city": {
    "docs": {
@@ -771,9 +851,374 @@
     ]
    },
    "last": "2026-12-30"
+  },
+  "global-gate": {
+   "docs": {
+    "https://batdongsan.com.vn/ban-can-ho-chung-cu-vinhomes-global-gate/gia-tren-60-ty": "2026-12-30",
+    "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-co-loa-3167.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLUhzWGZ0UkllZzFzMWstbHN3THRLNVNUUzNOWi15VzFNalE5QUMwakI2MDVqdFFvM2oteDZFdHk1X0otTE81SXRfTThWVlRGUDBJNF9KTERVN3c5QWtGV1pGYlBLZ2lENUY4OWpKUzNETTJXbnp6eC1hZTNNVmc0cmJNZWh6Q18zaGVFczVBVmtaLXl1X2pzU2hYVGNNZW5Gc3pidHM3R2pkNlY1OWNPMnFXbzhDdjlHdzRpUWZldw?oc=5": "2026-12-30",
+    "https://baoxaydung.vn/vinhomes-global-gate-khu-do-thi-gan-voi-khong-gian-phat-trien-phia-bac-ha-noi-192261118154535967.htm": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM1lvb0toX3plSll6a1FzbjlFUUc1eEViR2JCdEY1WkhaLWIwYXhkemRBZk5TVWFXR0hSTnk4MUZGN0FxWm0tSzY5MTJUdld6Z3A1T3lqelh2dmtOazIwc3g4SHRFTFcwMTlxRWNQaGRRSmFFRC1zSEtVdVJXWWxGbm90QWJ0UC1LRWJZcGF2VnUwbEloUV9HQmZhVzFHa1hIMVZfeThxVGJ3LU5lTk9sdndfWVQyVEpVTXAzX2x0VUx4QjJVbmU2ZTFqMWxjRmxGR0wydVdR?oc=5": "2026-12-30",
+    "https://reatimes.vn/15000-runner-do-ve-vinhomes-global-gate-ha-long-suc-hut-dong-nguoi-cua-sieu-do-thi-ben-vinh-di-san-2022610101547331.htm": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNXk4Zlk3NHhiVy1VdGwwZjFTYzFZSFhRVTdEclNGZnhvbGxFdjNnV2FSQkdoX1p2emItN1ZqaEJhYXdtaUFjQVYwOGZfUXN5UlAtRG13U2xiYjBNbmE1WWlVNWJOR0lhYU0yX3F1a19ERGpPU2NhcVJiaUpmNXdVS0l3TXJvRjE0VzZEMmxpSFBiazdiQkU4bzM4b2xYWlpWSHFDT0liYTYxOF82QkRXM3lLU3JybWdudThjaFQ4Z0o2ZHhoYm1xbk9UOUxwZFVJZkNkOTRpcmE?oc=5": "2026-12-30",
+    "https://cadn.com.vn/vu-tru-trai-nghiem-4-mua-tai-vinhomes-global-gate-ha-long-cu-hich-dua-vinh-di-san-thanh-diem-den-toan-cau-post346808.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ1RNOEFRZEJ5MXlvZm1ETzZIQ01rU0hRdDlJSjJlMFhNRzZvQlUzRDl1TkhSY3BYN3Y2S1QxTk83X21VNVZJS3FQc2dHTFNxRzF5bGFJM3lXWUNpU0pSU1d4VXRGTHQ2TlR5eEFJUFkxYlQ0NUttUjBXeVF5bk9oQWEwbFBab0hSVzRoYjhPSXItaHpHYm4xN2I0VDdyU0xQWWc1aV9GZlg?oc=5": "2026-12-30",
+    "https://vnexpress.net/hai-doanh-nghiep-muon-mua-mot-phan-du-an-vinhomes-global-gates-ha-long-5098776.html": "2026-12-30"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 385,
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-co-loa-3167.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2026-12-30",
+      "q": "Dự án sở hữu quy mô \"khủng\" lên tới 385ha, tọa lạc tại khu vực phía Đông thủ đô Hà Nội",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 385,
+      "u": "https://baoxaydung.vn/vinhomes-global-gate-khu-do-thi-gan-voi-khong-gian-phat-trien-phia-bac-ha-noi-192261118154535967.htm",
+      "s": "Báo Xây dựng",
+      "d": "2026-11-18",
+      "q": "Theo thông tin giới thiệu dự án, Vinhomes Global Gate có quy mô khoảng 385ha, với nhiều loại hình bất động sản như biệt thự, nhà liền kề, shophouse và các sản phẩm nhà ở khác được triển khai theo từng",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 6200,
+      "u": "https://vnexpress.net/hai-doanh-nghiep-muon-mua-mot-phan-du-an-vinhomes-global-gates-ha-long-5098776.html",
+      "s": "VnExpress",
+      "d": "2026-07-18",
+      "q": "Vinhomes Global Gate Hạ Long có diện tích hơn 6.200 ha, với tổng vốn đầu tư 456.639 tỷ đồng, tương ứng gần 18 tỷ USD.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "capital": [
+     {
+      "v": 456639,
+      "u": "https://vnexpress.net/hai-doanh-nghiep-muon-mua-mot-phan-du-an-vinhomes-global-gates-ha-long-5098776.html",
+      "s": "VnExpress",
+      "d": "2026-07-18",
+      "q": "Vinhomes Global Gate Hạ Long có diện tích hơn 6.200 ha, với tổng vốn đầu tư 456.639 tỷ đồng, tương ứng gần 18 tỷ USD.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "population": [
+     {
+      "v": 244000,
+      "u": "https://vnexpress.net/hai-doanh-nghiep-muon-mua-mot-phan-du-an-vinhomes-global-gates-ha-long-5098776.html",
+      "s": "VnExpress",
+      "d": "2026-07-18",
+      "q": "Theo quy hoạch, khu đô thị sẽ cung ứng ra thị trường hơn 55.000 sản phẩm, gồm căn hộ, condotel, shophouse, biệt thự và khách sạn, đáp ứng quy mô dân số hơn 244.000 người.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-30"
+  },
+  "starlake": {
+   "docs": {
+    "https://www.cushmanwakefield.com/en/vietnam/news/2026/06/the-retail-landscape-at-starlake-hanoi": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMGRWZnNxU3lJWTBCaXJjamtxWEg4Rm1jWWNSRUl4TEt5cWlvTE5ueXRONm9MbkJPWXcwZ2VnNVlKQWhiSkZOZW84czBZczk2WFdqZFdiMmZWTUl5b2FrdFRoMkV5RWV1ZTZpYW9DMWF6NmhCUGdxbzBFUm9NcTJWQjVvaVJ1RnF2VDFBQ2NhekR2bDFHaDlmX1FKbzZSNmt1RzNmOXFhR3VxUy02amhMSWdpejF0d3NtbHFzNnhMMlM?oc=5": "2026-12-30",
+    "https://cafef.vn/khu-do-thi-starlake-tay-ho-tay-khi-nha-khong-sat-mat-duong-lon-moi-la-noi-dang-song-188261201235739355.chn": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMilgJBVV95cUxPZzBfWWoyV0FOT2Vyd3ZMb2ZyTnJWaFZRa2x1M1VWRTRxakd2LXZmT1ZQaWJWS0VXRkI4WG5WLTRUdEF2OTZjUUczX1lkdzk5NDZ4b2JlSnJocmd2SkZGS2hrbk4wUnhrTm9ZWXhBWUNDeThzQ2JpZlV1OXdQQnA3WXBLbVJBTEFqRTBOTEp1Rlk3b1FKQU5sTFpiS1h1RElNU2EtZjA1WU5jQnRPMWJGbWRzRUt1dXgxeUFtMW1yM0lRUE8zZ1ZFdU9fcEdITmVvSHFRcjhmRGJ0djVNT2RwZmRVdnNLaGRwR1VsbGd4SXk5RFJUcHR3RG9MbC01N1dwRE5jcmRReHRaVnNzMjlmNEdVNS1nQQ?oc=5": "2026-12-30",
+    "https://cafebiz.vn/toan-canh-khu-vuc-tuyen-metro-hon-200000-ty-dong-se-di-qua-hang-loat-dai-do-thi-nhu-vinhomes-global-gate-starlake-tay-ho-tay-times-city-huong-loi-176260701112247065.chn": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWozM1Y5dERmYlF6eVdETjg5b3Vua2xsaHI3TkFNRGlRLUxpQXV1Qms0QVFib0FMbDRvX1JwSVNIcFVGNS1oeThQUkFVbDZfS1pzRXVlRHAtYUloOUFTUWUzV3p6bDJDcWw4dGtlTkhBMmRvUkNzaTZwN0RFWE1HY19yUEE2ZVJ2dDAxNkdFei12Q1h2NVFGajd3?oc=5": "2026-12-30",
+    "https://markettimes.vn/ha-noi-thu-hoi-va-giao-15-000-m2-tai-kdt-starlake-tay-ho-tay-74430.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPajBpTWl0TzRjbERQMVRpNlN6MzYzVDhqTGNXQWxJYm9fUnQ4WVJPMnl2bHBnd2pVSi1LMElaUTNOOXZ1czd2dUo1UjE1YnduOUhOS0FnV3c5ODJlU0FyQWdReFh4ZmZqMHdBVTVMQTJ1bWVDMkZWZ1RPNmRxb21JdlFTd29XZXBJdU9FczR6a2pXcU9aN2NHMUtuWEVKZlFfM2ZkNmM1aFRheFRtNkxVbDNKaktOWmQzeFlj?oc=5": "2026-12-30",
+    "https://vietnamfinance.vn/diem-ten-loat-du-an-nghin-ty-ram-ro-thi-cong-tai-dai-do-thi-starlake--tay-ho-tay-d120809.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYUJ3YVpqTXNsbUExYXkwODF3eTZhS1FUSWNGUnMyUHVVZ21aOXNFeTZCVUF6QWg3MDEzQVlvbmdpRE1qQzJYNVBrdzZfRVdHQk5QT1QwcjZvZFcwNzYxczhEcHdZYVhfY1g4dXl6RXM3UThpSk03Q0ZfbnVnQ2xZWldSWlZPLVNKR1R4bnpCWUZIN2RpR2xKcVRwcmkyeFd6Z0hFcVRSWFVQT01qYjJfWUYxczU0UzZ0dGtIbXRMZw?oc=5": "2026-12-30",
+    "https://cafef.vn/doanh-nghiep-100-von-han-quoc-lam-dai-ly-bat-dong-san-tai-du-an-starlake-tay-ho-tay-18824062710113573.chn": "2026-12-30"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 186.3,
+      "u": "https://www.cushmanwakefield.com/en/vietnam/news/2026/06/the-retail-landscape-at-starlake-hanoi",
+      "s": "Cushman & Wakefield",
+      "d": "2026-12-30",
+      "q": "The Starlake Tây Hồ Tây urban area (186.3 hectares) is rapidly positioning itself as Hanoi’s next-generation retail and commercial epicenter.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 186.3,
+      "u": "https://cafebiz.vn/toan-canh-khu-vuc-tuyen-metro-hon-200000-ty-dong-se-di-qua-hang-loat-dai-do-thi-nhu-vinhomes-global-gate-starlake-tay-ho-tay-times-city-huong-loi-176260701112247065.chn",
+      "s": "CafeBiz",
+      "d": "2026-07-01",
+      "q": "Khu đô thị Tây Hồ Tây (Starlake Tây Hồ Tây) có quy mô 186,3 ha, là một trong những khu đô thị hiện đại nhất phía Bắc Hà Nội.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 168,
+      "u": "https://markettimes.vn/ha-noi-thu-hoi-va-giao-15-000-m2-tai-kdt-starlake-tay-ho-tay-74430.html",
+      "s": "Tạp chí Nhịp sống thị trường",
+      "d": "2025-01-13",
+      "q": "Khu đô thị Tây Hồ Tây (tên thương mại Starlake) có quy mô hơn 168 ha, nằm trên các phường của quận Tây Hồ và Bắc Từ Liêm.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 186,
+      "u": "https://vietnamfinance.vn/diem-ten-loat-du-an-nghin-ty-ram-ro-thi-cong-tai-dai-do-thi-starlake--tay-ho-tay-d120809.html",
+      "s": "VietnamFinance",
+      "d": "2025-01-01",
+      "q": "(VNF) - Khu đô thị Tây Hồ Tây (tên thương mại Starlake) có quy mô hơn 186ha, nằm trên các phường của quận Tây Hồ và Bắc Từ Liêm, thành phố Hà Nội.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 162,
+      "u": "https://cafef.vn/doanh-nghiep-100-von-han-quoc-lam-dai-ly-bat-dong-san-tai-du-an-starlake-tay-ho-tay-18824062710113573.chn",
+      "s": "CafeF",
+      "d": "2024-06-27",
+      "q": "Dự án được thực hiện trên khu đất có diện tích hơn 162 ha, quy mô đầu tư khu đô thị hơn 30.000 tỷ đồng, tương đương 1,3 tỷ USD.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "apt": [
+     {
+      "v": [
+       100,
+       100
+      ],
+      "u": "https://markettimes.vn/ha-noi-thu-hoi-va-giao-15-000-m2-tai-kdt-starlake-tay-ho-tay-74430.html",
+      "s": "Tạp chí Nhịp sống thị trường",
+      "d": "2025-01-13",
+      "q": "Tại khu đô thị Tây Hồ Tây, các công trình nhà ở thấp tầng tại được rao bán khoảng 350 triệu - 400 triệu đồng mỗi m2, còn chung cư cũng trên 100 triệu đồng mỗi m2.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "low": [
+     {
+      "v": [
+       350,
+       400
+      ],
+      "u": "https://markettimes.vn/ha-noi-thu-hoi-va-giao-15-000-m2-tai-kdt-starlake-tay-ho-tay-74430.html",
+      "s": "Tạp chí Nhịp sống thị trường",
+      "d": "2025-01-13",
+      "q": "Tại khu đô thị Tây Hồ Tây, các công trình nhà ở thấp tầng tại được rao bán khoảng 350 triệu - 400 triệu đồng mỗi m2, còn chung cư cũng trên 100 triệu đồng mỗi m2.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": [
+       350,
+       400
+      ],
+      "u": "https://vietnamfinance.vn/diem-ten-loat-du-an-nghin-ty-ram-ro-thi-cong-tai-dai-do-thi-starlake--tay-ho-tay-d120809.html",
+      "s": "VietnamFinance",
+      "d": "2025-01-01",
+      "q": "Cụ thể, tại khu đô thị Starlake, các công trình nhà ở thấp tầng được rao bán khoảng 350-400 triệu đồng/m2.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "gla": [
+     {
+      "v": 600000,
+      "u": "https://vietnamfinance.vn/diem-ten-loat-du-an-nghin-ty-ram-ro-thi-cong-tai-dai-do-thi-starlake--tay-ho-tay-d120809.html",
+      "s": "VietnamFinance",
+      "d": "2025-01-01",
+      "q": "Trong thời gian tới, Starlake Tây Hồ Tây sẽ cung cấp một nguồn cung đáng kể với 600.000m2 sàn văn phòng và thương mại cho thị trường.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "capital": [
+     {
+      "v": 30000,
+      "u": "https://cafef.vn/doanh-nghiep-100-von-han-quoc-lam-dai-ly-bat-dong-san-tai-du-an-starlake-tay-ho-tay-18824062710113573.chn",
+      "s": "CafeF",
+      "d": "2024-06-27",
+      "q": "Dự án được thực hiện trên khu đất có diện tích hơn 162 ha, quy mô đầu tư khu đô thị hơn 30.000 tỷ đồng, tương đương 1,3 tỷ USD.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "population": [
+     {
+      "v": 24300,
+      "u": "https://cafef.vn/doanh-nghiep-100-von-han-quoc-lam-dai-ly-bat-dong-san-tai-du-an-starlake-tay-ho-tay-18824062710113573.chn",
+      "s": "CafeF",
+      "d": "2024-06-27",
+      "q": "Diện tích đất do Công ty THT thực hiện đầu tư xây dựng khoảng 161,19ha, quy mô dân số 24.300 người.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-30"
+  },
+  "ecopark": {
+   "docs": {
+    "https://batdongsan.com.vn/nha-dat-ban-khu-do-thi-ecopark/p2": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRmhxZmVlY0owV195ZkhJVVdfUi04VWVXcXN6YkhsTnE5SzBTOUZvU0dkTlplcHdpTDBOZ0pqQmR1MWd2MHgyZTdVZnZrcUhfZFFFRzJJcmExakpPNDV3M0JFSzNfRzdvY09JWk5GdjhoZnBZT0xUc1ZManlUbmRUZ2J6NmNLQlUtaTZhZlFBU1RQWkF3MC1QbDlETHlLWjNZQ1FBd1dyMy1xQWNDUHZNNjZyaVFnNW5qT0g2MEFHNXFCdHlNMHllUHZkbzNubEI5TTIta2o2TUxzeEp5a0x6ODJodUhocWEtZzdKUjVfMXBBaVBzdEpj?oc=5": "2026-12-30",
+    "https://cafef.vn/sau-khi-sun-group-tt-ecopark-eurowindow-do-bo-tinh-tung-rong-nhat-viet-nam-sap-co-sieu-du-an-hon-7200-ty-dong-rong-gan-175ha-188261221104155981.chn": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeGhqOV9CbGdUa2tPcWJDRjgzcHVqYVMwZjB6QXJYR3ZTYXdrbEtweUZUVjFxbXlKR0xwNGdfcUxaV0tyZzhybTVMemx1NUNZX01wakt1Vl80VlB6dFBtRDcydDJ0WW5RZzBsamdoclV1YTROdzJfV1lYTnAwV0Rpb2FDYTNpRGsyNW5hdWNkT2pnbE5mcF8ybExJN1hxVlp3VnNYWWZHVGN0MTcyek1vNDltSFY2ZlMzUkx1WVl2NkFyeER3STQ3SEhzVnJHU0llbHRiUVRfOU1EYk9jZDhYeEZxQzg?oc=5": "2026-12-30",
+    "https://cafef.vn/hung-yen-lay-y-kien-dieu-chinh-khu-do-thi-ecopark-gan-500ha-dich-chuyen-duong-vanh-dai-bo-sung-khong-gian-ngam-188261207155210201.chn": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMioAJBVV95cUxOZFVXRnkwbTBVQUU1RWVlc2lRV3JRSUJXUml1Y1Z4U1ZuR21ZaXV5cWYyZGZJNFROVVp1bUxFNGVpY2hMOER1Rk9ZYU9uekEtY0cwbUR2M3pPeUhoQ096Rmhtd0NpZkpMQU9BS1RJelUwdTczRDRpTEFGYnA2d3J0YndVazhicFQtSXJTZGFFWVhmSjlMdVF4Y0xHOFdSNHBRN3lWOFJNQVNYUmhLZlZycnJUYkZ2aU9iVHNGWWhvNVcxbmdZOXFYZlp0TkVPYUFxdy1CQ0NOY3JKeWlTVGgzTllZU3l1Qm5kVHJlOUdoaTE3eVQtZ0JzY0NNMEF4bklMVG16bVRpZGI3ZkwtQmNyemF3cFktQUxXTUFvS1ZvRzE?oc=5": "2026-12-30",
+    "https://cafef.vn/tinh-sat-vach-ha-noi-duoc-vingroup-kinh-bac-ecopark-do-ve-dau-tu-dang-dieu-chinh-quy-hoach-do-thi-gan-7939ha-dat-muc-tieu-len-do-thi-loai-ii-truoc-nam-2030-188261129070515226.chn": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVjZkbVNkMmRELVVzS2xiblhRUGNzMm1kV3Q0dWNxSUgzcEpMYzZjMnljQzQ5T1lOcWE2U1UybktkVnhWbXNFWHREV0lmU3NleHVMUXM2cXZPYlgwU01XN1lyWTg5NGNCS0NrcHE2UUExOUp3djVScXp5ckdYZFRXanJjTGFEOXdUZUNpbHNRS1JlSlF2VmJZbUZkaUJtV0F3dVVwa0h6MC1mQ28wOGpLX2Y4azcwaF80d1ZmU1dOc3pEUmNUZmhHbE5YZUFsZGdxNzN0YjJpZjBfbmdhaWI5cXZyc01vd0dGNHlzTEp4ZDBERWxEeWdwdk9xTW9sNmlZWjdEd0liOElUQQ?oc=5": "2026-12-30",
+    "https://cafef.vn/tinh-sat-vach-voi-tp-giau-nhat-viet-nam-duocloat-ong-lon-vingroup-ecopark-tt-group-do-bo-sap-co-kdt-moi-gan-265000-ty-dong-rong-hon-2600ha-188261025095733392.chn": "2026-12-30"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 499,
+      "u": "https://cafef.vn/hung-yen-lay-y-kien-dieu-chinh-khu-do-thi-ecopark-gan-500ha-dich-chuyen-duong-vanh-dai-bo-sung-khong-gian-ngam-188261207155210201.chn",
+      "s": "CafeF",
+      "d": "2026-12-07",
+      "q": "Ecopark có quy mô khoảng 499ha, nằm tại khu vực Văn Giang, Hưng Yên, phía Đông Hà Nội.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-30"
+  },
+  "eco-central-park": {
+   "docs": {
+    "https://batdongsan.com.vn/nha-dat-ban-eco-central-park": "2026-12-30"
+   },
+   "tra": "2026-12-30"
+  },
+  "the-parkland": {
+   "docs": {
+    "https://batdongsan.com.vn/nha-dat-ban-vinhomes-ocean-park-2": "2026-12-30"
+   },
+   "tra": "2026-12-30"
+  },
+  "masteri-grand-coast": {
+   "docs": {
+    "https://vnexpress.net/masterise-homes-ra-mat-7-toa-can-ho-moi-tai-ocean-park-2-5006108.html": "2026-12-30"
+   },
+   "facts": {
+    "towers": [
+     {
+      "v": 7,
+      "u": "https://vnexpress.net/masterise-homes-ra-mat-7-toa-can-ho-moi-tai-ocean-park-2-5006108.html",
+      "s": "VnExpress",
+      "d": "2026-12-30",
+      "q": "Masterise Homes phát triển dự án Masteri Grand Coast gồm 7 tòa tháp cao 27 tầng tại Ocean Park 2, hướng đến không gian sống khoáng đạt với hệ tiện ích cảnh quan liên hoàn.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-30"
+  },
+  "beverly-op1": {
+   "docs": {
+    "https://www.housenow.com.vn/news/gia-vinhomes-ocean-park-bang-gia-moi-nhat-tat-ca-phan-khu-263": "2026-12-30"
+   },
+   "facts": {
+    "price": [
+     {
+      "v": [
+       65,
+       85
+      ],
+      "u": "https://www.housenow.com.vn/news/gia-vinhomes-ocean-park-bang-gia-moi-nhat-tat-ca-phan-khu-263",
+      "s": "Housenow",
+      "d": "2026-12-30",
+      "q": "The Beverly: Giá trung bình 65 - 85 triệu/m².",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-30"
+  },
+  "zurich": {
+   "docs": {
+    "https://www.housenow.com.vn/news/gia-vinhomes-ocean-park-bang-gia-moi-nhat-tat-ca-phan-khu-263": "2026-12-30"
+   },
+   "facts": {
+    "price": [
+     {
+      "v": [
+       58,
+       75
+      ],
+      "u": "https://www.housenow.com.vn/news/gia-vinhomes-ocean-park-bang-gia-moi-nhat-tat-ca-phan-khu-263",
+      "s": "Housenow",
+      "d": "2026-12-30",
+      "q": "The Zurich: Giá trung bình 58 - 75 triệu/m².",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-30"
+  },
+  "london-paris": {
+   "docs": {
+    "https://www.housenow.com.vn/news/gia-vinhomes-ocean-park-bang-gia-moi-nhat-tat-ca-phan-khu-263": "2026-12-30"
+   },
+   "facts": {
+    "price": [
+     {
+      "v": [
+       50,
+       65
+      ],
+      "u": "https://www.housenow.com.vn/news/gia-vinhomes-ocean-park-bang-gia-moi-nhat-tat-ca-phan-khu-263",
+      "s": "Housenow",
+      "d": "2026-12-30",
+      "q": "The London & The Paris: Các tòa căn hộ mang phong cách châu Âu, giá dao động 50 - 65 triệu/m² .",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-30"
   }
  },
  "dien": {
+  "trump-hung-yen": {
+   "population": {
+    "v": 3500,
+    "src": [
+     [
+      "VnExpress",
+      "https://vnexpress.net/du-an-trump-international-hung-yen-duoc-giao-them-gan-81-ha-dat-5088158.html"
+     ]
+    ],
+    "d": "2026-06-21"
+   }
+  },
+  "global-gate": {
+   "capital": {
+    "v": 456639,
+    "src": [
+     [
+      "VnExpress",
+      "https://vnexpress.net/hai-doanh-nghiep-muon-mua-mot-phan-du-an-vinhomes-global-gates-ha-long-5098776.html"
+     ]
+    ],
+    "d": "2026-07-18"
+   },
+   "population": {
+    "v": 244000,
+    "src": [
+     [
+      "VnExpress",
+      "https://vnexpress.net/hai-doanh-nghiep-muon-mua-mot-phan-du-an-vinhomes-global-gates-ha-long-5098776.html"
+     ]
+    ],
+    "d": "2026-07-18"
+   }
+  },
+  "starlake": {
+   "capital": {
+    "v": 30000,
+    "src": [
+     [
+      "CafeF",
+      "https://cafef.vn/doanh-nghiep-100-von-han-quoc-lam-dai-ly-bat-dong-san-tai-du-an-starlake-tay-ho-tay-18824062710113573.chn"
+     ]
+    ],
+    "d": "2024-06-27"
+   },
+   "population": {
+    "v": 24300,
+    "src": [
+     [
+      "CafeF",
+      "https://cafef.vn/doanh-nghiep-100-von-han-quoc-lam-dai-ly-bat-dong-san-tai-du-an-starlake-tay-ho-tay-18824062710113573.chn"
+     ]
+    ],
+    "d": "2024-06-27"
+   }
+  },
   "wonder-city": {
    "capital": {
     "v": 18400,
@@ -799,6 +1244,10 @@
      [
       "VietnamFinance",
       "https://vietnamfinance.vn/hon-nua-nam-thi-cong-vinhomes-wonder-city-gio-ra-sao-d134871.html"
+     ],
+     [
+      "Thư Viện Nhà Đất",
+      "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-wonder-city-6090.html"
      ]
     ],
     "d": "2026-12-30",
