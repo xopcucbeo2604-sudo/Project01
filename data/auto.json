@@ -27,7 +27,7 @@
    "name": "Đô thị mới Phú Tân",
    "dev": "",
    "place": "",
-   "ha": 4187.0,
+   "ha": 4187,
    "src": [
     [
      "An Giang duyệt quy hoạch đô thị hơn 4.100 ha tại Phú Tân",
@@ -171,7 +171,7 @@
    "name": "Khu đô thị sinh thái và sân golf Mộc Châu",
    "dev": "",
    "place": "",
-   "ha": 686.0,
+   "ha": 686,
    "src": [
     [
      "Sơn La gọi đầu tư khu đô thị sinh thái và sân golf Mộc Châu",
@@ -235,7 +235,7 @@
    "name": "Vinhomes Global Centre",
    "dev": "",
    "place": "Hà Nội",
-   "ha": 2850.0,
+   "ha": 2850,
    "src": [
     [
      "Hà Nội giao hơn 2.850 ha đất làm khu đô thị lớn nhất Việt Nam",
@@ -365,8 +365,7 @@
    "docs": {
     "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-wonder-city-6090.html": "2026-12-30",
     "https://cafef.vn/masterise-group-ra-mat-toa-sky-tower-b-tai-trung-tam-wonder-city-188261228203102492.chn": "2026-12-30"
-   },
-   "tra": "2026-12-30"
+   }
   },
   "green-paradise": {
    "docs": {
@@ -757,20 +756,9 @@
       "d": "2026-12-28",
       "q": "Các sản phẩm bất động sản tại Trump International Hưng Yên, chủ yếu là biệt thự, được định vị ở phân khúc cao cấp và siêu sang (premium và ultra-luxury), với mức giá dự kiến khoảng 100-200 triệu đồng/"
      }
-    ],
-    "population": [
-     {
-      "v": 3500,
-      "u": "https://vnexpress.net/du-an-trump-international-hung-yen-duoc-giao-them-gan-81-ha-dat-5088158.html",
-      "s": "VnExpress",
-      "d": "2026-06-21",
-      "q": "Theo quy hoạch, dự án gồm 4 tiểu khu, trong đó hai khu dân cư sinh thái gắn với sân golf cao cấp và sân golf sinh thái có quy mô dân số lần lượt 3.500 và 1.800 người.",
-      "ai": "Gemini Lite"
-     }
     ]
    },
-   "last": "2026-12-30",
-   "tra": "2026-12-30"
+   "last": "2026-12-30"
   },
   "aqua-city": {
    "docs": {
@@ -882,38 +870,9 @@
       "d": "2026-11-18",
       "q": "Theo thông tin giới thiệu dự án, Vinhomes Global Gate có quy mô khoảng 385ha, với nhiều loại hình bất động sản như biệt thự, nhà liền kề, shophouse và các sản phẩm nhà ở khác được triển khai theo từng",
       "ai": "Gemini Lite"
-     },
-     {
-      "v": 6200,
-      "u": "https://vnexpress.net/hai-doanh-nghiep-muon-mua-mot-phan-du-an-vinhomes-global-gates-ha-long-5098776.html",
-      "s": "VnExpress",
-      "d": "2026-07-18",
-      "q": "Vinhomes Global Gate Hạ Long có diện tích hơn 6.200 ha, với tổng vốn đầu tư 456.639 tỷ đồng, tương ứng gần 18 tỷ USD.",
-      "ai": "Gemini Lite"
-     }
-    ],
-    "capital": [
-     {
-      "v": 456639,
-      "u": "https://vnexpress.net/hai-doanh-nghiep-muon-mua-mot-phan-du-an-vinhomes-global-gates-ha-long-5098776.html",
-      "s": "VnExpress",
-      "d": "2026-07-18",
-      "q": "Vinhomes Global Gate Hạ Long có diện tích hơn 6.200 ha, với tổng vốn đầu tư 456.639 tỷ đồng, tương ứng gần 18 tỷ USD.",
-      "ai": "Gemini Lite"
-     }
-    ],
-    "population": [
-     {
-      "v": 244000,
-      "u": "https://vnexpress.net/hai-doanh-nghiep-muon-mua-mot-phan-du-an-vinhomes-global-gates-ha-long-5098776.html",
-      "s": "VnExpress",
-      "d": "2026-07-18",
-      "q": "Theo quy hoạch, khu đô thị sẽ cung ứng ra thị trường hơn 55.000 sản phẩm, gồm căn hộ, condotel, shophouse, biệt thự và khách sạn, đáp ứng quy mô dân số hơn 244.000 người.",
-      "ai": "Gemini Lite"
      }
     ]
-   },
-   "tra": "2026-12-30"
+   }
   },
   "starlake": {
    "docs": {
@@ -1039,8 +998,7 @@
       "ai": "Gemini Lite"
      }
     ]
-   },
-   "tra": "2026-12-30"
+   }
   },
   "ecopark": {
    "docs": {
@@ -1065,20 +1023,17 @@
       "ai": "Gemini Lite"
      }
     ]
-   },
-   "tra": "2026-12-30"
+   }
   },
   "eco-central-park": {
    "docs": {
     "https://batdongsan.com.vn/nha-dat-ban-eco-central-park": "2026-12-30"
-   },
-   "tra": "2026-12-30"
+   }
   },
   "the-parkland": {
    "docs": {
     "https://batdongsan.com.vn/nha-dat-ban-vinhomes-ocean-park-2": "2026-12-30"
-   },
-   "tra": "2026-12-30"
+   }
   },
   "masteri-grand-coast": {
    "docs": {
@@ -1163,40 +1118,6 @@
   }
  },
  "dien": {
-  "trump-hung-yen": {
-   "population": {
-    "v": 3500,
-    "src": [
-     [
-      "VnExpress",
-      "https://vnexpress.net/du-an-trump-international-hung-yen-duoc-giao-them-gan-81-ha-dat-5088158.html"
-     ]
-    ],
-    "d": "2026-06-21"
-   }
-  },
-  "global-gate": {
-   "capital": {
-    "v": 456639,
-    "src": [
-     [
-      "VnExpress",
-      "https://vnexpress.net/hai-doanh-nghiep-muon-mua-mot-phan-du-an-vinhomes-global-gates-ha-long-5098776.html"
-     ]
-    ],
-    "d": "2026-07-18"
-   },
-   "population": {
-    "v": 244000,
-    "src": [
-     [
-      "VnExpress",
-      "https://vnexpress.net/hai-doanh-nghiep-muon-mua-mot-phan-du-an-vinhomes-global-gates-ha-long-5098776.html"
-     ]
-    ],
-    "d": "2026-07-18"
-   }
-  },
   "starlake": {
    "capital": {
     "v": 30000,
