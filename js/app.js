@@ -41,8 +41,15 @@ const show=(v,tab)=>{document.querySelectorAll('main>section').forEach(s=>s.hidd
   const c=document.querySelector('nav a[aria-current]');if(c)c.parentNode.scrollLeft=c.offsetLeft-c.parentNode.offsetLeft-40};
 {const h=location.hash.slice(1);show(VIEWS.includes(h)?h:VIEWS[0],VIEWS.includes(h)?h:VIEWS[0])}
 
-Promise.all(['news','projects','apartments','world','units'].map(load)).then(([N,D,A,W,UN])=>{
+Promise.all([...['news','projects','apartments','world','units'].map(load),load('auto').catch(()=>({}))]).then(([N,D,A,W,UN,AU])=>{
   const PJ=D.projects,AP=A.items,byId=Object.fromEntries(PJ.map(p=>[p.id,p]));
+  // Số liệu tự động (data/auto.json) chỉ lấp ô còn trống, không đè số nhập tay.
+  PJ.forEach(p=>Object.entries(AU.dien?.[p.id]||{}).forEach(([k,x])=>{if(p[k]==null&&!(k==='capital'&&p.capitalText)){p[k]=x.v;(p.auto??={})[k]=x;if(k==='units'&&x.note)p.unitsNote=x.note}}));
+  const FN={ha:['Quy mô',' ha'],capital:['Vốn đầu tư',' tỷ đồng'],units:['Số căn',' căn'],population:['Dân số dự kiến',' người'],density:['Mật độ xây dựng','%'],green:['Cây xanh, mặt nước','%'],gla:['Diện tích cho thuê',' m²'],apt:['Giá căn hộ',' triệu/m²'],low:['Giá thấp tầng',' triệu/m²']};
+  const fv=(k,v)=>(Array.isArray(v)?rng(v):n(v,1))+FN[k][1];
+  const autoBox=p=>{const a=Object.entries(p.auto||{}).filter(([k])=>FN[k]),l=Object.entries(AU.lech?.[p.id]||{}).filter(([k])=>FN[k]&&p[k]==null);
+    return (a.length?`<h2>Số liệu tự động cập nhật</h2><p class="note">Máy đọc từ các nguồn dưới đây, chưa có người kiểm tra.</p>${facts(a.map(([k,x])=>[FN[k][0],`${fv(k,x.v)}${x.note?` (${esc(x.note)})`:''}<div class="meta">${x.src.map(([s,u])=>ext(u,s)).join(', ')}, ${day(x.d)}</div>`]))}`:'')+
+      (l.length?`<h2>Các nguồn ghi khác nhau</h2><p class="note">Chưa đưa vào hồ sơ vì các nguồn lệch nhau.</p>${facts(l.map(([k,q])=>[FN[k][0],q.map(x=>`${fv(k,x.v)} <span class="meta">${ext(x.u,x.s)}, ${day(x.d)}</span>`).join('<br>')]))}`:'')};
   const items=N.items.slice().sort((a,b)=>new Date(b.date)-new Date(a.date));
   const link=p=>`<a href="#du-an/${p.id}">${esc(p.name)}</a>`;
   const kname=a=>a.kdt?byId[a.kdt].name:'Độc lập';
@@ -109,6 +116,9 @@ Promise.all(['news','projects','apartments','world','units'].map(load)).then(([N
     $('lib').innerHTML=(gr?byDist(l).map(([t,ds])=>`<section class="prov"><h2>${esc(t)} <small>${ds.reduce((x,d)=>x+d[1].length,0)} khu đô thị</small></h2><div class="dists">${ds.map(([h,q])=>`<div class="dist" style="--n:${q.length}"><h3 class="dh">${esc(h)} <small>${q.length}</small></h3><div class="cards">${q.map(pcard).join('')}</div></div>`).join('')}</div></section>`).join(''):l.map(pcard).join(''))||'<p>Không có dự án nào khớp bộ lọc.</p>';
   };
   ['f-dist','f-group','f-concept','f-seg','f-region','f-gla','f-sort'].forEach(i=>$(i).onchange=lib);lib();
+
+  const MOI=AU.moi||[];$('newP').hidden=!MOI.length;
+  $('newList').innerHTML=MOI.slice(0,30).map(m=>`<tr><td><b>${esc(m.name)}</b></td><td>${esc(m.dev)||NONE}</td><td>${esc(m.place)||NONE}</td><td class="r">${m.ha?n(m.ha,1):NONE}</td><td>${m.src.slice(0,2).map(([t,u,s,d])=>`${ext(u,t)} <span class="meta">${esc(s)}, ${day(d)}</span>`).join('<br>')}</td></tr>`).join('');
 
   /* ---------- Chung cư ---------- */
   const kd=PJ.filter(p=>inKdt(p.id).length).sort((a,b)=>inKdt(b.id).length-inKdt(a.id).length);
@@ -271,7 +281,7 @@ Promise.all(['news','projects','apartments','world','units'].map(load)).then(([N
   const profile=p=>{
     const l=sortP(inKdt(p.id)),g=groups(p),sim=[...new Set([...g.same,...g.price.map(x=>x[0]),...g.reg])].slice(0,4);
     $('v-ho-so').innerHTML=`<p class="crumb"><a href="#khu-do-thi">Khu đô thị</a> / ${esc(p.name)}</p><div class="hero"><div>${pic(p.img,p.name,1)}</div><div><h1>${esc(p.name)}</h1><p class="lead">${esc(p.tagline)}. ${esc(p.dev)}, ${esc(p.place)}.</p>${facts([['Tình trạng',esc(p.status)],['Quận, huyện cũ',esc(cuTxt(p.cu))],['Quy mô',p.ha&&n(p.ha,1)+' ha'],['Vốn đầu tư',p.capital?n(p.capital)+' tỷ đồng':esc(p.capitalText)],['Số căn',p.units&&n(p.units)+(p.unitsNote?`<div class="meta">${esc(p.unitsNote)}</div>`:'')],['Dân số dự kiến',p.population&&n(p.population)+' người'],['Giá căn hộ',p.apt&&rng(p.apt,p.aptFrom)+' triệu/m²'],['Giá thấp tầng',p.low&&rng(p.low)+' triệu/m²'],['Diện tích cho thuê',p.gla&&n(p.gla)+' m²'+(p.glaNote?`<div class="meta">${esc(p.glaNote)}</div>`:'')],['Mật độ xây dựng',p.density&&n(p.density,1)+'%'],['Cây xanh, mặt nước',p.green&&'khoảng '+p.green+'%'],['Concept',p.concepts.map(c=>CON[c]).join(', ')]])}<div class="act"><button type="button" class="btn" data-base="${p.id}">So sánh với dự án khác</button>${l.length>1?`<button type="button" class="btn" data-k="${p.id}">So sánh ${l.length} chung cư trong khu</button>`:''}</div></div></div>
-    <div class="cols"><div><h2>Chiến lược bán hàng</h2><p>${esc(p.sales)||NONE}</p><p class="note">Tóm tắt và nhận định từ các nguồn bên dưới.</p><h2>Tiến độ</h2><p>${esc(p.progress)||NONE}</p>${p.note?`<h2>Lưu ý số liệu</h2><p>${esc(p.note)}</p>`:''}${srcs(p)}</div><div>${l.length?`<h2>Chung cư trong khu</h2>${aptTable(l)}`:''}${related(p.kw,p.name)}</div></div>
+    <div class="cols"><div><h2>Chiến lược bán hàng</h2><p>${esc(p.sales)||NONE}</p><p class="note">Tóm tắt và nhận định từ các nguồn bên dưới.</p><h2>Tiến độ</h2><p>${esc(p.progress)||NONE}</p>${p.note?`<h2>Lưu ý số liệu</h2><p>${esc(p.note)}</p>`:''}${srcs(p)}${autoBox(p)}</div><div>${l.length?`<h2>Chung cư trong khu</h2>${aptTable(l)}`:''}${related(p.kw,p.name)}</div></div>
     <div class="sec"><h2>Dự án tương đồng</h2></div><div class="cards">${sim.map(pcard).join('')}</div>`;
   };
   const aprofile=a=>{
