@@ -1,0 +1,117 @@
+{
+ "updated": null,
+ "moi": [],
+ "nguon": {
+  "wonder-city": {
+   "facts": {
+    "capital": [
+     {
+      "v": 18400,
+      "u": "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html",
+      "s": "CafeLand",
+      "d": "2026-12-30"
+     },
+     {
+      "v": 18400,
+      "u": "https://vietnamfinance.vn/hon-nua-nam-thi-cong-vinhomes-wonder-city-gio-ra-sao-d134871.html",
+      "s": "VietnamFinance",
+      "d": "2026-12-30"
+     }
+    ],
+    "units": [
+     {
+      "v": 2250,
+      "u": "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html",
+      "s": "CafeLand",
+      "d": "2026-12-30",
+      "loai": "thap-tang"
+     },
+     {
+      "v": 2300,
+      "u": "https://vietnamfinance.vn/hon-nua-nam-thi-cong-vinhomes-wonder-city-gio-ra-sao-d134871.html",
+      "s": "VietnamFinance",
+      "d": "2026-12-30",
+      "loai": "thap-tang"
+     }
+    ],
+    "population": [
+     {
+      "v": 12248,
+      "u": "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html",
+      "s": "CafeLand",
+      "d": "2026-12-30"
+     }
+    ],
+    "low": [
+     {
+      "v": [
+       130,
+       259.6
+      ],
+      "u": "https://batdongsan.com.vn/du-an-khu-phuc-hop-dan-phuong/vinhomes-wonder-city-pj2764",
+      "s": "Batdongsan.com.vn",
+      "d": "2026-12-30"
+     }
+    ]
+   },
+   "docs": {}
+  }
+ },
+ "dien": {
+  "wonder-city": {
+   "capital": {
+    "v": 18400,
+    "src": [
+     [
+      "CafeLand",
+      "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html"
+     ],
+     [
+      "VietnamFinance",
+      "https://vietnamfinance.vn/hon-nua-nam-thi-cong-vinhomes-wonder-city-gio-ra-sao-d134871.html"
+     ]
+    ],
+    "d": "2026-12-30"
+   },
+   "units": {
+    "v": 2250,
+    "src": [
+     [
+      "CafeLand",
+      "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html"
+     ],
+     [
+      "VietnamFinance",
+      "https://vietnamfinance.vn/hon-nua-nam-thi-cong-vinhomes-wonder-city-gio-ra-sao-d134871.html"
+     ]
+    ],
+    "d": "2026-12-30",
+    "note": "chỉ tính thấp tầng"
+   },
+   "population": {
+    "v": 12248,
+    "src": [
+     [
+      "CafeLand",
+      "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html"
+     ]
+    ],
+    "d": "2026-12-30"
+   },
+   "low": {
+    "v": [
+     130,
+     259.6
+    ],
+    "src": [
+     [
+      "Batdongsan.com.vn",
+      "https://batdongsan.com.vn/du-an-khu-phuc-hop-dan-phuong/vinhomes-wonder-city-pj2764"
+     ]
+    ],
+    "d": "2026-12-30"
+   }
+  }
+ },
+ "lech": {}
+}
