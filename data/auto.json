@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:07+07:00",
+ "updated": "2026-12-31T06:50+07:00",
  "moi": [
   {
    "name": "The Park Avenue",
@@ -69,6 +69,22 @@
     ]
    ],
    "first": "2026-12-30",
+   "last": "2026-12-30"
+  },
+  {
+   "name": "Cocobay Đà Nẵng",
+   "dev": "",
+   "place": "Đà Nẵng",
+   "ha": null,
+   "src": [
+    [
+     "Tin mới về siêu dự án Cocobay Đà Nẵng",
+     "https://cafef.vn/tin-moi-ve-sieu-du-an-cocobay-da-nang-188261230154746058.chn",
+     "CafeF",
+     "2026-12-30"
+    ]
+   ],
+   "first": "2026-12-31",
    "last": "2026-12-30"
   },
   {
@@ -474,7 +490,8 @@
      }
     ]
    },
-   "last": "2026-12-30"
+   "last": "2026-12-30",
+   "tra": "2026-12-24"
   },
   "royal-island": {
    "docs": {
@@ -1344,6 +1361,370 @@
     ]
    },
    "tra": "2026-12-30"
+  },
+  "binh-minh": {
+   "docs": {
+    "https://cafef.vn/ha-noi-duyet-khu-do-thi-111000-ty-dong-cua-vinhomes-he-lo-quy-dat-khung-tai-dinh-cu-mo-rong-quoc-lo-1a-188261116180942812.chn": "2026-12-31",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQnpSRm9mb2c3aTFrX1l3TWdWSUlXNHZsVUp4YXhKVC1xN3ZySjlRUVNaS1JZYmJHUFJ4QV9hNVJKd1dpZGxwUllPMU9TelB3My1rLVlRZ0o2ZjJJM1cwQWY5Q0pQVk9NeUdMT3NDSWJwVk5sTE1QaFhxVnF0aXZWbFVzSmw3VzFBakQyTWdxR3paekdkWml0SGRLa21VMUoxRmlhc3RYVTNVTlA0OVlmZkNqUzBpcWJIYk9Z?oc=5": "2026-12-31",
+    "https://24hmoney.vn/news/cong-bo-quy-hoach-1-500-khu-do-thi-da-muc-tieu-binh-minh-tam-hung-cua-vinhomes-c3a2863069.html": "2026-12-31"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 598,
+      "u": "https://cafef.vn/ha-noi-duyet-khu-do-thi-111000-ty-dong-cua-vinhomes-he-lo-quy-dat-khung-tai-dinh-cu-mo-rong-quoc-lo-1a-188261116180942812.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Theo quyết định của UBND TP Hà Nội, Khu đô thị đa mục tiêu Bình Minh - Tam Hưng có tổng diện tích khoảng 598ha, nằm trên địa bàn hai xã Bình Minh và Tam Hưng.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 598.2,
+      "u": "https://24hmoney.vn/news/cong-bo-quy-hoach-1-500-khu-do-thi-da-muc-tieu-binh-minh-tam-hung-cua-vinhomes-c3a2863069.html",
+      "s": "24HMoney",
+      "d": "2026-11-26",
+      "q": "Theo quyết định phê duyệt quy hoạch của UBND TP Hà Nội ngày 15/10 và quyết định chấp thuận chủ trương đầu tư ngày 11/11/2026, dự án có quy mô tổng thể khoảng 598,2 ha do CTCP Vinhomes làm nhà đầu tư.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "capital": [
+     {
+      "v": 111137,
+      "u": "https://cafef.vn/ha-noi-duyet-khu-do-thi-111000-ty-dong-cua-vinhomes-he-lo-quy-dat-khung-tai-dinh-cu-mo-rong-quoc-lo-1a-188261116180942812.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Dự án có tổng mức đầu tư sơ bộ 111.137 tỷ đồng.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 111137,
+      "u": "https://24hmoney.vn/news/cong-bo-quy-hoach-1-500-khu-do-thi-da-muc-tieu-binh-minh-tam-hung-cua-vinhomes-c3a2863069.html",
+      "s": "24HMoney",
+      "d": "2026-11-26",
+      "q": "Dự án có tổng vốn đầu tư dự kiến khoảng 111.137 tỷ đồng, hướng tới mục tiêu phát triển khu đô thị đa chức năng hiện đại, đóng góp chỉ tiêu nhà ở xã hội (NOXH) và tạo quỹ nhà tái định cư cho khu vực.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "population": [
+     {
+      "v": 105000,
+      "u": "https://cafef.vn/ha-noi-duyet-khu-do-thi-111000-ty-dong-cua-vinhomes-he-lo-quy-dat-khung-tai-dinh-cu-mo-rong-quoc-lo-1a-188261116180942812.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Theo kế hoạch công bố, dự án dự kiến hoàn thành vào năm 2030, đáp ứng nhu cầu an cư cho hơn 105.000 người.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-31"
+  },
+  "dong-anh-thu-lam": {
+   "docs": {
+    "https://cafef.vn/khu-do-thi-rong-hon-736ha-quy-mo-200000-nguoi-tai-tp-giau-nhat-mien-bac-dang-tang-toc-trien-khai-da-gpmb-khoang-530ha-chuan-bi-xay-dung-khu-nha-o-voi-chi-phi-gan-19000-ty-dong-188261110103438958.chn": "2026-12-31"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 736,
+      "u": "https://cafef.vn/khu-do-thi-rong-hon-736ha-quy-mo-200000-nguoi-tai-tp-giau-nhat-mien-bac-dang-tang-toc-trien-khai-da-gpmb-khoang-530ha-chuan-bi-xay-dung-khu-nha-o-voi-chi-phi-gan-19000-ty-dong-188261110103438958.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Theo quy hoạch, khu đô thị có tổng diện tích khoảng 736ha, gồm 3 khu đất thuộc các phân khu đô thị E2-3 và XB-2.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "capital": [
+     {
+      "v": 60500,
+      "u": "https://cafef.vn/khu-do-thi-rong-hon-736ha-quy-mo-200000-nguoi-tai-tp-giau-nhat-mien-bac-dang-tang-toc-trien-khai-da-gpmb-khoang-530ha-chuan-bi-xay-dung-khu-nha-o-voi-chi-phi-gan-19000-ty-dong-188261110103438958.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Tổng vốn đầu tư của dự án được công bố khoảng 60.500 tỷ đồng, thời gian triển khai từ quý I/2026 đến quý III/2029.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "population": [
+     {
+      "v": 200000,
+      "u": "https://cafef.vn/khu-do-thi-rong-hon-736ha-quy-mo-200000-nguoi-tai-tp-giau-nhat-mien-bac-dang-tang-toc-trien-khai-da-gpmb-khoang-530ha-chuan-bi-xay-dung-khu-nha-o-voi-chi-phi-gan-19000-ty-dong-188261110103438958.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Với quy mô này, dự án dự kiến đáp ứng nhu cầu sinh sống của khoảng 200.000 người.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-31"
+  },
+  "ocean-park-1": {
+   "docs": {
+    "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-ocean-park-gia-lam-1596.html": "2026-12-31",
+    "https://www.housenow.com.vn/news/gia-vinhomes-ocean-park-bang-gia-moi-nhat-tat-ca-phan-khu-263": "2026-12-31",
+    "https://tuoitre.vn/capitaland-development-khoi-cong-the-senique-hanoi-20241017172251675.htm": "2026-12-31"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 423.6,
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-ocean-park-gia-lam-1596.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2026-12-31",
+      "q": "Tổng diện tích đất dự án: 423.6 ha",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "density": [
+     {
+      "v": 19.2,
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-ocean-park-gia-lam-1596.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2026-12-31",
+      "q": "Mật độ xây dựng: 19.2%",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "apt": [
+     {
+      "v": [
+       47.5,
+       71.6
+      ],
+      "u": "https://www.housenow.com.vn/news/gia-vinhomes-ocean-park-bang-gia-moi-nhat-tat-ca-phan-khu-263",
+      "s": "Housenow",
+      "d": "2026-12-31",
+      "q": "Mức giá giao dịch trung bình tại đại đô thị Vinhomes Ocean Park hiện đang dao động trong khoảng 47.5 - 71.6 triệu/m² tùy thuộc vào loại hình sản phẩm và vị trí phân khu.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-31"
+  },
+  "phu-my-hung": {
+   "docs": {
+    "https://cafef.vn/chim-co-trong-sach-do-dua-nhau-keo-ve-mot-khu-do-thi-duoc-menh-danh-la-khu-nha-giau-mat-do-xay-dung-chi-26-danh-174-ha-lam-cay-xanh-va-ho-nuoc-188260914183550145.chn": "2026-12-31",
+    "https://tuoitre.vn/tu-cong-truong-triton-crown-den-dien-mao-moi-ho-ban-nguyet-100261104143428334.htm": "2026-12-31"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 400,
+      "u": "https://cafef.vn/chim-co-trong-sach-do-dua-nhau-keo-ve-mot-khu-do-thi-duoc-menh-danh-la-khu-nha-giau-mat-do-xay-dung-chi-26-danh-174-ha-lam-cay-xanh-va-ho-nuoc-188260914183550145.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Khu trung tâm đô thị hiện có quy mô hơn 400 ha, mật độ xây dựng khoảng 26%.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "density": [
+     {
+      "v": 26,
+      "u": "https://cafef.vn/chim-co-trong-sach-do-dua-nhau-keo-ve-mot-khu-do-thi-duoc-menh-danh-la-khu-nha-giau-mat-do-xay-dung-chi-26-danh-174-ha-lam-cay-xanh-va-ho-nuoc-188260914183550145.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Khu trung tâm đô thị hiện có quy mô hơn 400 ha, mật độ xây dựng khoảng 26%.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-31"
+  },
+  "bac-thang-long": {
+   "docs": {
+    "https://cafef.vn/lo-dien-phuong-an-thiet-ke-khu-can-ho-thuong-mai-gia-tu-4x-trieu-m2-tai-du-an-100000-ty-cua-lien-danh-sunshine-group-188261228133153158.chn": "2026-12-31",
+    "https://dantri.com.vn/bat-dong-san/ha-noi-chap-thuan-dau-tu-khu-do-thi-gan-100000-ty-dong-20261031211701034.htm": "2026-12-31"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 465,
+      "u": "https://cafef.vn/lo-dien-phuong-an-thiet-ke-khu-can-ho-thuong-mai-gia-tu-4x-trieu-m2-tai-du-an-100000-ty-cua-lien-danh-sunshine-group-188261228133153158.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Với quy mô hơn 465 ha, tổng vốn đầu tư gần 100.000 tỷ đồng, đáp ứng nhu cầu an cư cho gần 10 vạn người, dự án được kỳ vọng tái thiết một Hà Nội mới nơi phía Bắc Thủ đô",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 465.4,
+      "u": "https://dantri.com.vn/bat-dong-san/ha-noi-chap-thuan-dau-tu-khu-do-thi-gan-100000-ty-dong-20261031211701034.htm",
+      "s": "Dân trí",
+      "d": "2026-12-31",
+      "q": "Theo quyết định, khu đô thị có tổng diện tích khoảng 465,45ha, trong đó diện tích nghiên cứu dự án khoảng 375,36ha.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "capital": [
+     {
+      "v": 100000,
+      "u": "https://cafef.vn/lo-dien-phuong-an-thiet-ke-khu-can-ho-thuong-mai-gia-tu-4x-trieu-m2-tai-du-an-100000-ty-cua-lien-danh-sunshine-group-188261228133153158.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Với quy mô hơn 465 ha, tổng vốn đầu tư gần 100.000 tỷ đồng, đáp ứng nhu cầu an cư cho gần 10 vạn người, dự án được kỳ vọng tái thiết một Hà Nội mới nơi phía Bắc Thủ đô",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 99788,
+      "u": "https://dantri.com.vn/bat-dong-san/ha-noi-chap-thuan-dau-tu-khu-do-thi-gan-100000-ty-dong-20261031211701034.htm",
+      "s": "Dân trí",
+      "d": "2026-12-31",
+      "q": "Dự án có tổng vốn đầu tư dự kiến khoảng 99.788 tỷ đồng, do liên danh 5 nhà đầu tư thực hiện, gồm Tổng công ty Đầu tư và Phát triển nhà Hà Nội (HANDICO), Công ty cổ phần Tập đoàn Sunshine, Công ty TNHH",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "population": [
+     {
+      "v": 100000,
+      "u": "https://cafef.vn/lo-dien-phuong-an-thiet-ke-khu-can-ho-thuong-mai-gia-tu-4x-trieu-m2-tai-du-an-100000-ty-cua-lien-danh-sunshine-group-188261228133153158.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Với quy mô hơn 465 ha, tổng vốn đầu tư gần 100.000 tỷ đồng, đáp ứng nhu cầu an cư cho gần 10 vạn người, dự án được kỳ vọng tái thiết một Hà Nội mới nơi phía Bắc Thủ đô",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 97492,
+      "u": "https://dantri.com.vn/bat-dong-san/ha-noi-chap-thuan-dau-tu-khu-do-thi-gan-100000-ty-dong-20261031211701034.htm",
+      "s": "Dân trí",
+      "d": "2026-12-31",
+      "q": "Quy mô dân số dự kiến khoảng 97.492 người.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "green": [
+     {
+      "v": 60,
+      "u": "https://cafef.vn/lo-dien-phuong-an-thiet-ke-khu-can-ho-thuong-mai-gia-tu-4x-trieu-m2-tai-du-an-100000-ty-cua-lien-danh-sunshine-group-188261228133153158.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Theo quy hoạch chung, hơn 60% quỹ đất toàn khu được ưu tiên cho không gian sinh thái, cây xanh, mặt nước, giao thông và hạ tầng kỹ thuật.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-31"
+  },
+  "sapphire-sc": {
+   "docs": {
+    "https://www.housenow.com.vn/can-ho-chung-cu/vinhomes-smart-city": "2026-12-31"
+   },
+   "tra": "2026-12-31"
+  },
+  "triton-crown": {
+   "docs": {
+    "https://tuoitre.vn/tu-cong-truong-triton-crown-den-dien-mao-moi-ho-ban-nguyet-100261104143428334.htm": "2026-12-31"
+   },
+   "facts": {
+    "units": [
+     {
+      "v": 329,
+      "u": "https://tuoitre.vn/tu-cong-truong-triton-crown-den-dien-mao-moi-ho-ban-nguyet-100261104143428334.htm",
+      "s": "Tuổi Trẻ",
+      "d": "2026-12-31",
+      "q": "Dự án do Handel Architects (New York) thiết kế, gồm hai tòa tháp với tổng cộng 329 căn hộ và cửa hàng thương mại.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-31"
+  },
+  "btl-canho": {
+   "docs": {
+    "https://cafef.vn/lo-dien-phuong-an-thiet-ke-khu-can-ho-thuong-mai-gia-tu-4x-trieu-m2-tai-du-an-100000-ty-cua-lien-danh-sunshine-group-188261228133153158.chn": "2026-12-31"
+   },
+   "facts": {
+    "towers": [
+     {
+      "v": 40,
+      "u": "https://cafef.vn/lo-dien-phuong-an-thiet-ke-khu-can-ho-thuong-mai-gia-tu-4x-trieu-m2-tai-du-an-100000-ty-cua-lien-danh-sunshine-group-188261228133153158.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Các toà tháp quy mô cao nhất lên tới 40 tầng được thiết kế linh hoạt, tận dụng cấu trúc đa cánh nhằm mở rộng các hướng tiếp xúc với thiên nhiên, tăng khả năng đón sáng và thông gió tự nhiên.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "size": [
+     {
+      "v": [
+       30,
+       80
+      ],
+      "u": "https://cafef.vn/lo-dien-phuong-an-thiet-ke-khu-can-ho-thuong-mai-gia-tu-4x-trieu-m2-tai-du-an-100000-ty-cua-lien-danh-sunshine-group-188261228133153158.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "từ căn studio hơn 30 m², căn hộ 1 phòng ngủ mở rộng đến các căn 2–3 phòng ngủ. Trong đó, căn hộ 2 phòng ngủ (72–80 m²) – dòng sản phẩm phù hợp với các gia đình trẻ – chiếm gần 70% tại một số tổ hợp.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-31"
+  },
+  "masteri-grand-view": {
+   "docs": {
+    "https://thuviennhadat.vn/du-an-bat-dong-san/masteri-grand-view-5815.html": "2026-12-31"
+   },
+   "facts": {
+    "units": [
+     {
+      "v": 616,
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/masteri-grand-view-5815.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2026-12-31",
+      "q": "mang đến không gian sống đẳng cấp với 616 căn hộ cao cấp.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "handover": [
+     {
+      "v": "2026",
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/masteri-grand-view-5815.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2026-12-31",
+      "q": "+ Thời gian bàn giao: Dự kiến năm 2026",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-31"
+  },
+  "the-victoria": {
+   "docs": {
+    "https://www.housenow.com.vn/can-ho-chung-cu/vinhomes-smart-city": "2026-12-31",
+    "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn": "2026-12-31"
+   },
+   "facts": {
+    "units": [
+     {
+      "v": 1836,
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Một dự án khác của MIK Group là phân khu The Victoria thuộc Vinhomes Smart City (phường Tây Mỗ, quận Nam Từ Liêm) với khoảng 1.836 căn hộ.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "price": [
+     {
+      "v": [
+       80,
+       85
+      ],
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Dự kiến giá bán căn hộ 80-85 triệu đồng/m2, bàn giao vào năm 2027.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "handover": [
+     {
+      "v": "2027",
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2026-12-31",
+      "q": "Dự kiến giá bán căn hộ 80-85 triệu đồng/m2, bàn giao vào năm 2027.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-31"
   }
  },
  "dien": {
@@ -1450,6 +1831,30 @@
     "d": "2026-12-30"
    }
   },
+  "bac-thang-long": {
+   "green": {
+    "v": 60,
+    "src": [
+     [
+      "CafeF",
+      "https://cafef.vn/lo-dien-phuong-an-thiet-ke-khu-can-ho-thuong-mai-gia-tu-4x-trieu-m2-tai-du-an-100000-ty-cua-lien-danh-sunshine-group-188261228133153158.chn"
+     ]
+    ],
+    "d": "2026-12-31"
+   }
+  },
+  "phu-my-hung": {
+   "ha": {
+    "v": 400,
+    "src": [
+     [
+      "CafeF",
+      "https://cafef.vn/chim-co-trong-sach-do-dua-nhau-keo-ve-mot-khu-do-thi-duoc-menh-danh-la-khu-nha-giau-mat-do-xay-dung-chi-26-danh-174-ha-lam-cay-xanh-va-ho-nuoc-188260914183550145.chn"
+     ]
+    ],
+    "d": "2026-12-31"
+   }
+  },
   "zenpark": {
    "size": {
     "v": [
@@ -1489,10 +1894,26 @@
     ],
     "d": "2026-12-30"
    }
+  },
+  "btl-canho": {
+   "towers": {
+    "v": 40,
+    "src": [
+     [
+      "CafeF",
+      "https://cafef.vn/lo-dien-phuong-an-thiet-ke-khu-can-ho-thuong-mai-gia-tu-4x-trieu-m2-tai-du-an-100000-ty-cua-lien-danh-sunshine-group-188261228133153158.chn"
+     ]
+    ],
+    "d": "2026-12-31"
+   }
   }
  },
  "lech": {},
  "tin_da_xet": {
+  "https://cafef.vn/thanh-tra-chinh-phu-chi-diem-nghen-cua-16-du-an-gan-6600-ty-dong-tai-lang-son-188261230204119074.chn": "2026-12-31",
+  "https://cafef.vn/vien-kiem-sat-nhan-dan-khu-vuc-6-tphcm-phoi-hop-ban-giao-hon-21ha-dat-cong-188261230203947383.chn": "2026-12-31",
+  "https://cafef.vn/vinhomes-len-ke-hoach-phat-hanh-gan-5600-ty-dong-trai-phieu-188261230155839083.chn": "2026-12-31",
+  "https://cafef.vn/tin-moi-ve-sieu-du-an-cocobay-da-nang-188261230154746058.chn": "2026-12-31",
   "https://vnexpress.net/nha-xa-hoi-cua-vinhomes-tai-hung-yen-du-dieu-kien-mo-ban-5161718.html": "2026-12-30",
   "https://cafef.vn/vingroup-huy-dong-6000-nguoi-cung-hang-tram-may-moc-thi-cong-tuyen-duong-rong-90m-ket-noi-trung-tam-ha-noi-toi-dai-do-thi-hon-9100-ha-so-huu-san-van-dong-lon-nhat-the-gioi-188261230144812112.chn": "2026-12-30",
   "https://cafef.vn/dong-thai-moi-nhat-cua-novaland-tai-lo-dat-vang-trung-tam-tphcm-188261230153024586.chn": "2026-12-30",
