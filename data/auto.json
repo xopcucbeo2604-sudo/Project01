@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:04+07:00",
+ "updated": "2027-01-01T06:51+07:00",
  "moi": [
   {
    "name": "Đô thị mới Phú Tân",
@@ -69,6 +69,22 @@
     ]
    ],
    "first": "2026-12-31",
+   "last": "2026-12-31"
+  },
+  {
+   "name": "Cyra Estero Quy Nhon",
+   "dev": "CNT Group",
+   "place": "",
+   "ha": null,
+   "src": [
+    [
+     "CNT Group tổ chức thành công sự kiện giới thiệu dự án Cyra Estero Quy Nhon",
+     "https://cafef.vn/cnt-group-to-chuc-thanh-cong-su-kien-gioi-thieu-du-an-cyra-estero-quy-nhon-188261231192203239.chn",
+     "CafeF",
+     "2026-12-31"
+    ]
+   ],
+   "first": "2027-01-01",
    "last": "2026-12-31"
   },
   {
@@ -436,7 +452,7 @@
     "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-wonder-city-6090.html": "2026-12-30",
     "https://cafef.vn/masterise-group-ra-mat-toa-sky-tower-b-tai-trung-tam-wonder-city-188261228203102492.chn": "2026-12-30"
    },
-   "tra": "2026-12-23"
+   "tra": "2026-12-25"
   },
   "green-paradise": {
    "docs": {
@@ -546,7 +562,7 @@
     ]
    },
    "last": "2026-12-30",
-   "tra": "2026-12-24"
+   "tra": "2026-12-25"
   },
   "royal-island": {
    "docs": {
@@ -556,7 +572,13 @@
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLURlMGJBSDBNM2pTS0xidnQ2aXh0MkNqX1F1bVNGV3h5UE9HUnRkMjFWbVRTOXRDa3FkemE5U3B4YkdMdGJsYmY3U3VMQ0NlVEtERHVmdXYwSDJyTzJlWVFDRGJuZWtXbnRoNkRoS2RtRlVfR0ExanpMcjF4ZXR6Uk5mU1k0U1hQUXM2YXQzZ1BPVWVYOXBxNVJ0Sm5FM1ZPWXZZRTg0REhyZUh2ZE1xNXAxcEhodFZFVkxjTDZ3WDhOdkZPbENZRGFnN3I?oc=5": "2026-12-30",
     "https://kinhtemoitruong.vn/so-huu-dinh-thu-tai-khu-dong-vip-kinh-do-vinhomes-royal-island-ve-nha-cung-la-bat-dau-ky-nghi-120938.html": "2026-12-30",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSkRRUWYxdXp4aXNhbjR2VWh3WFBHTTJkYVZfeld3TkxSVTVqOFBtYlNiNEtqMEVQaHJNeG9zaW9lTTEtT0FIdXBpb1MxeFR2VEtHVUtyUVVWRTl6RWluaVZCaDhkR29mWTNNTTF5OHlDLVFzWmdXbzlvb2ZiR0c1ejUwU1REWmw4U2FUSzJaOUNTZ2hlQWN6M2E0YmcxcGxQWEc1WDU1c1pXaUtzYW1idW1FbmIzTUZ6YzNEMjNraw?oc=5": "2026-12-30",
-    "https://www.vietnam.vn/chuan-song-tinh-hoa-dua-vinhomes-royal-island-thanh-chon-an-cu-xung-tam-cho-gioi-thanh-dat-dat-cang": "2026-12-30"
+    "https://www.vietnam.vn/chuan-song-tinh-hoa-dua-vinhomes-royal-island-thanh-chon-an-cu-xung-tam-cho-gioi-thanh-dat-dat-cang": "2026-12-30",
+    "https://reatimes.vn/print/vinhomes-royal-island-tu-thanh-pho-ben-kia-song-den-trung-tam-trong-long-hai-phong-202250418183903123.htm": "2027-01-01",
+    "https://vietnambiz.vn/cac-du-an-giup-vinhomes-dat-doanh-so-hon-4-ty-usd-202512817432391.htm": "2027-01-01",
+    "https://cafeland.vn/du-an/vinhomes-royal-island-du-an-khu-do-thi-tai-dao-vu-yen-hai-phong-4430.html": "2027-01-01",
+    "https://market.vinhomes.vn/du-an/vinhomes-royal-island": "2027-01-01",
+    "https://market.vinhomes.vn/en/du-an/vinhomes-royal-island": "2027-01-01",
+    "https://vietnamnet.vn/vinhomes-royal-island-hut-gioi-thuong-luu-2278116.html": "2027-01-01"
    },
    "facts": {
     "ha": [
@@ -580,6 +602,38 @@
       "s": "Vietnam.vn",
       "d": "2026-12-29",
       "q": "Trên đảo Vũ Yên rộng khoảng 880 ha, mỗi ngày sống trở thành hành trình tận hưởng, đồng thời bồi đắp giá trị tài sản và di sản cho nhiều thế hệ."
+     },
+     {
+      "v": 887,
+      "u": "https://vietnambiz.vn/cac-du-an-giup-vinhomes-dat-doanh-so-hon-4-ty-usd-202512817432391.htm",
+      "s": "vietnambiz.vn",
+      "d": "2027-01-01",
+      "q": "Vinhomes Royal Island thuộc đảo Vũ Yên, TP Hải Phòng là dự án mới được ra mắt của Vinhomes, có quy mô 887 ha",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 877,
+      "u": "https://cafeland.vn/du-an/vinhomes-royal-island-du-an-khu-do-thi-tai-dao-vu-yen-hai-phong-4430.html",
+      "s": "CafeLand",
+      "d": "2027-01-01",
+      "q": "Tổng diện tích đất 877ha",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 877,
+      "u": "https://market.vinhomes.vn/du-an/vinhomes-royal-island",
+      "s": "market.vinhomes.vn",
+      "d": "2027-01-01",
+      "q": "Vinhomes Royal Island với quy mô 877ha hiện đang xác lập chuẩn mực sống thượng lưu mới tại Hải Phòng nhờ hệ sinh thái tiện ích \"All-in-one\" đẳng cấp quốc tế.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 877,
+      "u": "https://market.vinhomes.vn/en/du-an/vinhomes-royal-island",
+      "s": "market.vinhomes.vn",
+      "d": "2027-01-01",
+      "q": "Vinhomes Royal Island với quy mô 877ha hiện đang xác lập chuẩn mực sống thượng lưu mới tại Hải Phòng nhờ hệ sinh thái tiện ích \"All-in-one\" đẳng cấp quốc tế.",
+      "ai": "Gemini Lite"
      }
     ],
     "capital": [
@@ -589,6 +643,14 @@
       "s": "Thư Viện Nhà Đất",
       "d": "2026-12-30",
       "q": "Tổng mức đầu tư dự kiến:44 nghìn tỷ đồng"
+     },
+     {
+      "v": 55870,
+      "u": "https://cafeland.vn/du-an/vinhomes-royal-island-du-an-khu-do-thi-tai-dao-vu-yen-hai-phong-4430.html",
+      "s": "CafeLand",
+      "d": "2027-01-01",
+      "q": "Tổng vốn đầu tư 55.870 tỷ đồng",
+      "ai": "Gemini Lite"
      }
     ],
     "population": [
@@ -598,10 +660,40 @@
       "s": "Thư Viện Nhà Đất",
       "d": "2026-12-30",
       "q": "Số lượng dân số dự kiến: khoảng 33,600 người"
+     },
+     {
+      "v": 61200,
+      "u": "https://cafeland.vn/du-an/vinhomes-royal-island-du-an-khu-do-thi-tai-dao-vu-yen-hai-phong-4430.html",
+      "s": "CafeLand",
+      "d": "2027-01-01",
+      "q": "Quy mô dân số 61.200 người",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "units": [
+     {
+      "v": 8324,
+      "u": "https://cafeland.vn/du-an/vinhomes-royal-island-du-an-khu-do-thi-tai-dao-vu-yen-hai-phong-4430.html",
+      "s": "CafeLand",
+      "d": "2027-01-01",
+      "q": "Số lượng sản phẩm 8.324 nhà ở thấp tầng",
+      "ai": "Gemini Lite",
+      "loai": "thap-tang"
+     }
+    ],
+    "density": [
+     {
+      "v": 22.5,
+      "u": "https://cafeland.vn/du-an/vinhomes-royal-island-du-an-khu-do-thi-tai-dao-vu-yen-hai-phong-4430.html",
+      "s": "CafeLand",
+      "d": "2027-01-01",
+      "q": "Mật độ xây dựng 22,53%",
+      "ai": "Gemini Lite"
      }
     ]
    },
-   "last": "2026-12-30"
+   "last": "2026-12-30",
+   "tra": "2027-01-01"
   },
   "sun-urban-city": {
    "docs": {
@@ -1208,13 +1300,13 @@
      }
     ]
    },
-   "tra": "2026-12-23"
+   "tra": "2026-12-25"
   },
   "eco-central-park": {
    "docs": {
     "https://batdongsan.com.vn/nha-dat-ban-eco-central-park": "2026-12-30"
    },
-   "tra": "2026-12-23"
+   "tra": "2026-12-25"
   },
   "the-parkland": {
    "docs": {
@@ -1924,9 +2016,236 @@
     ]
    },
    "tra": "2026-12-31"
+  },
+  "global-city": {
+   "docs": {
+    "https://residential.cbrevietnam.com/en-US/the-global-city-1": "2027-01-01",
+    "https://nhadautu.vn/the-global-city-new-downtown-trong-long-thanh-pho-d66026.html": "2027-01-01",
+    "https://thuviennhadat.vn/du-an-bat-dong-san/the-global-city-2060.html": "2027-01-01",
+    "https://phuongnamrealty.com/thi-truong-bat-dong-san-tphcm/": "2027-01-01"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 117.4,
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/the-global-city-2060.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2027-01-01",
+      "q": "Quy mô\n117.4 ha",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "density": [
+     {
+      "v": 28,
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/the-global-city-2060.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2027-01-01",
+      "q": "Mật độ xây dựng\n28 %",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "units": [
+     {
+      "v": 12000,
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/the-global-city-2060.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2027-01-01",
+      "q": "Dự kiến cung cấp ra thị trường 12.000 sản phẩm nhà ở gồm:",
+      "ai": "Gemini Lite",
+      "loai": "tong"
+     }
+    ]
+   },
+   "tra": "2027-01-01"
+  },
+  "nelson": {
+   "docs": {
+    "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn": "2027-01-01"
+   },
+   "facts": {
+    "units": [
+     {
+      "v": 175,
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Dự án có quy mô gồm 27 tầng nổi + 3 tầng hầm, với 175 căn hộ.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "price": [
+     {
+      "v": [
+       140,
+       150
+      ],
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Dự kiến giá bán căn hộ 140-150 triệu đồng/m2, bàn giao vào quý III/2025.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "handover": [
+     {
+      "v": "quý III/2025",
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Dự kiến giá bán căn hộ 140-150 triệu đồng/m2, bàn giao vào quý III/2025.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2027-01-01"
+  },
+  "endless-skyline": {
+   "docs": {
+    "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn": "2027-01-01"
+   },
+   "facts": {
+    "units": [
+     {
+      "v": 150,
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Cũng tại phường Phú Thượng (quận Tây Hồ) dự án Endless Skyline West Lake trên mặt đường Võ Chí Công do Công ty cổ phần Nam Hưng làm chủ đầu tư có tổng vốn đầu tư gần 1.000 tỷ đồng. Dự án được thiết kế",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "towers": [
+     {
+      "v": 27,
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Dự án được thiết kế 27 tầng nổi và 4 tầng hầm với 150 căn hộ.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "price": [
+     {
+      "v": [
+       95,
+       120
+      ],
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Dự kiến giá bán căn hộ 95-120 triệu đồng/m2, bàn giao vào quý II/2025.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "handover": [
+     {
+      "v": "quý II/2025",
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Dự kiến giá bán căn hộ 95-120 triệu đồng/m2, bàn giao vào quý II/2025.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2027-01-01"
+  },
+  "ninety": {
+   "docs": {
+    "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn": "2027-01-01"
+   },
+   "facts": {
+    "units": [
+     {
+      "v": 480,
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Tọa lạc tại 90 đường Láng (phường Ngã Tư Sở, quận Đống Đa), dự án The Ninety Complex do Công ty TNHH Thương mại Ánh Sao làm chủ đầu tư có quy mô 4 tầng hầm, 27 tầng nổi với 480 căn hộ.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "price": [
+     {
+      "v": [
+       80,
+       90
+      ],
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Dự kiến giá bán căn hộ 80-90 triệu đồng/m2, bàn giao vào quý I/2025.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "handover": [
+     {
+      "v": "quý I/2025",
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Dự kiến giá bán căn hộ 80-90 triệu đồng/m2, bàn giao vào quý I/2025.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2027-01-01"
+  },
+  "masteri-park-place": {
+   "docs": {
+    "https://batdongsan.com.vn/ban-can-ho-chung-cu-masteri-park-place": "2027-01-01",
+    "https://thuviennhadat.vn/bat-dong-san/review-3-du-an-can-ho-cao-cap-tai-nam-rach-chiec-tp-hcm-25522.html": "2027-01-01",
+    "https://cafef.vn/masterise-homes-ra-mat-khu-can-ho-masteri-park-place-tai-the-global-city-188251017133228809.chn": "2027-01-01"
+   },
+   "facts": {
+    "price": [
+     {
+      "v": [
+       131,
+       152
+      ],
+      "u": "https://thuviennhadat.vn/bat-dong-san/review-3-du-an-can-ho-cao-cap-tai-nam-rach-chiec-tp-hcm-25522.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2027-01-01",
+      "q": "Masteri Park Place (The Global City) 131 – 152 (đã VAT & phí bảo trì)",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "towers": [
+     {
+      "v": 4,
+      "u": "https://cafef.vn/masterise-homes-ra-mat-khu-can-ho-masteri-park-place-tai-the-global-city-188251017133228809.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Masteri Park Place được quy hoạch gồm 04 tòa tháp căn hộ cao cấp, đa dạng loại hình căn hộ từ 1 - 2 - 3 - 4 phòng ngủ đến penthouse, duplex, cùng tòa tháp văn phòng hạng sang, bố trí hài hòa cùng hệ t",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2027-01-01"
+  },
+  "masteri-trinity-square": {
+   "docs": {
+    "https://batdongsan.com.vn/du-an-can-ho-chung-cu-van-giang-hy/masteri-trinity-square-pj6274": "2027-01-01",
+    "https://cafef.vn/toan-canh-34-toa-chung-cu-cua-masterise-tai-phia-dong-ha-noi-doc-quyen-can-ho-tai-2-dai-do-thi-quy-mo-hang-chuc-nghin-can-188250920202101159.chn": "2027-01-01"
+   },
+   "tra": "2027-01-01"
   }
  },
  "dien": {
+  "royal-island": {
+   "density": {
+    "v": 22.5,
+    "src": [
+     [
+      "CafeLand",
+      "https://cafeland.vn/du-an/vinhomes-royal-island-du-an-khu-do-thi-tai-dao-vu-yen-hai-phong-4430.html"
+     ]
+    ],
+    "d": "2027-01-01"
+   }
+  },
   "trump-hung-yen": {
    "population": {
     "v": 32365,
@@ -2120,10 +2439,25 @@
     ],
     "d": "2026-12-31"
    }
+  },
+  "endless-skyline": {
+   "towers": {
+    "v": 27,
+    "src": [
+     [
+      "CafeF",
+      "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn"
+     ]
+    ],
+    "d": "2027-01-01"
+   }
   }
  },
  "lech": {},
  "tin_da_xet": {
+  "https://cafef.vn/bat-nguoi-dan-ong-lua-ban-16-ha-dat-rung-o-phu-quoc-chiem-doat-96-ty-dong-188261231194435051.chn": "2027-01-01",
+  "https://cafef.vn/cnt-group-to-chuc-thanh-cong-su-kien-gioi-thieu-du-an-cyra-estero-quy-nhon-188261231192203239.chn": "2027-01-01",
+  "https://vnexpress.net/ha-noi-de-xuat-them-4-du-an-nha-o-cho-thue-5162332.html": "2027-01-01",
   "https://cafef.vn/casa-villa-tai-blanca-city-tu-ngoi-nha-ben-bien-den-tai-san-da-gia-tri-188261231150953799.chn": "2026-12-31",
   "https://cafef.vn/xem-xet-cap-so-hong-cho-nguoi-mua-nha-tai-3-du-an-o-tphcm-1882612311418513.chn": "2026-12-31",
   "https://cafef.vn/loat-du-an-nha-o-xa-hoi-o-bac-ninh-bung-hang-gia-tu-76-trieu-dong-m-188261231143358963.chn": "2026-12-31",
