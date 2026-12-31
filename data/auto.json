@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-31T06:50+07:00",
+ "updated": "2026-12-31T18:04+07:00",
  "moi": [
+  {
+   "name": "Đô thị mới Phú Tân",
+   "dev": "",
+   "place": "",
+   "ha": 4187,
+   "src": [
+    [
+     "Tỉnh sở hữu đảo ngọc nổi tiếng thế giới, được Sun Group và Vingroup tìm tới đầu tư, sắp có thêm khu đô thị rộng gấp hơn 21 lần phường Hoàn Kiếm",
+     "https://cafef.vn/tinh-so-huu-dao-ngoc-noi-tieng-the-gioi-duoc-sun-group-va-vingroup-tim-toi-dau-tu-sap-co-them-khu-do-thi-rong-gap-hon-21-lan-phuong-hoan-kiem-188261230220029135.chn",
+     "CafeF",
+     "2026-12-31"
+    ],
+    [
+     "An Giang duyệt quy hoạch đô thị hơn 4.100 ha tại Phú Tân",
+     "https://vnexpress.net/an-giang-duyet-quy-hoach-do-thi-hon-4-100-ha-tai-phu-tan-5161688.html",
+     "VnExpress",
+     "2026-12-30"
+    ]
+   ],
+   "first": "2026-12-30",
+   "last": "2026-12-31"
+  },
+  {
+   "name": "Blanca City",
+   "dev": "",
+   "place": "",
+   "ha": null,
+   "src": [
+    [
+     "‏Casa Villa tại Blanca City: Từ ngôi nhà bên biển đến tài sản đa giá trị ‏",
+     "https://cafef.vn/casa-villa-tai-blanca-city-tu-ngoi-nha-ben-bien-den-tai-san-da-gia-tri-188261231150953799.chn",
+     "CafeF",
+     "2026-12-31"
+    ]
+   ],
+   "first": "2026-12-31",
+   "last": "2026-12-31"
+  },
+  {
+   "name": "Sunshine Santorini Mui Ne",
+   "dev": "Sunshine Group",
+   "place": "phường Mũi Né, tỉnh Lâm Đồng",
+   "ha": null,
+   "src": [
+    [
+     "Chỉ trong hơn 1 tuần, Sunshine Group liên tiếp khởi công hai tổ hợp nghỉ dưỡng cao cấp tại Mũi Né, định hình điểm đến đậm chất Santorini",
+     "https://cafef.vn/chi-trong-hon-1-tuan-sunshine-group-lien-tiep-khoi-cong-hai-to-hop-nghi-duong-cao-cap-tai-mui-ne-dinh-hinh-diem-den-dam-chat-santorini-188261231130836648.chn",
+     "CafeF",
+     "2026-12-31"
+    ]
+   ],
+   "first": "2026-12-31",
+   "last": "2026-12-31"
+  },
+  {
+   "name": "Khu văn hóa lịch sử và du lịch Minh Châu",
+   "dev": "Vingroup",
+   "place": "",
+   "ha": 204,
+   "src": [
+    [
+     "Thông tin mới nhất về dự án hơn 204ha tại xã đảo duy nhất Hà Nội do Vingroup của tỷ phú Phạm Nhật Vượng đề xuất đầu tư",
+     "https://cafef.vn/thong-tin-moi-nhat-ve-du-an-hon-204ha-tai-xa-dao-duy-nhat-ha-noi-do-vingroup-cua-ty-phu-pham-nhat-vuong-de-xuat-dau-tu-188261231104942668.chn",
+     "CafeF",
+     "2026-12-31"
+    ]
+   ],
+   "first": "2026-12-31",
+   "last": "2026-12-31"
+  },
   {
    "name": "The Park Avenue",
    "dev": "Novaland",
@@ -18,22 +88,6 @@
      "https://vnexpress.net/ra-mat-khu-can-ho-thuong-mai-the-park-avenue-5160555.html",
      "VnExpress",
      "2026-12-26"
-    ]
-   ],
-   "first": "2026-12-30",
-   "last": "2026-12-30"
-  },
-  {
-   "name": "Đô thị mới Phú Tân",
-   "dev": "",
-   "place": "",
-   "ha": 4187,
-   "src": [
-    [
-     "An Giang duyệt quy hoạch đô thị hơn 4.100 ha tại Phú Tân",
-     "https://vnexpress.net/an-giang-duyet-quy-hoach-do-thi-hon-4-100-ha-tai-phu-tan-5161688.html",
-     "VnExpress",
-     "2026-12-30"
     ]
    ],
    "first": "2026-12-30",
@@ -466,7 +520,8 @@
      }
     ]
    },
-   "last": "2026-12-30"
+   "last": "2026-12-30",
+   "tra": "2026-12-24"
   },
   "ocean-park-2": {
    "docs": {
@@ -618,7 +673,8 @@
      }
     ]
    },
-   "last": "2026-12-30"
+   "last": "2026-12-30",
+   "tra": "2026-12-24"
   },
   "trump-hung-yen": {
    "docs": {
@@ -891,7 +947,8 @@
      }
     ]
    },
-   "last": "2026-12-30"
+   "last": "2026-12-30",
+   "tra": "2026-12-24"
   },
   "waterpoint": {
    "docs": {
@@ -927,7 +984,8 @@
      }
     ]
    },
-   "last": "2026-12-30"
+   "last": "2026-12-30",
+   "tra": "2026-12-24"
   },
   "global-gate": {
    "docs": {
@@ -1725,6 +1783,147 @@
     ]
    },
    "tra": "2026-12-31"
+  },
+  "grand-park": {
+   "docs": {
+    "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-grand-park-3628.html": "2026-12-31",
+    "https://thuvienphapluat.vn/phap-luat-nha-dat/thong-tin-mua-ban-nha-dat-tai-du-an-vinhomes-grand-park-thu-duc-tphcm-moi-nhat-thang-32026-16383.html": "2026-12-31",
+    "https://theinvestor.vn/vincom-retail-opens-new-shopping-malls-in-hcmc-bac-giang-province-d11479.html": "2026-12-31"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 272,
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-grand-park-3628.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2026-12-31",
+      "q": "Dự án được xây dựng với quy mô lên tới 272ha, tạo nên một khu đô thị hiện đại, thông minh và tích hợp đầy đủ tiện ích sống cho hàng chục ngàn cư dân.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "density": [
+     {
+      "v": 22.5,
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-grand-park-3628.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2026-12-31",
+      "q": "Mật độ xây dựng 22.53 %",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "apt": [
+     {
+      "v": [
+       30,
+       88
+      ],
+      "u": "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-grand-park-3628.html",
+      "s": "Thư Viện Nhà Đất",
+      "d": "2026-12-31",
+      "q": "Giá trên đơn vị 30 triệu - 88 triệu VND/m²",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-31"
+  },
+  "smart-city": {
+   "docs": {
+    "https://finhay.com.vn/vinhomes-smart-city": "2026-12-31",
+    "https://hanoitimes.vn/vincom-mega-mall-smart-city-launched-in-hanoi-320655.html": "2026-12-31",
+    "https://cafef.vn/vinhomes-duoc-giao-dat-de-trien-khai-du-an-trong-khu-do-thi-phia-tay-ha-noi-cua-ty-phu-pham-nhat-vuong-188260608170027171.chn": "2026-12-31"
+   },
+   "facts": {
+    "ha": [
+     {
+      "v": 280,
+      "u": "https://finhay.com.vn/vinhomes-smart-city",
+      "s": "Finhay",
+      "d": "2026-12-31",
+      "q": "nơi công nghệ hiện đại hòa quyện cùng không gian sống xanh trên quy mô lên đến 280ha.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "density": [
+     {
+      "v": 14.7,
+      "u": "https://finhay.com.vn/vinhomes-smart-city",
+      "s": "Finhay",
+      "d": "2026-12-31",
+      "q": "Với mật độ xây dựng chỉ 14.7%, phần lớn diện tích được dành cho cây xanh, mặt nước và tiện ích cộng đồng.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "green": [
+     {
+      "v": 56.8,
+      "u": "https://finhay.com.vn/vinhomes-smart-city",
+      "s": "Finhay",
+      "d": "2026-12-31",
+      "q": "Với 56.8ha dành cho mặt nước và cây xanh, Vinhomes Smart City mang đến môi trường sống trong lành giữa lòng đô thị.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-31"
+  },
+  "opus-one": {
+   "docs": {
+    "https://tuoitre.vn/vinhomes-va-samty-to-chuc-le-cat-cat-noc-4-toa-thap-the-opus-one-du-kien-ban-giao-tu-quy-1-2026-20250731192035396.htm": "2026-12-31",
+    "https://vnexpress.net/vinhomes-ra-mat-can-ho-the-opus-one-4786432.html": "2026-12-31"
+   },
+   "tra": "2026-12-31"
+  },
+  "masteri-centre-point": {
+   "docs": {
+    "https://batdongsan.com.vn/du-an-khu-phuc-hop-quan-9/vinhomes-grand-park-pj2711": "2026-12-31"
+   },
+   "tra": "2026-12-24"
+  },
+  "haven-park": {
+   "docs": {
+    "https://batdongsan.com.vn/ban-can-ho-chung-cu-khu-do-thi-ecopark": "2026-12-31"
+   },
+   "tra": "2026-12-24"
+  },
+  "masteri-sky-quarter": {
+   "docs": {
+    "https://batdongsan.com.vn/ban-can-ho-chung-cu-masteri-sky-quarter": "2026-12-31",
+    "https://vnexpress.net/ra-mat-toa-thap-sky-tower-b-tai-wonder-city-5160956.html": "2026-12-31"
+   },
+   "tra": "2026-12-31"
+  },
+  "art-residence": {
+   "docs": {
+    "https://theleader.vn/can-ho-sun-group-nam-ha-noi-lap-day-hon-90-chi-sau-mot-nam-d48063.html": "2026-12-31",
+    "https://vnexpress.net/ra-mat-can-ho-nghe-thuat-art-residence-tai-sun-urban-city-ha-nam-4789644.html": "2026-12-31"
+   },
+   "facts": {
+    "handover": [
+     {
+      "v": "đầu năm 2026",
+      "u": "https://theleader.vn/can-ho-sun-group-nam-ha-noi-lap-day-hon-90-chi-sau-mot-nam-d48063.html",
+      "s": "TheLEADER",
+      "d": "2026-12-31",
+      "q": "Nhận căn hộ Art Residence từ đầu năm 2026, gia đình kiến trúc sư Nguyễn Văn Cường chỉ mất khoảng 1-2 tháng hoàn thiện nội thất trước khi chuyển vào tổ ấm mới tại Sun Urban City.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "size": [
+     {
+      "v": [
+       29,
+       55
+      ],
+      "u": "https://vnexpress.net/ra-mat-can-ho-nghe-thuat-art-residence-tai-sun-urban-city-ha-nam-4789644.html",
+      "s": "VnExpress",
+      "d": "2026-12-31",
+      "q": "Các căn hộ bao gồm các loại: 29m2, 45m2 và 55m2, được tùy biến để thêm không gian ngủ khi cần thiết.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2026-12-31"
   }
  },
  "dien": {
@@ -1870,6 +2069,21 @@
     "d": "2026-12-30"
    }
   },
+  "art-residence": {
+   "size": {
+    "v": [
+     29,
+     55
+    ],
+    "src": [
+     [
+      "VnExpress",
+      "https://vnexpress.net/ra-mat-can-ho-nghe-thuat-art-residence-tai-sun-urban-city-ha-nam-4789644.html"
+     ]
+    ],
+    "d": "2026-12-31"
+   }
+  },
   "the-aristo": {
    "size": {
     "v": [
@@ -1910,6 +2124,22 @@
  },
  "lech": {},
  "tin_da_xet": {
+  "https://cafef.vn/casa-villa-tai-blanca-city-tu-ngoi-nha-ben-bien-den-tai-san-da-gia-tri-188261231150953799.chn": "2026-12-31",
+  "https://cafef.vn/xem-xet-cap-so-hong-cho-nguoi-mua-nha-tai-3-du-an-o-tphcm-1882612311418513.chn": "2026-12-31",
+  "https://cafef.vn/loat-du-an-nha-o-xa-hoi-o-bac-ninh-bung-hang-gia-tu-76-trieu-dong-m-188261231143358963.chn": "2026-12-31",
+  "https://cafef.vn/global-invest-duoc-giao-dat-tai-phuong-long-bien-lam-du-an-nha-o-xa-hoi-188261231132810051.chn": "2026-12-31",
+  "https://cafef.vn/thanh-pho-giau-nhat-mien-bac-dang-xay-nut-giao-4-tang-hien-dai-ket-noi-hai-tuyen-duong-rong-90m-va-120m-dan-toi-sieu-do-thi-hon-9100-ha-so-huu-san-van-dong-lon-nhat-the-gioi-18826123114191829.chn": "2026-12-31",
+  "https://cafef.vn/chi-trong-hon-1-tuan-sunshine-group-lien-tiep-khoi-cong-hai-to-hop-nghi-duong-cao-cap-tai-mui-ne-dinh-hinh-diem-den-dam-chat-santorini-188261231130836648.chn": "2026-12-31",
+  "https://tuoitre.vn/phuong-binh-quoi-tphcm-hoan-thanh-ban-giao-mat-bang-chung-cu-thanh-da-100261231102514309.htm": "2026-12-31",
+  "https://cafef.vn/thong-tin-moi-nhat-ve-du-an-hon-204ha-tai-xa-dao-duy-nhat-ha-noi-do-vingroup-cua-ty-phu-pham-nhat-vuong-de-xuat-dau-tu-188261231104942668.chn": "2026-12-31",
+  "https://tuoitre.vn/du-an-duong-noi-cau-vuot-song-huong-cham-dut-hop-dong-voi-nha-thau-cham-tien-do-100261231085733184.htm": "2026-12-31",
+  "https://cafef.vn/novaland-bao-lai-nghin-ty-dong-tien-van-am-nang-ne-188261231072616575.chn": "2026-12-31",
+  "https://cafef.vn/cac-du-an-giao-thong-tai-ha-noi-tap-trung-nguon-luc-som-dua-cac-cong-trinh-vao-khai-thac-188261231074420648.chn": "2026-12-31",
+  "https://cafef.vn/tu-phep-cong-dia-gioi-den-phep-nhan-gia-tri-va-dau-an-cua-le-phong-tai-sieu-do-thi-bac-nhat-viet-nam-188261229210953769.chn": "2026-12-31",
+  "https://cafef.vn/khong-de-cham-tien-do-cac-du-an-phuc-vu-apec-2027-188261231072203231.chn": "2026-12-31",
+  "https://cafef.vn/cam-thu-tien-giu-cho-khi-du-an-chua-du-dieu-kien-ban-chuyen-gia-khuyen-cao-gi-188261231073233385.chn": "2026-12-31",
+  "https://cafef.vn/cham-dut-hoat-dong-du-an-khu-du-lich-suoi-voi-18826123107451538.chn": "2026-12-31",
+  "https://cafef.vn/tinh-so-huu-dao-ngoc-noi-tieng-the-gioi-duoc-sun-group-va-vingroup-tim-toi-dau-tu-sap-co-them-khu-do-thi-rong-gap-hon-21-lan-phuong-hoan-kiem-188261230220029135.chn": "2026-12-31",
   "https://cafef.vn/thanh-tra-chinh-phu-chi-diem-nghen-cua-16-du-an-gan-6600-ty-dong-tai-lang-son-188261230204119074.chn": "2026-12-31",
   "https://cafef.vn/vien-kiem-sat-nhan-dan-khu-vuc-6-tphcm-phoi-hop-ban-giao-hon-21ha-dat-cong-188261230203947383.chn": "2026-12-31",
   "https://cafef.vn/vinhomes-len-ke-hoach-phat-hanh-gan-5600-ty-dong-trai-phieu-188261230155839083.chn": "2026-12-31",
