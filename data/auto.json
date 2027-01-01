@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:14+07:00",
+ "updated": "2027-01-02T06:50+07:00",
  "moi": [
   {
    "name": "Cocobay Đà Nẵng",
@@ -410,25 +410,20 @@
     "capital": [
      {
       "v": 18400,
-      "u": "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html",
-      "s": "CafeLand",
+      "u": "https://vietnamfinance.vn/hon-nua-nam-thi-cong-vinhomes-wonder-city-gio-ra-sao-d134871.html",
+      "s": "VietnamFinance",
       "d": "2026-12-30"
      },
      {
       "v": 18400,
-      "u": "https://vietnamfinance.vn/hon-nua-nam-thi-cong-vinhomes-wonder-city-gio-ra-sao-d134871.html",
-      "s": "VietnamFinance",
-      "d": "2026-12-30"
+      "u": "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html",
+      "s": "CafeLand",
+      "d": "2026-05-25",
+      "q": "Tổng vốn đầu tư: 18.400 tỷ đồng",
+      "ai": "Gemini Lite"
      }
     ],
     "units": [
-     {
-      "v": 2250,
-      "u": "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html",
-      "s": "CafeLand",
-      "d": "2026-12-30",
-      "loai": "thap-tang"
-     },
      {
       "v": 2300,
       "u": "https://vietnamfinance.vn/hon-nua-nam-thi-cong-vinhomes-wonder-city-gio-ra-sao-d134871.html",
@@ -444,6 +439,15 @@
       "q": "Khoảng 2.250 căn thấp tầng, gồm: biệt thự đơn lập, biệt thự song lập và nhà liền kề.",
       "ai": "Gemini Lite",
       "loai": "thap-tang"
+     },
+     {
+      "v": 2250,
+      "u": "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html",
+      "s": "CafeLand",
+      "d": "2026-05-25",
+      "q": "Số lượng sản phẩm: 2.250 căn thấp tầng",
+      "ai": "Gemini Lite",
+      "loai": "thap-tang"
      }
     ],
     "population": [
@@ -451,7 +455,9 @@
       "v": 12248,
       "u": "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html",
       "s": "CafeLand",
-      "d": "2026-12-30"
+      "d": "2026-05-25",
+      "q": "Quy mô dân số: 12.248 người",
+      "ai": "Gemini Lite"
      }
     ],
     "low": [
@@ -473,6 +479,30 @@
       "d": "2026-12-30",
       "q": "Dự án có tổng diện tích lên đến 133,4 ha, trong đó mật độ xây dựng chỉ 26,7%, phần lớn diện tích được quy hoạch cho mảng xanh, mặt nước và tiện ích cộng đồng.",
       "ai": "Gemini Lite"
+     },
+     {
+      "v": 133.4,
+      "u": "https://nguoixaydung.com.vn/hai-tin-hieu-moi-tu-thuong-mai-va-ha-tang-gia-tang-suc-hut-cho-vinhomes-wonder-city-72170.html",
+      "s": "nguoixaydung.com.vn",
+      "d": "2026-06-19",
+      "q": "Ông Hoàng Đình Khiêm, Chủ tịch HĐQT Vietstarland, đánh giá quy mô 133,4 ha là lợi thế đáng chú ý của Vinhomes Wonder City, thể hiện tầm nhìn phát triển một đại đô thị đồng bộ trong bối cảnh quỹ đất nộ",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 133,
+      "u": "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html",
+      "s": "CafeLand",
+      "d": "2026-05-25",
+      "q": "Tổng diện tích: 133ha",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 133,
+      "u": "https://laodong.vn/thong-tin-doanh-nghiep/vinhomes-wonder-city-tang-toc-cung-cu-hich-ha-tang-va-ban-le-phia-tay-ha-noi-1705780.ldo",
+      "s": "Laodong.vn",
+      "d": "2026-05-21",
+      "q": "Trên quy mô hơn 133ha, Vinhomes Wonder City được quy hoạch với mật độ xây dựng thấp",
+      "ai": "Gemini Lite"
      }
     ],
     "density": [
@@ -483,14 +513,42 @@
       "d": "2026-12-30",
       "q": "Mật độ xây dựng 26.7 %",
       "ai": "Gemini Lite"
+     },
+     {
+      "v": 26,
+      "u": "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html",
+      "s": "CafeLand",
+      "d": "2026-05-25",
+      "q": "Mật độ xây dựng: 26%",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 26.7,
+      "u": "https://laodong.vn/thong-tin-doanh-nghiep/vinhomes-wonder-city-tang-toc-cung-cu-hich-ha-tang-va-ban-le-phia-tay-ha-noi-1705780.ldo",
+      "s": "Laodong.vn",
+      "d": "2026-05-21",
+      "q": "mật độ xây dựng thấp, chỉ 26,7%, với hệ thống 99 tiện ích.",
+      "ai": "Gemini Lite"
      }
     ]
    },
    "docs": {
     "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-wonder-city-6090.html": "2026-12-30",
-    "https://cafef.vn/masterise-group-ra-mat-toa-sky-tower-b-tai-trung-tam-wonder-city-188261228203102492.chn": "2026-12-30"
+    "https://cafef.vn/masterise-group-ra-mat-toa-sky-tower-b-tai-trung-tam-wonder-city-188261228203102492.chn": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLUJKbC1vSWdSQklxelNoUzhwZDJhSU1sdmVDWjIxVWloU3gzZmNIOF9VZHhnWlc1N09iYUNTdmZoU0pOZ1E5MGJCMi1IbHBiYU5NRTRXQ2pIb20zbENoc0hSSTFpa0t1cGw5eDB0Z1UxYnhQMXRLM0FtS292RzNkbjBnMW51WUYyZmhmcW1ERC1qMWY1blBXU29mdTVLR01OOTAyNGFlOExDUHdNSDlWUFdMeE9oUXhRLURj?oc=5": "2027-01-02",
+    "https://laodong.vn/thong-tin-doanh-nghiep/tu-dinh-vinhomes-wonder-city-va-dau-an-cua-mot-tai-san-truyen-doi-1729814.ldo": "2027-01-02",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZzhXR245czVhWDhhSDBHU3FOanZFcTNLb25yM3Z5ckhpeEVmWncxcndCNld2VjhMT0dIS0NNcUY3WUg4OXRhUzlZWFlrbTFDdVJkR0NwNFFLelpaaUtmdUd6R1YybWJjaWlXLThkNkJtc3J2cFVXQVZNd2xmaEotRENETWxqOTkwOE5tYnJRXzBhSGJwU19QQWZ4STJhUXFiaV9lNW1PeXFMMzhGdlU1cDl6ZFZyOGdEWnNnWG02cw?oc=5": "2027-01-02",
+    "https://nguoixaydung.com.vn/hai-tin-hieu-moi-tu-thuong-mai-va-ha-tang-gia-tang-suc-hut-cho-vinhomes-wonder-city-72170.html": "2027-01-02",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ0JCa0c3RDBJd0FkbWlBdU5HVzRKSEZNTGxvUlloeHRIX1JzSy1sYzFURnFydjdQRGlhTzZtazYwbkxuNmY3aGpGMGd3ME9OSk5EbkgzNU8wYXVWMHRobTNZcjhtY1JzcVhjSzNaNXg2OG1nTVpuaTFOcXozRUZrOG9ORHZxeEpnSHhvc2U0RE5nWUhrS1VoaFVlcTVxc3RMWS1MODBRSDN3NVd4bm5jZXRBQ3VyN3NacWd4R0ZzOVhpMTlTajhTTW10OGFwclkyUmdYbC16VEtyem1x?oc=5": "2027-01-02",
+    "https://baodautu.vn/ha-tang---cu-dan---thuong-mai-the-chan-kieng-dua-vinhomes-wonder-city-thanh-thu-phu-giao-thuong-phia-tay-ha-noi-d612104.html": "2027-01-02",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdWJPbE5FZDdnU2FYRFctN2RyWGtta2NhNzlNMXN2SzhnWXlnNHhGNjZOLVByNzY1aHE0MkFSNHRJV0pyaWU0dGJOWVcydVRyV2tQVTdzRWlMRUJfTnhyck1sdUs5SUpPMVRUSms3QTJBVlZOVnplX3FucTB1YTNyenBILVdSeVl6d0w3Nk1hbC14MzFESHBYTTNnc1NYcTBBX1FUVU9TWHZQWUxsdlJKMWtPOV8yTC1uVXdwTXk3aWlsdkl3S181ZzgtUXJ4NnlrS1U1ZQ?oc=5": "2027-01-02",
+    "https://cafef.vn/loat-thuong-hieu-dinh-dam-do-bo-vincom-plaza-dan-phuong-nha-pho-vinhomes-wonder-city-huong-loi-lon-188260526192208326.chn": "2027-01-02",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQk5yQlZlcFM0aHVCVXFGRUdNMzVWUnh3dTB0NUpwU2JtdTY5emxSTTd1RU8wVnUySFVZRTBrbFc4Wk5oc01JYWRuRVdZdlctbHNLT1pONEkydGlNaGg3STNnN1FkM2xQNXVOdXZTb1BEU1h0WUVXbmVydS1mT2JZa0pzX2VSREZwbERoVXFmeGJCZw?oc=5": "2027-01-02",
+    "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html": "2027-01-02",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcmswU29OWG5ha0JRM2lSdF9pczc4TFFGNk9FU1E1Rk05bno3ZThOVVc3dDNaYU5EMWJGekhhb1E5dVVha3lMa1pRODNUenpPeUtweEFSak9WSkl5YzNvZjRDY2htbUlCQmFsUlJ1MEp5NXl1NFJGNEtVLS1UTnR2QWpMVTFCRWhzRTFaYnRDQVpraTdqX09JV1V2TjQ0TEdqNTVXRnNrbVhRMmxfdl9uMHNBbV8xOHZDUDA0YzlkSkxQX2ltLWpVeDF3?oc=5": "2027-01-02",
+    "https://laodong.vn/thong-tin-doanh-nghiep/vinhomes-wonder-city-tang-toc-cung-cu-hich-ha-tang-va-ban-le-phia-tay-ha-noi-1705780.ldo": "2027-01-02"
    },
-   "tra": "2026-12-25"
+   "tra": "2027-01-02"
   },
   "green-paradise": {
    "docs": {
@@ -670,7 +728,7 @@
     ]
    },
    "last": "2026-12-30",
-   "tra": "2026-12-25"
+   "tra": "2026-12-26"
   },
   "royal-island": {
    "docs": {
@@ -1554,7 +1612,13 @@
     "https://news.google.com/rss/articles/CBMioAJBVV95cUxOZFVXRnkwbTBVQUU1RWVlc2lRV3JRSUJXUml1Y1Z4U1ZuR21ZaXV5cWYyZGZJNFROVVp1bUxFNGVpY2hMOER1Rk9ZYU9uekEtY0cwbUR2M3pPeUhoQ096Rmhtd0NpZkpMQU9BS1RJelUwdTczRDRpTEFGYnA2d3J0YndVazhicFQtSXJTZGFFWVhmSjlMdVF4Y0xHOFdSNHBRN3lWOFJNQVNYUmhLZlZycnJUYkZ2aU9iVHNGWWhvNVcxbmdZOXFYZlp0TkVPYUFxdy1CQ0NOY3JKeWlTVGgzTllZU3l1Qm5kVHJlOUdoaTE3eVQtZ0JzY0NNMEF4bklMVG16bVRpZGI3ZkwtQmNyemF3cFktQUxXTUFvS1ZvRzE?oc=5": "2026-12-30",
     "https://cafef.vn/tinh-sat-vach-ha-noi-duoc-vingroup-kinh-bac-ecopark-do-ve-dau-tu-dang-dieu-chinh-quy-hoach-do-thi-gan-7939ha-dat-muc-tieu-len-do-thi-loai-ii-truoc-nam-2030-188261129070515226.chn": "2026-12-30",
     "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVjZkbVNkMmRELVVzS2xiblhRUGNzMm1kV3Q0dWNxSUgzcEpMYzZjMnljQzQ5T1lOcWE2U1UybktkVnhWbXNFWHREV0lmU3NleHVMUXM2cXZPYlgwU01XN1lyWTg5NGNCS0NrcHE2UUExOUp3djVScXp5ckdYZFRXanJjTGFEOXdUZUNpbHNRS1JlSlF2VmJZbUZkaUJtV0F3dVVwa0h6MC1mQ28wOGpLX2Y4azcwaF80d1ZmU1dOc3pEUmNUZmhHbE5YZUFsZGdxNzN0YjJpZjBfbmdhaWI5cXZyc01vd0dGNHlzTEp4ZDBERWxEeWdwdk9xTW9sNmlZWjdEd0liOElUQQ?oc=5": "2026-12-30",
-    "https://cafef.vn/tinh-sat-vach-voi-tp-giau-nhat-viet-nam-duocloat-ong-lon-vingroup-ecopark-tt-group-do-bo-sap-co-kdt-moi-gan-265000-ty-dong-rong-hon-2600ha-188261025095733392.chn": "2026-12-30"
+    "https://cafef.vn/tinh-sat-vach-voi-tp-giau-nhat-viet-nam-duocloat-ong-lon-vingroup-ecopark-tt-group-do-bo-sap-co-kdt-moi-gan-265000-ty-dong-rong-hon-2600ha-188261025095733392.chn": "2026-12-30",
+    "https://cafebiz.vn/diem-danh-10-sieu-do-thi-lon-nhat-hung-yen-ecopark-vinhomes-dan-dau-bat-ngo-xuat-hien-tan-binh-5-thang-tuoi-so-ke-cung-cac-ong-lon-ty-do-176250816084617785.chn": "2027-01-02",
+    "https://thuvienphapluat.vn/phap-luat-nha-dat/ecopark-hung-yen-co-gi-choi-chi-tiet-du-an-ecopark-hung-yen-va-vi-tri-dac-dia-ma-nguoi-mua-can-biet-7876.html": "2027-01-02",
+    "https://cafeland.vn/du-an/khu-do-thi-ecopark-hung-yen-169.html": "2027-01-02",
+    "https://vnexpress.net/lien-danh-ecopark-dau-tu-du-an-hon-2-300-ty-dong-tai-hung-yen-4375307.html": "2027-01-02",
+    "https://vietnammoi.vn/hung-yen-duyet-dau-tu-khu-do-thi-6900-ty-gan-ecopark-2026228121459845.htm": "2027-01-02",
+    "https://vietnammoi.vn/loat-du-an-cho-trien-khai-cua-ecopark-trong-nam-2024-202413151827201.htm": "2027-01-02"
    },
    "facts": {
     "ha": [
@@ -1565,22 +1629,140 @@
       "d": "2026-12-07",
       "q": "Ecopark có quy mô khoảng 499ha, nằm tại khu vực Văn Giang, Hưng Yên, phía Đông Hà Nội.",
       "ai": "Gemini Lite"
+     },
+     {
+      "v": 500,
+      "u": "https://cafebiz.vn/diem-danh-10-sieu-do-thi-lon-nhat-hung-yen-ecopark-vinhomes-dan-dau-bat-ngo-xuat-hien-tan-binh-5-thang-tuoi-so-ke-cung-cac-ong-lon-ty-do-176250816084617785.chn",
+      "s": "cafebiz.vn",
+      "d": "2027-01-02",
+      "q": "Đứng vị trí đầu bảng là Khu đô thị Ecopark, một trong những dự án khu đô thị lớn nhất miền Bắc và lớn nhất tỉnh Hưng Yên có tổng mức đầu tư lên đến 10 tỷ USD, quy mô diện tích khoảng 500 ha.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 499.1,
+      "u": "https://thuvienphapluat.vn/phap-luat-nha-dat/ecopark-hung-yen-co-gi-choi-chi-tiet-du-an-ecopark-hung-yen-va-vi-tri-dac-dia-ma-nguoi-mua-can-biet-7876.html",
+      "s": "thuvienphapluat.vn",
+      "d": "2027-01-02",
+      "q": "Khu đô thị Ecopark là khu đô thị sinh thái lớn nhất miền Bắc, có quy mô lên tới 499,07 ha, được phát triển bởi Công ty Cổ phần Tập đoàn Ecopark.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 499.1,
+      "u": "https://cafeland.vn/du-an/khu-do-thi-ecopark-hung-yen-169.html",
+      "s": "CafeLand",
+      "d": "2027-01-02",
+      "q": "Ecopark có tổng diện tích quy hoạch 499,07 ha",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "density": [
+     {
+      "v": 30,
+      "u": "https://thuvienphapluat.vn/phap-luat-nha-dat/ecopark-hung-yen-co-gi-choi-chi-tiet-du-an-ecopark-hung-yen-va-vi-tri-dac-dia-ma-nguoi-mua-can-biet-7876.html",
+      "s": "thuvienphapluat.vn",
+      "d": "2027-01-02",
+      "q": "Mật độ xây dựng: Khoảng 30%.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "green": [
+     {
+      "v": 21.9,
+      "u": "https://thuvienphapluat.vn/phap-luat-nha-dat/ecopark-hung-yen-co-gi-choi-chi-tiet-du-an-ecopark-hung-yen-va-vi-tri-dac-dia-ma-nguoi-mua-can-biet-7876.html",
+      "s": "thuvienphapluat.vn",
+      "d": "2027-01-02",
+      "q": "- Đất cây xanh và mặt nước: 109,09 ha (21,86%)",
+      "ai": "Gemini Lite"
      }
     ]
    },
-   "tra": "2026-12-25"
+   "tra": "2027-01-02"
   },
   "eco-central-park": {
    "docs": {
-    "https://batdongsan.com.vn/nha-dat-ban-eco-central-park": "2026-12-30"
+    "https://batdongsan.com.vn/nha-dat-ban-eco-central-park": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLUtmaWIyYl80Sjk5aEFJMU1yUmJrVzkycVRDR1J5SVB5UklGQzJKQkhNUVV4OUVlSTFHeE9WQUdMdGIzTlpycnM0M2otM1ctTDdveW8yMVl4UVZSZnBCUjdyYll1YWZ4MFpFYmpjeGVtTkNHaGtSVmQ5WkM1c2pJR005MjBQdElzRFpmUVRwcW56aUp4bXplMUVtNEdqXzlWLVprZV9sMUg3b0NYLURpRW5lR2NxQjRfYXY4YnJCQQ?oc=5": "2027-01-02",
+    "https://thanhnien.vn/khanh-thanh-truong-pho-thong-lien-cap-fpt-vinh-tai-dai-do-thi-eco-central-park-185260816205023697.htm": "2027-01-02",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZEkwa2hKbVR1YkJ6N2w0eDRpNDE1Y3ZaaFNkYnBTazBvd19KSHRycmYxTkgyc1VpMEQwV1VXdG0tRFFyeERjaDNuSDdBejA0bDlqWHI5RnBnZ2dKV0ZGRGFFV0NVSkthTUEzRlZSbTBldjB3dVc3VHZKdGlfZFQ3V05WNjY0TXRKel9sdjJUVk5HNnRiUTRGSGtQSjBPOGpmVGp5eGdGbkZDQ3JicFl6R3ZqQnV0WUpzOVFFd2hxcEZZR29Kei05dUdHeXI?oc=5": "2027-01-02",
+    "https://www.24h.com.vn/doanh-nghiep/khanh-thanh-truong-pho-thong-lien-cap-fpt-vinh-tai-dai-do-thi-eco-central-park-c849a1787056.html": "2027-01-02",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQX2JBWjlTc1ZpUTYxMnFwanFPaWl5ZGcwWm9qOWFNQnZJaDBZRm5NM19falpKRTNjRDZDM2FMLUJwN3RjY3Y5Y1NIMXZ2UEVDNXV0SDhPMnRoWDc4RWYtMHkySGNaTk1xeEVOY0hGUzFOTUZDMGIzMlJDb2lINDVhQWxHdTljSThBd20tWjFxZzhCbTFjS2M2c1pIeUZGQQ?oc=5": "2027-01-02",
+    "https://vnexpress.net/truong-lien-cap-fpt-vinh-tai-eco-central-park-di-vao-hoat-dong-5109946.html": "2027-01-02",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVlUzYW52a0JJTEdSSm5JS0hDWnY3SW8wclNlSjVJSFBXU0VjT242c0lsbGxvbE9RclVUc2FSMjc0djVreE1vTTkxbmVaOTBobWFwd21aam5ZNzhHMnI3U2RqeHJGVHJEczB5YjBpVGw5UC1WZDdDanJxazhHRUZHVUlmbXp5NVhlNXoxVklZVUxDRjF3cnlKZGx1SC1pbWxrWEE5Z3Z6bmdGNDJVRWxGaFFhTXV0VGRYT1lLSzJ2TQ?oc=5": "2027-01-02",
+    "https://baochinhphu.vn/do-thi-eco-central-park-diem-den-yeu-thich-cua-cong-dong-song-xanh-song-khoe-102260315160730105.htm": "2027-01-02",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGJMNHlqZUFZWUgyajZzVk9yeU93MHRvcUwwZzVSS2c0QTRjUzZiVHhscm0wSWtLTk91blFhdkVSbUxja1dnSkh4OFJOV0h5aVVrQ2VKNHRRLXlKTm9pa3k4QTBOSUZrQ1Fjc3BNc0RTODYwVHJHaDI4aG9qTFN3bW9mZ3k5MUJ0aDlIdHdtSGRGdjNMX2Q1NkZfeHMtNWZGREE?oc=5": "2027-01-02",
+    "https://tuoitre.vn/gan-3-000-runner-chay-giua-dai-do-thi-xanh-eco-central-park-20260315104403529.htm": "2027-01-02",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd0xqVjJraVVqUmlrcEc2M3MzNmpCNTFZYi1jd21LWlROckYxWG5vSzNLSm5NQUlsNEI5UU1VcTczRVRSalhpVFE2OEphQVdqZ2x2RjZtRXJYZzdldFhmYWw0dG1zdEVMNklQdXFZT1VLeWtGVDA4bzBCYTdvT3hpN0NXNW1ScUVLazhRbEtvMA?oc=5": "2027-01-02",
+    "https://vnexpress.net/tien-ich-khep-kin-tai-biet-thu-dao-eco-central-park-4992355.html": "2027-01-02"
    },
-   "tra": "2026-12-25"
+   "tra": "2027-01-02",
+   "facts": {
+    "ha": [
+     {
+      "v": 200,
+      "u": "https://thanhnien.vn/khanh-thanh-truong-pho-thong-lien-cap-fpt-vinh-tai-dai-do-thi-eco-central-park-185260816205023697.htm",
+      "s": "Báo Thanh Niên",
+      "d": "2026-08-17",
+      "q": "Tại đại đô thị xanh Eco Central Park, rộng gần 200 ha, ở phường Trường Vinh, tỉnh Nghệ An, chính thức khánh thành.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 200,
+      "u": "https://www.24h.com.vn/doanh-nghiep/khanh-thanh-truong-pho-thong-lien-cap-fpt-vinh-tai-dai-do-thi-eco-central-park-c849a1787056.html",
+      "s": "Tin tức 24h",
+      "d": "2026-08-17",
+      "q": "Trên diện tích gần 200 ha, Eco Central Park là công trình xây dựng kết hợp với hành trình cải tạo và phát triển bền vững",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 200,
+      "u": "https://vnexpress.net/truong-lien-cap-fpt-vinh-tai-eco-central-park-di-vao-hoat-dong-5109946.html",
+      "s": "VnExpress",
+      "d": "2026-08-17",
+      "q": "Việc trường đi vào hoạt động bổ sung cơ sở giáo dục liên cấp cho Eco Central Park - khu đô thị gần 200 ha tại phường Trường Vinh, tỉnh Nghệ An.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 200,
+      "u": "https://baochinhphu.vn/do-thi-eco-central-park-diem-den-yeu-thich-cua-cong-dong-song-xanh-song-khoe-102260315160730105.htm",
+      "s": "baochinhphu.vn",
+      "d": "2026-03-16",
+      "q": "Sáng 15/3, đại đô thị Eco Central Park (rộng gần 200 ha, Nghệ An) của nhà sáng lập Ecopark đón gần 3.000 runner trên khắp cả nước về tham dự giải chạy Eco Central Park marathon – giải chạy quy mô lớn,",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 200,
+      "u": "https://tuoitre.vn/gan-3-000-runner-chay-giua-dai-do-thi-xanh-eco-central-park-20260315104403529.htm",
+      "s": "Báo Tuổi Trẻ",
+      "d": "2026-03-15",
+      "q": "Sáng 15-3, đại đô thị Eco Central Park (rộng gần 200ha, Nghệ An) của nhà sáng lập Ecopark đón gần 3.000 runner trên khắp cả nước về tham dự giải chạy Eco Central Park marathon - giải chạy quy mô lớn, ",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 200,
+      "u": "https://vnexpress.net/tien-ich-khep-kin-tai-biet-thu-dao-eco-central-park-4992355.html",
+      "s": "VnExpress",
+      "d": "2025-12-11",
+      "q": "Phân khu Central Island có clubhouse 2.750 m2, nhiều vườn chủ đề cùng an ninh đa lớp, tạo không gian riêng tư trong đại đô thị Eco Central Park gần 200 ha của Ecopark tại Nghệ An.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "green": [
+     {
+      "v": 50,
+      "u": "https://tuoitre.vn/gan-3-000-runner-chay-giua-dai-do-thi-xanh-eco-central-park-20260315104403529.htm",
+      "s": "Báo Tuổi Trẻ",
+      "d": "2026-03-15",
+      "q": "Tại Eco Central Park, 50ha công viên, mặt nước và cảnh quan sinh thái được phát triển nhằm tạo ra một \"lá phổi xanh\" cho đô thị.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   }
   },
   "the-parkland": {
    "docs": {
     "https://batdongsan.com.vn/nha-dat-ban-vinhomes-ocean-park-2": "2026-12-30"
    },
-   "tra": "2026-12-23"
+   "tra": "2026-12-26"
   },
   "masteri-grand-coast": {
    "docs": {
@@ -2238,13 +2420,13 @@
    "docs": {
     "https://batdongsan.com.vn/du-an-khu-phuc-hop-quan-9/vinhomes-grand-park-pj2711": "2026-12-31"
    },
-   "tra": "2026-12-24"
+   "tra": "2026-12-26"
   },
   "haven-park": {
    "docs": {
     "https://batdongsan.com.vn/ban-can-ho-chung-cu-khu-do-thi-ecopark": "2026-12-31"
    },
-   "tra": "2026-12-24"
+   "tra": "2026-12-26"
   },
   "masteri-sky-quarter": {
    "docs": {
@@ -2607,7 +2789,7 @@
    "docs": {
     "https://thuviennhadat.vn/du-an-bat-dong-san/the-sculptura-phu-my-hung-7377.html": "2027-01-01"
    },
-   "tra": "2026-12-25"
+   "tra": "2026-12-26"
   },
   "matrix-premium": {
    "docs": {
@@ -2747,17 +2929,51 @@
     "note": "chỉ tính căn hộ"
    }
   },
+  "ecopark": {
+   "density": {
+    "v": 30,
+    "src": [
+     [
+      "thuvienphapluat.vn",
+      "https://thuvienphapluat.vn/phap-luat-nha-dat/ecopark-hung-yen-co-gi-choi-chi-tiet-du-an-ecopark-hung-yen-va-vi-tri-dac-dia-ma-nguoi-mua-can-biet-7876.html"
+     ]
+    ],
+    "d": "2027-01-02"
+   },
+   "green": {
+    "v": 21.9,
+    "src": [
+     [
+      "thuvienphapluat.vn",
+      "https://thuvienphapluat.vn/phap-luat-nha-dat/ecopark-hung-yen-co-gi-choi-chi-tiet-du-an-ecopark-hung-yen-va-vi-tri-dac-dia-ma-nguoi-mua-can-biet-7876.html"
+     ]
+    ],
+    "d": "2027-01-02"
+   }
+  },
+  "eco-central-park": {
+   "green": {
+    "v": 50,
+    "src": [
+     [
+      "Báo Tuổi Trẻ",
+      "https://tuoitre.vn/gan-3-000-runner-chay-giua-dai-do-thi-xanh-eco-central-park-20260315104403529.htm"
+     ]
+    ],
+    "d": "2026-03-15"
+   }
+  },
   "wonder-city": {
    "capital": {
     "v": 18400,
     "src": [
      [
-      "CafeLand",
-      "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html"
-     ],
-     [
       "VietnamFinance",
       "https://vietnamfinance.vn/hon-nua-nam-thi-cong-vinhomes-wonder-city-gio-ra-sao-d134871.html"
+     ],
+     [
+      "CafeLand",
+      "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html"
      ]
     ],
     "d": "2026-12-30"
@@ -2766,16 +2982,16 @@
     "v": 2250,
     "src": [
      [
-      "CafeLand",
-      "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html"
-     ],
-     [
       "VietnamFinance",
       "https://vietnamfinance.vn/hon-nua-nam-thi-cong-vinhomes-wonder-city-gio-ra-sao-d134871.html"
      ],
      [
       "Thư Viện Nhà Đất",
       "https://thuviennhadat.vn/du-an-bat-dong-san/vinhomes-wonder-city-6090.html"
+     ],
+     [
+      "CafeLand",
+      "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html"
      ]
     ],
     "d": "2026-12-30",
@@ -2789,7 +3005,7 @@
       "https://cafeland.vn/du-an/vinhomes-wonder-city-du-an-khu-do-thi-tai-dan-phuong-4449.html"
      ]
     ],
-    "d": "2026-12-30"
+    "d": "2026-05-25"
    },
    "low": {
     "v": [
