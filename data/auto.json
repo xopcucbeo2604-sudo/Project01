@@ -1,6 +1,60 @@
 {
- "updated": "2027-01-01T06:51+07:00",
+ "updated": "2027-01-01T18:14+07:00",
  "moi": [
+  {
+   "name": "Cocobay Đà Nẵng",
+   "dev": "",
+   "place": "Đà Nẵng",
+   "ha": null,
+   "src": [
+    [
+     "Siêu dự án Cocobay Đà Nẵng có diễn biến mới",
+     "https://cafef.vn/sieu-du-an-cocobay-da-nang-co-dien-bien-moi-188261231074030516.chn",
+     "CafeF",
+     "2027-01-01"
+    ],
+    [
+     "Tin mới về siêu dự án Cocobay Đà Nẵng",
+     "https://cafef.vn/tin-moi-ve-sieu-du-an-cocobay-da-nang-188261230154746058.chn",
+     "CafeF",
+     "2026-12-30"
+    ]
+   ],
+   "first": "2026-12-31",
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Khu dịch vụ - du lịch Gio Hải",
+   "dev": "T&T Group",
+   "place": "",
+   "ha": 13.45,
+   "src": [
+    [
+     "Dự án du lịch gần 3.700 tỷ đồng do T&T Group của bầu Hiển đầu tư tại Quảng Trị có diễn biến mới",
+     "https://cafef.vn/du-an-du-lich-gan-3700-ty-dong-do-tt-group-cua-bau-hien-dau-tu-tai-quang-tri-co-dien-bien-moi-188270101153854761.chn",
+     "CafeF",
+     "2027-01-01"
+    ]
+   ],
+   "first": "2027-01-01",
+   "last": "2027-01-01"
+  },
+  {
+   "name": "KĐT Tân Kiên",
+   "dev": "Công ty Cổ phần Dịch vụ Thương mại Bất động sản Tân Phú",
+   "place": "",
+   "ha": null,
+   "src": [
+    [
+     "Văn Phú thu về 735 tỷ đồng từ chuyển nhượng cổ phần tại công ty Tân Phú, chủ đầu tư dự án KĐT Tân Kiên",
+     "https://cafef.vn/van-phu-thu-ve-735-ty-dong-tu-chuyen-nhuong-co-phan-tai-cong-ty-tan-phu-chu-dau-tu-du-an-kdt-tan-kien-188270101123726844.chn",
+     "CafeF",
+     "2027-01-01"
+    ]
+   ],
+   "first": "2027-01-01",
+   "last": "2027-01-01"
+  },
   {
    "name": "Đô thị mới Phú Tân",
    "dev": "",
@@ -139,22 +193,6 @@
     ]
    ],
    "first": "2026-12-30",
-   "last": "2026-12-30"
-  },
-  {
-   "name": "Cocobay Đà Nẵng",
-   "dev": "",
-   "place": "Đà Nẵng",
-   "ha": null,
-   "src": [
-    [
-     "Tin mới về siêu dự án Cocobay Đà Nẵng",
-     "https://cafef.vn/tin-moi-ve-sieu-du-an-cocobay-da-nang-188261230154746058.chn",
-     "CafeF",
-     "2026-12-30"
-    ]
-   ],
-   "first": "2026-12-31",
    "last": "2026-12-30"
   },
   {
@@ -463,7 +501,19 @@
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFk4dkFQOWx3S2lpbW5PM0tMV0pqN1FvMlI4WGtzcGhvS2dpb3lWLUctRldYMXp1VWk0SVN6MVdjQm5tS254bjlyZDdJZmZYbnNtemVfWW1aRlQ3RDNoM3JiUkcwV0oxN1lSckd4bUpIc1loZ05uc2tsUHNtY0FxdnVLeFFOeVR2a19FUGNvV3FnZw?oc=5": "2026-12-30",
     "https://vnexpress.net/vinhomes-green-paradise-mo-cua-biet-thu-mau-vinh-ngoc-5154703.html": "2026-12-30",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNzd0NzFhSFh1Zkkxam5qa0pDb0FRVUlSOXNuSldpNUI0bDJWa20xbHZlU2xYdE1FcVdaTUNXVmRrMUFFNGtleHFKS0tDNjJRZm1WSmJQZXZGclQxTmNFZHBmODZzUnhYeTJha19Vdy1nVVdSVDFtcFgzTkZkdTBhRkVFdmJCSGx4MFFDX2t4QjdpUkJ3WllWaTVZSmRlVGNYY3ViUA?oc=5": "2026-12-30",
-    "https://tapchianninhmang.vn/dem-nguoc-10-12-trai-nghiem-biet-thu-mau-vinh-ngoc-vinhomes-green-paradise": "2026-12-30"
+    "https://tapchianninhmang.vn/dem-nguoc-10-12-trai-nghiem-biet-thu-mau-vinh-ngoc-vinhomes-green-paradise": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVNjUVZIQW81UEpuREhIUmgyTFc1M0ZuWWNMT0h2ZVQ3bTRmVVRUN3ZsQS1fMjg5QUc5c2R3YnVPZ0JKYWJUQWVNUUxPUHdCalMyRGlLNEk0QV9LUWxFREZ4SzA0SWN5WlJOZjNwbFVnUkhfODZrRXFnN00xOEFHci1MMDZiTzZaNFFuSVBJSFlNd1NPdnpSVGRwclBuRG1rbFZOY0N3YWdFcUtSbUt4d0RZbXJYYnhxQUNnTk8zcUZhbGs?oc=5": "2027-01-01",
+    "https://petrotimes.vn/vinhomes-green-paradise-kien-tao-diem-den-quoc-te-huong-toi-vi-the-ky-quan-do-thi-tuong-lai-748837.html": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTU9Vam9NVDVJRjJVTXltbHB4OEhNTk82M2E3VDl5ZVVEYjRRcGNabkMwZ2hpY2w3M242N3VUeDNQQVhoRzZMTVNOYkh3bHU3OUo0dVpJVFFTSkNPOE02a2RkNWFZS1hnbzRXME9Sb21uU3FNVWcxZ3FReXdvQWxrZmdrNlJYQ1czN2ZpNzFocUVSVF94akMxTEJOZGE3bEV1NjM1U3pkTVlfZHE4MXdYSG1HVF82bksxS3hrTU93?oc=5": "2027-01-01",
+    "https://cafef.vn/dau-an-cua-vinhomes-green-paradise-trong-cuoc-tim-kiem-7-ky-quan-do-thi-tuong-lai-188261126185049539.chn": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcVNSWDhmT3ZtZ2h5cVVqeTB0akY3cXNzNURlUzFxSklrbHFzRUZaeVRsd3M1WkdfZkxoZUx3THJacWY0LXo2eHFhSklIRW5NT3FNTEtwOWRNc1BWZmpmdGRmQ0ZVQXhrWEwyd2ZNN3BXWV8zX2I3VnBXaTUzVW94U0FkUWRpdUpONnRPeGg4RkgwcXNkN0JBRDVkNlY5d0xGMG9Xc29YYUV0VkVJQzE2c25zZ1R4SzBBVTRMUmVuVEc0RElFZ1RYcDN1b29manpXVDhpNg?oc=5": "2027-01-01",
+    "https://nguoixaydung.com.vn/loi-the-dua-vinhomes-green-paradise-thanh-diem-sang-trong-cuoc-binh-chon-7-ky-quan-do-thi-tuong-lai-73341.html": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOThFbDUzODBmRUhYTXI5U3RHak1fNnhac3ZxcWxZa2Iwdmphd0ZkZ0lHYmlYQjkwZWtISmRHbFVmazRqTW85OUxsQUFyWUJMSDJySWJvWEJqQmJmNE9wNzZOcmpkY3hUYkJVSm1aQ0lCaDNxVU10ZzNOSWVodkdBc0FXY1VkbldueU95aXdFa0xsUWVFRVRZY2drbmpTUXZBNmxvd21LdE0tVWVKZlJLWmhWd0lOTFk?oc=5": "2027-01-01",
+    "https://daibieunhandan.vn/vinhomes-green-paradise-dien-mao-do-thi-bien-moi-dang-hinh-thanh-tai-can-gio-10444127.html": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUGNTQUlTcVBWbVBwRWdVTkRwVUV5UVVoSFVDRXAxNGQwTjVSZWp3VmQtSUluY3ZJU1FTNXBoSHN5dDk4TEg0VlNZUzY3Q3ZpREQ3cGVZZ2FKdGpNRUlqWmlET3RBMFdwQlAwcGI4MXkxcXR6c2oyLU84RjQ2MVdLdVJId1ZDQlpmYUdtM3dvSm15S1h5U2RBbTh5cjhkRDFYN01hRGxVODRrQWJYLUpPZTNBdjd2dVNZZE8tNA?oc=5": "2027-01-01",
+    "https://nhaquanly.vn/dieu-gi-khien-hang-van-nguoi-co-the-chon-vinhomes-green-paradise-lam-noi-an-cu-tron-doi-a19940.html": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxObnV3cjhUdlpORDg0UTkwc2x6bTlBUzBnd2tMRTlXejhmXzNNSHl6dVlWdWZQMlEyaVVoak8xODMzQ0ZyU2xXa1lPV1lKeGhZclRKTks1ZVltT2Y2T3c4MzNTNnZHSEczanJhTUZmblBVZlFBdWZCU09TSWZxWFNsSHM0c0xDTjdjS0hWZ3hZaEM2Y0FGVGtMaU1oenF6MHB2S1hlZ0RCeFZxM3FGeUJYZFItc3VXN0VYMFE?oc=5": "2027-01-01",
+    "https://diendandoanhnghiep.vn/vinhomes-green-paradise-va-suc-hut-an-cu-cua-mot-thanh-pho-du-day-ben-bien-10187510.html": "2027-01-01"
    },
    "facts": {
     "ha": [
@@ -494,6 +544,54 @@
       "s": "Tạp chí An ninh mạng Việt Nam",
       "d": "2026-12-09",
       "q": "Trên siêu công trường 2.870ha, hơn 95% khối lượng san lấp đã hoàn tất"
+     },
+     {
+      "v": 2870,
+      "u": "https://petrotimes.vn/vinhomes-green-paradise-kien-tao-diem-den-quoc-te-huong-toi-vi-the-ky-quan-do-thi-tuong-lai-748837.html",
+      "s": "PetroTimes",
+      "d": "2026-12-03",
+      "q": "Tại Cần Giờ, Vinhomes Green Paradise phát triển trên quy mô 2.870 ha theo hướng tích hợp đồng bộ không gian an cư với hệ sinh thái giải trí, MICE, nghỉ dưỡng và thương mại dịch vụ tầm cỡ quốc tế.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 2870,
+      "u": "https://cafef.vn/dau-an-cua-vinhomes-green-paradise-trong-cuoc-tim-kiem-7-ky-quan-do-thi-tuong-lai-188261126185049539.chn",
+      "s": "CafeF",
+      "d": "2026-11-26",
+      "q": "Tại cửa ngõ biển của TP.HCM, Vinhomes Green Paradise Cần Giờ hiện thực hóa triết lý ấy trên quy mô 2.870 ha thông qua cấu trúc siêu đô thị biển tích hợp đồng bộ từ an cư, làm việc đến giáo dục, y tế, ",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 2870,
+      "u": "https://nguoixaydung.com.vn/loi-the-dua-vinhomes-green-paradise-thanh-diem-sang-trong-cuoc-binh-chon-7-ky-quan-do-thi-tuong-lai-73341.html",
+      "s": "Tạp chí Người xây dựng",
+      "d": "2026-11-23",
+      "q": "Trên quy mô 2.870 ha, dự án quy hoạch hệ sinh thái giáo dục, y tế, văn hóa, thể thao, nghỉ dưỡng và giải trí đồng bộ, với hơn 500 tiện ích đáp ứng nhu cầu của nhiều thế hệ cư dân.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 2870,
+      "u": "https://daibieunhandan.vn/vinhomes-green-paradise-dien-mao-do-thi-bien-moi-dang-hinh-thanh-tai-can-gio-10444127.html",
+      "s": "Báo Đại biểu Nhân dân",
+      "d": "2026-11-19",
+      "q": "Với quy mô khoảng 2.870 ha, Vinhomes Green Paradise đang từng bước hình thành tại khu vực ven biển Cần Giờ, TP.HCM.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 2870,
+      "u": "https://nhaquanly.vn/dieu-gi-khien-hang-van-nguoi-co-the-chon-vinhomes-green-paradise-lam-noi-an-cu-tron-doi-a19940.html",
+      "s": "nhaquanly.vn",
+      "d": "2026-11-16",
+      "q": "Vinhomes Green Paradise được phát triển trên quy mô 2.870 ha tại Cần Giờ, hướng biển và tựa lưng vào 75.000 ha rừng ngập mặn.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 2870,
+      "u": "https://diendandoanhnghiep.vn/vinhomes-green-paradise-va-suc-hut-an-cu-cua-mot-thanh-pho-du-day-ben-bien-10187510.html",
+      "s": "Tạp chí Diễn đàn Doanh nghiệp",
+      "d": "2026-11-14",
+      "q": "Trên lợi thế liền rừng, kề biển của Cần Giờ, siêu đô thị 2.870 ha quy hoạch đồng thời nhà ở đa dạng loại hình, hạ tầng xã hội, thương mại, dịch vụ, văn hóa và giải trí.",
+      "ai": "Gemini Lite"
      }
     ],
     "capital": [
@@ -534,10 +632,20 @@
       "d": "2026-12-30",
       "q": "Phase 1 selling prices range from 89.2 – 162.5 million VND/m² (excluding VAT & maintenance costs), depending on product type and location:"
      }
+    ],
+    "density": [
+     {
+      "v": 17,
+      "u": "https://cafef.vn/dau-an-cua-vinhomes-green-paradise-trong-cuoc-tim-kiem-7-ky-quan-do-thi-tuong-lai-188261126185049539.chn",
+      "s": "CafeF",
+      "d": "2026-11-26",
+      "q": "Trong cấu trúc quy hoạch của dự án, mật độ xây dựng được kiểm soát ở mức thấp,chỉ khoảng 17%, nhường hơn 930 ha cho cây xanh và mặt nước.",
+      "ai": "Gemini Lite"
+     }
     ]
    },
    "last": "2026-12-30",
-   "tra": "2026-12-24"
+   "tra": "2027-01-01"
   },
   "ocean-park-2": {
    "docs": {
@@ -701,7 +809,19 @@
     "https://viettimes.vn/sau-hon-2-nam-do-thi-nghi-duong-hon-420-ha-cua-sun-group-o-nam-ha-noi-chuyen-minh-ra-sao-post207950.html": "2026-12-30",
     "https://batdongsan.com.vn/nha-dat-ban-sun-urban-city/gia-tu-3-ty-den-5-ty": "2026-12-30",
     "https://theleader.vn/can-ho-sun-group-nam-ha-noi-lap-day-hon-90-chi-sau-mot-nam-d48063.html": "2026-12-30",
-    "https://baophapluat.vn/nha-dau-tu-thong-minh-chon-park-residence-can-ho-chi-tu-25-trieu-m2-giua-trung-tam-tien-ich.html": "2026-12-30"
+    "https://baophapluat.vn/nha-dau-tu-thong-minh-chon-park-residence-can-ho-chi-tu-25-trieu-m2-giua-trung-tam-tien-ich.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRUFMNHZSZkJaeTdIbEctWmQ3dVl6cjVKTnFERDNQeVpPZUdna09nZUdnQXdPaVcyVWhNdjh6WmJyeG1YYnBaQ3BuamcwY1dScElxaGJnUC1faFlSVEJCd29WcnBOcy1kOFhLckR5bDZQbE9mUTBDYlJYWlNjU2JYMFZYNWhXVVlpeVNWUXMxaGdDd1dYcmlxc3N4cllmX2FvTzJLYXFrUndGY3lsT3htRWdvSmZIT1JXYVB1N1RMTG45bVhHOXBWTnk0Ykg0Tm1ZVURvLXJLRkp2VHc?oc=5": "2027-01-01",
+    "https://anninhthudo.vn/ninh-binh-sun-urban-city-la-tam-diem-chuoi-le-hoi-van-hoa-giai-tri-quy-mo-lon-mung-ngay-van-hoa-viet-nam-post675500.antd": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZzdfMlN3RFNaQTlMS0VPelp2eUtBWU5PNTUzUlM0Q0tPbUxMR2QxdVVkTUh2Mll5YktLWnlRYmU1c19NTVE2ZTNUX1VxTE56N1hrek82VkdpUGVWbHpHSm80azhJNW5yVFNHOUcxZFdEdzAzWFY1TERMYldxLXdjcHR6MkRLbElBbnE3SUdRbXlyQQ?oc=5": "2027-01-01",
+    "https://tapchianninhmang.vn/sun-urban-city-khanh-thanh-cong-vien-van-hoa-quy-mo-hon-36ha": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSmlqRHZEYmVRNlh1S0hueXpBM3NYN2R0Yk5rcTB3a0I2bjVkUVA5Vi1uQkxrTHNLX0F5b01tNGczX3M0Wk85T3hhOGVuZDNiZ0RoWW9WMFRrd2ctYzVPQ3NyYm5lUEh0Y2lNMjdwTWlZRkJudDFhWkRPaUpaN2swT1hlZGc0X1BYWm1tZFdReXdXTkNXcTNoVnItNHZpOUlibWRYRTBWTVE2dmt4bklJTkNNQzZBNHJneWFFWExpTjlOMWp4ZHBDVk1LMU5zdWd5ZmZqMkdxWDJXckFWaWljdTJiMmZCeTg?oc=5": "2027-01-01",
+    "https://doanhnghieptiepthi.vn/kham-pha-can-ho-nam-gan-duong-lon-truong-hoc-tien-ich-cham-soc-suc-khoe-hien-dai-tai-sun-urban-city-161260411161759686.htm": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc0M0MkwwRVYxbHl4a2Z0d2lpeThOdXVTT1RncVVxWkJxOUdTQTNXMGctM0xVemQ2ZW1WR3R6ZE9RSC1pNmFpSU1DT2xPZUo1OWJXZHV0RDJqVDlnZ0FOMU1HeGVSa2NTVU12bGQ3bTlSazNXazlzaVQtRlhjbkRLMDBXQW1DYzZLV3F3OXNsbjhTRERrOUVBRXpZbWJseEsyQXYxQ3BNNmlOalU3bHR6VkdtcFdXUXZsUzVEOV9IWkg?oc=5": "2027-01-01",
+    "https://dantri.com.vn/bat-dong-san/cu-dan-sun-urban-city-song-giua-he-sinh-thai-do-thi-chat-luong-cao-20251231153132545.htm": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdDMxUFRfa2NfS2daa016SFNKYWIzTGFsTnAtLWlpcW5WYng0Wm5yeWZBckF2UW9fQjVtdHhQbkd0OE00WWY1dVNxblRPQnVQRW9zSFUxLUtLLWw1RUhYa3h0QVd6cllRREhZRzQ3VnBIRDF4NDRwOVlJVUhFOWtKZEhNTWFOZVhra2FOeGFlY18ydmFBVDV3Sl9hOG9NUkxZelZOYWxtaHZGRDd1dGs4bk1xNkZjZw?oc=5": "2027-01-01",
+    "https://reatimes.vn/sun-urban-city-dai-do-thi-nghi-duong-dinh-hinh-nhip-song-phia-nam-ha-noi-202251217201826701.htm": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVFplcDl1bmRhNkZmbG5heWNvdlpaMTZLMnAtNUVaWkpaeGhDcmR6NWVlSHhRSHhVeUpqS0NKRlZ2YzlKS2habWd1dTY4NUp5dmRrQUNZZmZqcEo0V093bEtYT3lCZ3VKS0ZNLUwzYW1zUlZkbE9WZEJhWVRFNHZRNGdQSXJLeXU1ZE9HRTJWbUlBNkR6OGVlMDBXUTJfV1U?oc=5": "2027-01-01",
+    "https://baothanhhoa.vn/mot-ngay-lam-cu-dan-sun-urban-city-nhip-song-moi-phia-nam-thu-do-262857.htm": "2027-01-01"
    },
    "facts": {
     "ha": [
@@ -718,6 +838,22 @@
       "s": "VietTimes",
       "d": "2026-12-30",
       "q": "Ngày 8/8/2024, Sun Group chính thức khởi công khu đô thị Sun Urban City quy mô 420 ha, tổng mức đầu tư khoảng 35.000 tỷ đồng."
+     },
+     {
+      "v": 420,
+      "u": "https://reatimes.vn/sun-urban-city-dai-do-thi-nghi-duong-dinh-hinh-nhip-song-phia-nam-ha-noi-202251217201826701.htm",
+      "s": "Reatimes.vn",
+      "d": "2025-12-18",
+      "q": "Tại cửa ngõ phía Nam Thủ đô, Sun Urban City đang từng bước hoàn thiện diện mạo của một đại đô thị quy mô khoảng 420ha, phát triển theo mô hình đô thị nghỉ dưỡng - thương mại - văn hóa.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 420,
+      "u": "https://baothanhhoa.vn/mot-ngay-lam-cu-dan-sun-urban-city-nhip-song-moi-phia-nam-thu-do-262857.htm",
+      "s": "Báo Thanh Hóa",
+      "d": "2025-09-26",
+      "q": "Tại cửa ngõ phía Nam Thủ đô, Sun Urban City đang dần hiện thực hóa chân dung một “đô thị nghỉ dưỡng” quy mô 420ha.",
+      "ai": "Gemini Lite"
      }
     ],
     "capital": [
@@ -766,7 +902,7 @@
     ]
    },
    "last": "2026-12-30",
-   "tra": "2026-12-24"
+   "tra": "2027-01-01"
   },
   "trump-hung-yen": {
    "docs": {
@@ -1005,7 +1141,19 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmNEZ0dFOERCT0VDM2Q4VVljUXE4STk1VS1pLTA0d1RpWGRXOVEwaXNJOGx2VkdPWXdTclJmN1BFamRvZFdRLXBPSDJHcmR1dUo3YTBtN0o2S1NyRUJ5SWhXdkI4S2p4Zm5JSUdLeWdySzJXV0paWmNuZ29nVkVGdXJBcTVRMXR3YW9uVmphM2hSVEVmVmNSTFU0aWRHTEpTdlRHS1Z0RXVhMHM0VnhF?oc=5": "2026-12-30",
     "https://doanhnghiepkinhtexanh.vn/khu-do-thi-aqua-city-phat-trien-he-sinh-thai-trai-nghiem-ben-song-a58202.html": "2026-12-30",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMlVSYXV0b2lfT3V1Nk9uSGdGLUhsaUFLUWt5aFpSR1ZwX21QWDlXZUROc25GeXhhR3R0QWdsZVp2dVhmcWxXZm5sbmd6U0w3R2w1NEg2ZmJ2VE1HTmxobTdSVndmZFhwQW9rdkc2eWRrMjhTbEVMeGtlSFh1S3RfbW5PNWExa1pzU2lXbVNWRGhJSTVQNjJBOVl5cEVJMzRXeTY2WkU1dm0zVm80?oc=5": "2026-12-30",
-    "https://thuongtruong.com.vn/news/hon-10000-nguoi-den-aqua-city-tham-gia-chuoi-su-kien-giang-sinh-173801.html": "2026-12-30"
+    "https://thuongtruong.com.vn/news/hon-10000-nguoi-den-aqua-city-tham-gia-chuoi-su-kien-giang-sinh-173801.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdEFsWkhVSnk5VGp4RHl4WDgwTzdSR0hZWHpsX2lzS3hRUUg1OWRkX0FRYkVnU21vUXNqN0xaZmh1bFJaRXppQ0RoOWNXY3h6akhRWlZlQjFiV2tXZS1Tc21DSFpQMGNISUpCWjNPSkdOVVlaRzk2WlJiOHNWTnhwb3lvVWxRaFBmMVNpZUdqeHhpNEYwQ0FKQUNHc3J4d1JlakZxZ08tT0RHQQ?oc=5": "2027-01-01",
+    "https://nongnghiepmoitruong.vn/hang-ngan-nguoi-do-ve-quang-truong-aqua-city-vui-choi-giai-tri-d847782.html": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVEowTjVhUlpYcElrSDZ1ZHowWVdIUFdWdmJtMjQ0RFlFRzJJWDRMYjZaME52NnVKUG15c2pLRzJZYUNaaWJUdEZOZlpnYjRBZUY1NmNjUlNHbVk2RHZ3b0NvcUFNYnF3MGh2V1ZPT253LVRJblBpdTFzal9NMmxtT0xOOGh2RFk1aHJneGtRVEdvYy1aRmlV?oc=5": "2027-01-01",
+    "https://cafef.vn/hon-10000-nguoi-do-ve-aqua-city-xem-ca-nhac-tha-dieu-188261226182703718.chn": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd2xGTUw2cTJVaWZZOXVrcF9ZczZPZWNNekM0RmpFN2kxVGlieHBpOXQtaS1tVjZpVWprRDZ1cHlWSU5aTm5YM21DRVVQNFVnVlZHZk52a1B5MUhxV3YzNGI2RkRybFZVekc0WXhPbWw5UFNfYy1VdG8yS3dGcUQycW8zNWhQX0hIRmVfTEZTVFRZT3JkQlZ1cE1CTVVhTzFzclR3Z0dUQS1sRnEtcTBSa3JIdTJpdzZoSGNqM1hOZFhUU19GRWxtTEV0cGdGekthS2pBazg0TQ?oc=5": "2027-01-01",
+    "https://nguoidothi.net.vn/giang-sinh-ben-song-aqua-city-thu-hut-hang-ngan-cu-dan-va-khach-tham-quan-voi-chuoi-hoat-dong-cong-dong-54889.html": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1h1am9CbFdrSkVhay1WMHhPNEtod09mTDA3NUxFMDRvZHRjaGNrRG9yVF9wa2ZoalFYLXVzZEJXYThJMXgzQzdxdjFpSnhKQTRWbE1YbkJ3NUZFby0zS1c2aUloeUtBM1pNZVlLM1ZtYWJBN08wY1VPbmRfaFliQUo0NzZXYjAy?oc=5": "2027-01-01",
+    "https://www.vietnam.vn/hang-ngan-nguoi-tham-gia-dem-nhac-giang-sinh-tai-aqua-city": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZXNaeGZNNm9valczMU9Ca1RCbHpQZkhzRzAxbzd0WTlVQTl4M2ZyN1ZhOWVxRmhmM2o1cGNLUERhS2RjS2Uxb1pZRXhCVGJiWkdJQW02bHNMblNTV1pYcDlSMm5weDYzWndTVXVPNC13NDEzOVdoUENGRjJGODJHall5bDYyYXRoUmVsaDRMZEt4LVVWa3dpQWlYT0VkU0ZuVWVlajcwVWQyTW1XNWlrdEFfTXNJVWtmbFJJQXg2Z28xdVhJQndrSzBXMUlwazFkNktNcTBObU4yQnZaVE14TVFTY2F6MTN5NHc?oc=5": "2027-01-01",
+    "https://tphcm.chinhphu.vn/trai-nghiem-aqua-city-hon-500-nha-dau-tu-don-nhan-tin-vui-tu-ket-qua-kinh-doanh-quy-iii-2026-cua-novaland-101261108081850288.htm": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeURET2xVaFZpdldoZ3hqdFpwX0lZQjh5WDBVS2FZWGN2RDNjaTRITjlIQ1lrQmdldmI3ZEJrY2dJTmJvNldZRXo1eHRtdzVJdGd3bWRWNThMZGVXU1BkaWkxekFZRGVWYU54VElGUFhXZlVmR2RwdnNJYnI4V0FpNnJhaGo4TnZKUWI0NVBOUEoyTThMNUtlYU9Bcl9PQkhReEpraDdB?oc=5": "2027-01-01",
+    "https://baodongnai.com.vn/hon-1-300-can-nha-tai-du-an-aqua-city-o-dong-nai-da-duoc-ban-giao-153799.html": "2027-01-01"
    },
    "facts": {
     "ha": [
@@ -1036,17 +1184,79 @@
       "s": "Tạp chí Thương trường",
       "d": "2026-12-26",
       "q": "Được quy hoạch trên diện tích gần 1.000 ha tại tỉnh Đồng Nai, thuộc khu vực phía Đông TP.HCM, Aqua City có cảnh quan sông nước tự nhiên với hơn 380 ha mặt nước, 32 km đường sông bao quanh."
+     },
+     {
+      "v": 1000,
+      "u": "https://cafef.vn/hon-10000-nguoi-do-ve-aqua-city-xem-ca-nhac-tha-dieu-188261226182703718.chn",
+      "s": "CafeF",
+      "d": "2026-12-26",
+      "q": "Được quy hoạch trên quy mô gần 1.000 ha tại khu vực phía Đông TP.HCM, Aqua City sở hữu lợi thế cảnh quan sông nước tự nhiên với hơn 380 ha mặt nước, 32 km đường sông bao bọc và tỷ lệ diện tích dành ch",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 1000,
+      "u": "https://nguoidothi.net.vn/giang-sinh-ben-song-aqua-city-thu-hut-hang-ngan-cu-dan-va-khach-tham-quan-voi-chuoi-hoat-dong-cong-dong-54889.html",
+      "s": "Người Đô Thị",
+      "d": "2026-12-25",
+      "q": "Aqua City được quy hoạch trên quy mô gần 1.000 ha tại khu vực phía Đông TP.HCM, với hơn 380 ha mặt nước, 32 km đường sông bao bọc và hơn 70% diện tích dành cho cây xanh, hạ tầng, tiện ích.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 1000,
+      "u": "https://www.vietnam.vn/hang-ngan-nguoi-tham-gia-dem-nhac-giang-sinh-tai-aqua-city",
+      "s": "Vietnam.vn",
+      "d": "2026-12-25",
+      "q": "Khu đô thị Aqua City quy mô 1.000ha, hiện nhiều hạng mục nhà ở và tiện ích đã hình thành.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 1000,
+      "u": "https://baodongnai.com.vn/hon-1-300-can-nha-tai-du-an-aqua-city-o-dong-nai-da-duoc-ban-giao-153799.html",
+      "s": "Đồng Nai Online",
+      "d": "2026-11-07",
+      "q": "Dự án Aqua City quy mô hơn 1 ngàn ha tại phường Long Hưng hiện có hơn 1.300 căn nhà đã được bàn giao.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "green": [
+     {
+      "v": 70,
+      "u": "https://cafef.vn/hon-10000-nguoi-do-ve-aqua-city-xem-ca-nhac-tha-dieu-188261226182703718.chn",
+      "s": "CafeF",
+      "d": "2026-12-26",
+      "q": "Được quy hoạch trên quy mô gần 1.000 ha tại khu vực phía Đông TP.HCM, Aqua City sở hữu lợi thế cảnh quan sông nước tự nhiên với hơn 380 ha mặt nước, 32 km đường sông bao bọc và tỷ lệ diện tích dành ch",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 70,
+      "u": "https://tphcm.chinhphu.vn/trai-nghiem-aqua-city-hon-500-nha-dau-tu-don-nhan-tin-vui-tu-ket-qua-kinh-doanh-quy-iii-2026-cua-novaland-101261108081850288.htm",
+      "s": "tphcm.chinhphu.vn",
+      "d": "2026-11-08",
+      "q": "Đây là một trong những đại đô thị sinh thái ven sông lớn bậc nhất phía Nam, với 70% diện tích dành cho mảng xanh, hạ tầng và tiện ích nội khu.",
+      "ai": "Gemini Lite"
      }
     ]
    },
    "last": "2026-12-30",
-   "tra": "2026-12-24"
+   "tra": "2027-01-01"
   },
   "waterpoint": {
    "docs": {
     "https://batdongsan.com.vn/nha-dat-ban-khu-do-thi-waterpoint": "2026-12-30",
     "https://residential.cbrevietnam.com/en-US/waterpoint-1": "2026-12-30",
-    "https://thitruongtaichinhtiente.vn/nam-long-day-manh-gio-hang-nam-2026-tiep-tuc-chien-luoc-do-thi-tich-hop-80970.html": "2026-12-30"
+    "https://thitruongtaichinhtiente.vn/nam-long-day-manh-gio-hang-nam-2026-tiep-tuc-chien-luoc-do-thi-tich-hop-80970.html": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnNOWXFfb1FWYk1XTWRCUjhvd0o4VThrRTdzTlcxYmFVVFlvbDI4cFRreE1EenI3LTlSWXdoZlhZV19rWk1IZERjTFgwRlc5b0MycU1yQm1Rb2RldnpXLXBOeFhzU0k4YllmWGNfU29zT3ZxT1VLLW03UGJ3NHFtS1ZPMzJvdl9TWEd5QzlrR2g4UmtzaTd5R2pMRHdhRXdXOElVeDVMNVo4ckZHRUNyR3VJNXlhSTdU?oc=5": "2027-01-01",
+    "https://cafeland.vn/map/vi-tri-tin-rao/nha-pho-vuon-waterpoint-1-tret-2-lau-nha-huong-nam-gia-ban-365-ty-2210190.html": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZjNySEl4QTZaVDBYZXRLYnVua0Z6UDE3MFVNaHMzT18tZThPQktsT0dxNGxsNldnbi1HcDlzS2l2ZU1GM0V5T3N2Ni1DNVFySExqTEZ6VFh4WHBkczc0ZmJCVnpZdlA3MHhLdkhPdWY5Z1lQRzVEMnUxWjZqSDhJS05iNVJkTTYyQnVpSFZmU2tSNVd0RjhFQ2R4WVBPeHNtMWl1bU1ES2dUekdwZlRzOHJpZjE2dVg2UFNxdjhNNlVvYklyZ2E1MU0ycTdta05YMm00Rk1PN0tWRmZURXc?oc=5": "2027-01-01",
+    "https://nhipsongkinhdoanh.vn/nam-long-bat-tay-tap-doan-nguyen-hoang-xay-benh-vien-va-phan-hieu-dai-hoc-quoc-te-hong-bang-tai-waterpoint-35690.htm": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdWJVWXJFTUlJaUdtUkJpc1BjVTdhQkp2UHJwQ1NWT3RySWZuN0F1MGtwcTJneHdSRC02eGFlOGRDMGk2eFpyWXVyOV9wNmRDSTdnMmwydS11QzV1MFlXbFVRdXRBX01fMGlkdmR2c1Y5X015ZG1lRkdCdGxSbjlpeWV4UmZoX1I2WXJxcUhEVUVpcDBtTHV0VVhjTF9LelFWTEFjTzJveDZwQlhtTW44TWZDWjZGN3VPN2pvZW5n0gG8AUFVX3lxTFBSbnhJV3c2OXEybndGT0RSekwtVnh1RVFyTGd2cERrMlk5RjFBNV9DdnVMa1FSVS1ZckNOamVHdDVvOEF5czllUFp6Sm9lQWxwQWE0YWZWZ2xtWGtveGpxQ3V1NUF6ZzJ6a2ZEdTVoZ2szVTY2Tk9qMUY0QUZBdUFmVTU3enRCZUN4OUw2b3MxcXIwa0NwQVRHLTU4VFpaaVVqeEI2NXkwd0pJUVFjNWFsRTVGWXNmbEtXYktL?oc=5": "2027-01-01",
+    "https://thuonggiaonline.vn/nam-long-bat-tay-tap-doan-nguyen-hoang-phat-trien-giao-duc-y-te-tai-waterpoint-post574792.html": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaGgyUjJVYVNfZk1fV0ZiTnRzWlAwczZ1RWtSZ0EzVVhtTGE3OF8xX2N3dTAyYk1DaVBuWGdCZEd5aG1zbTM4YVY1UDUyRWNLSWZqWUNUbWhZOWc2cVlFNFh0eHQwTTlaZGM1d0RRb09vWlpPcHRXWFdqQ3dLSGdTajRWODIxZDRTYTdMS0tHNGktZElwaFFrenJJV2tJZHJySmRzN3E3MGlfNkxKTmtuanBTY082cnVYcTRLcURuRkR3OFoyVVAyeXRMYTRIY3M?oc=5": "2027-01-01",
+    "https://cafeland.vn/tin-tuc/nam-long-va-tap-doan-nguyen-hoang-hop-tac-phat-trien-he-sinh-thai-giao-duc-y-te-tai-waterpoint-157312.html": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObmFWNWwzRlJUQ2RpNDdPUDk0T0tNRURtUEZXVm1xbUxqb194X2pMa2ZydVJBZWN4WkVCNl9WLVdrSmRYUzhEQVZKSHpjT192R25jemc5dFV0alFWVnVpQ3JSdFJ3XzlKVVk4NjdOeWtUdzdfdlJVOFB5Ymx4d3k2c1B5U3VVb3RlcFZJU3EyS2lTN3lRUk4zMm9DdTkycDdmdU1HRHNUNHdvMjk0TVVrd2t0R1hCdmd6WDNoLUF6SXBwVmxpS0Q1dFI2dVQ5eW1aaU5mTVc5S3RiY3c?oc=5": "2027-01-01",
+    "https://batdongsan.baoxaydung.vn/tap-doan-nam-long-va-nguyen-hoang-hop-tac-dau-tu-benh-vien-truong-dai-hoc-tai-waterpoint-19226120218502153.htm": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTTNscjVESmJPU0dvWlhKT2MxRTlHdXk2b216ejhQUUpvZGJtT1NXektIOURVR3VwT0xFYkdfYXVCZzBMRDFrUlJrM19xXzZyZnV0bVZLVG5KdWh3N2Fjb3F1UU03OEJTSXliZk5VUnhmTU5hbGtfT01fZGctUWxVdTRQckViQVBXcjR0eV8wSGdGcmE2ZXM4el9VYzJ1ckg2OGxNcXBVTVhnTjFfZ3Z6NWZOcllTZnRZdUVqY2JYTnpIeDJkMzlQYzl1eE1HdmRod19CaXQ2czFGWFF4dXhJUjdFVkFBeTB5dURZS0s0eDY4amJla1JN?oc=5": "2027-01-01",
+    "https://baochinhphu.vn/waterpoint-duoc-vinh-danh-tai-propertyguru-vietnam-property-awards-2026-khi-tam-nhin-quy-hoach-hoa-thanh-suc-song-thuc-102261021010241062.htm": "2027-01-01"
    },
    "facts": {
     "ha": [
@@ -1063,6 +1273,46 @@
       "s": "Thị trường Tài chính Tiền tệ",
       "d": "2026-12-30",
       "q": "Ở phía Tây TP. Hồ Chí Minh, khu đô thị tích hợp Waterpoint quy mô 355 ha, tọa lạc tại Bến Lức - Tây Ninh."
+     },
+     {
+      "v": 355,
+      "u": "https://nhipsongkinhdoanh.vn/nam-long-bat-tay-tap-doan-nguyen-hoang-xay-benh-vien-va-phan-hieu-dai-hoc-quoc-te-hong-bang-tai-waterpoint-35690.htm",
+      "s": "Nhịp sống kinh doanh",
+      "d": "2026-12-03",
+      "q": "Đại đô thị Waterpoint 355ha (Bến Lức, Tây Ninh) với kế hoạch phát triển hai công trình giáo dục - y tế quy mô lớn được kỳ vọng góp phần bổ sung hạ tầng xã hội trọng điểm cho toàn khu vực.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 355,
+      "u": "https://thuonggiaonline.vn/nam-long-bat-tay-tap-doan-nguyen-hoang-phat-trien-giao-duc-y-te-tai-waterpoint-post574792.html",
+      "s": "Thương gia",
+      "d": "2026-12-02",
+      "q": "đại đô thị Waterpoint quy mô 355ha với kế hoạch phát triển hai công trình giáo dục - y tế quy mô lớn được kỳ vọng góp phần bổ sung hạ tầng xã hội trọng điểm",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 355,
+      "u": "https://cafeland.vn/tin-tuc/nam-long-va-tap-doan-nguyen-hoang-hop-tac-phat-trien-he-sinh-thai-giao-duc-y-te-tai-waterpoint-157312.html",
+      "s": "CafeLand",
+      "d": "2026-12-02",
+      "q": "đại đô thị Waterpoint quy mô 355ha với kế hoạch phát triển hai công trình giáo dục - y tế quy mô lớn được kỳ vọng góp phần bổ sung hạ tầng xã hội trọng điểm, cộng hưởng cùng định hướng phát triển chun",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 355,
+      "u": "https://batdongsan.baoxaydung.vn/tap-doan-nam-long-va-nguyen-hoang-hop-tac-dau-tu-benh-vien-truong-dai-hoc-tai-waterpoint-19226120218502153.htm",
+      "s": "batdongsan.baoxaydung.vn",
+      "d": "2026-12-02",
+      "q": "Nằm tại cửa ngõ kết nối TP.HCM với các tỉnh Đồng bằng sông Cửu Long, Waterpoint có quy mô 355ha.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 355,
+      "u": "https://baochinhphu.vn/waterpoint-duoc-vinh-danh-tai-propertyguru-vietnam-property-awards-2026-khi-tam-nhin-quy-hoach-hoa-thanh-suc-song-thuc-102261021010241062.htm",
+      "s": "baochinhphu.vn",
+      "d": "2026-10-21",
+      "q": "đại đô thị Waterpoint quy mô 355 ha do Tập đoàn Nam Long phát triển cùng đối tác Nhật Bản Nishi-Nippon Railroad (NNR) đã được vinh danh tại hạng mục Best Mega Township Development - Dự án đô thị tích ",
+      "ai": "Gemini Lite"
      }
     ],
     "units": [
@@ -1073,11 +1323,29 @@
       "d": "2026-12-30",
       "q": "Total unit: 10.000 units",
       "loai": "tong"
+     },
+     {
+      "v": 1500,
+      "u": "https://nhipsongkinhdoanh.vn/nam-long-bat-tay-tap-doan-nguyen-hoang-xay-benh-vien-va-phan-hieu-dai-hoc-quoc-te-hong-bang-tai-waterpoint-35690.htm",
+      "s": "Nhịp sống kinh doanh",
+      "d": "2026-12-03",
+      "q": "Đến nay, Waterpoint đã bàn giao hơn 1.500 sản phẩm nhà ở, từng bước hình thành cộng đồng cư dân sầm uất, đồng thời đưa nhiều tiện ích quy mô đô thị vào vận hành.",
+      "ai": "Gemini Lite",
+      "loai": "tong"
+     },
+     {
+      "v": 1500,
+      "u": "https://batdongsan.baoxaydung.vn/tap-doan-nam-long-va-nguyen-hoang-hop-tac-dau-tu-benh-vien-truong-dai-hoc-tai-waterpoint-19226120218502153.htm",
+      "s": "batdongsan.baoxaydung.vn",
+      "d": "2026-12-02",
+      "q": "Đến tháng 12/2026, dự án đã bàn giao hơn 1.500 sản phẩm nhà ở, hình thành cộng đồng cư dân cùng hệ thống tiện ích phục vụ nhu cầu sinh hoạt hằng ngày.",
+      "ai": "Gemini Lite",
+      "loai": "tong"
      }
     ]
    },
    "last": "2026-12-30",
-   "tra": "2026-12-24"
+   "tra": "2027-01-01"
   },
   "global-gate": {
    "docs": {
@@ -2231,9 +2499,181 @@
     "https://cafef.vn/toan-canh-34-toa-chung-cu-cua-masterise-tai-phia-dong-ha-noi-doc-quyen-can-ho-tai-2-dai-do-thi-quy-mo-hang-chuc-nghin-can-188250920202101159.chn": "2027-01-01"
    },
    "tra": "2027-01-01"
+  },
+  "the-senique": {
+   "docs": {
+    "https://vnexpress.net/capitaland-development-ra-mat-du-an-tai-phia-dong-ha-noi-4802148.html": "2027-01-01",
+    "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn": "2027-01-01"
+   },
+   "facts": {
+    "units": [
+     {
+      "v": 2150,
+      "u": "https://vnexpress.net/capitaland-development-ra-mat-du-an-tai-phia-dong-ha-noi-4802148.html",
+      "s": "VnExpress",
+      "d": "2027-01-01",
+      "q": "Dự án cung cấp khoảng 2.150 căn hộ với ba tòa tháp 37 tầng, dự kiến sẽ khởi công vào quý IV năm nay và hoàn thành vào năm 2027.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": 2150,
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Trong đó, dự án The Senique Hanoi do CapitaLand Việt Nam làm chủ đầu tư với Khoảng 2.150 căn.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "handover": [
+     {
+      "v": "2027",
+      "u": "https://vnexpress.net/capitaland-development-ra-mat-du-an-tai-phia-dong-ha-noi-4802148.html",
+      "s": "VnExpress",
+      "d": "2027-01-01",
+      "q": "Dự án cung cấp khoảng 2.150 căn hộ với ba tòa tháp 37 tầng, dự kiến sẽ khởi công vào quý IV năm nay và hoàn thành vào năm 2027.",
+      "ai": "Gemini Lite"
+     },
+     {
+      "v": "2027",
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Dự kiến giá bán căn hộ 70-80 triệu đồng/m2, bàn giao vào năm 2027.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "price": [
+     {
+      "v": [
+       70,
+       80
+      ],
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Dự kiến giá bán căn hộ 70-80 triệu đồng/m2, bàn giao vào năm 2027.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2027-01-01"
+  },
+  "sky-forest": {
+   "docs": {
+    "https://batdongsan.com.vn/du-an-can-ho-chung-cu-van-giang-hy/sky-forest-residences-ecopark-pj5529": "2027-01-01"
+   },
+   "tra": "2027-01-01"
+  },
+  "solaria-rise": {
+   "docs": {
+    "https://batdongsan.com.vn/du-an-can-ho-chung-cu-ben-luc-la/solaria-rise-pj6400": "2027-01-01",
+    "https://vnexpress.net/nam-long-cat-noc-phan-khu-cao-tang-tai-waterpoint-5129997.html": "2027-01-01"
+   },
+   "facts": {
+    "units": [
+     {
+      "v": 700,
+      "u": "https://vnexpress.net/nam-long-cat-noc-phan-khu-cao-tang-tai-waterpoint-5129997.html",
+      "s": "VnExpress",
+      "d": "2027-01-01",
+      "q": "Solaria Rise gồm 4 tòa tháp với gần 700 căn hộ đa dạng loại hình sản phẩm từ Studio, 1-3 phòng ngủ và căn hộ sân vườn, được phát triển trong tổng thể đại đô thị tích hợp Waterpoint đã hiện hữu.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "towers": [
+     {
+      "v": 4,
+      "u": "https://vnexpress.net/nam-long-cat-noc-phan-khu-cao-tang-tai-waterpoint-5129997.html",
+      "s": "VnExpress",
+      "d": "2027-01-01",
+      "q": "Solaria Rise gồm 4 tòa tháp với gần 700 căn hộ đa dạng loại hình sản phẩm từ Studio, 1-3 phòng ngủ và căn hộ sân vườn, được phát triển trong tổng thể đại đô thị tích hợp Waterpoint đã hiện hữu.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "handover": [
+     {
+      "v": "quý III/2027",
+      "u": "https://vnexpress.net/nam-long-cat-noc-phan-khu-cao-tang-tai-waterpoint-5129997.html",
+      "s": "VnExpress",
+      "d": "2027-01-01",
+      "q": "Nam Long cất nóc Solaria Rise - khu căn hộ cao tầng thuộc Waterpoint, chuyển sang giai đoạn hoàn thiện, dự kiến bàn giao quý III/2027",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2027-01-01"
+  },
+  "sculptura": {
+   "docs": {
+    "https://thuviennhadat.vn/du-an-bat-dong-san/the-sculptura-phu-my-hung-7377.html": "2027-01-01"
+   },
+   "tra": "2026-12-25"
+  },
+  "matrix-premium": {
+   "docs": {
+    "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn": "2027-01-01"
+   },
+   "facts": {
+    "units": [
+     {
+      "v": 990,
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Dự án có quy mô gồm 2 tòa tháp cao 37 và 44 tầng, sẽ cung cấp ra thị trường 990 căn hộ.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "towers": [
+     {
+      "v": 2,
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Dự án có quy mô gồm 2 tòa tháp cao 37 và 44 tầng, sẽ cung cấp ra thị trường 990 căn hộ.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "price": [
+     {
+      "v": [
+       90,
+       120
+      ],
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Dự kiến giá bán căn hộ 90-120 triệu đồng/m2, bàn giao vào năm 2027.",
+      "ai": "Gemini Lite"
+     }
+    ],
+    "handover": [
+     {
+      "v": "2027",
+      "u": "https://cafef.vn/chi-tiet-12-du-an-chung-cu-ha-noi-voi-hang-nghin-can-ho-duoc-mo-ban-18825011707454208.chn",
+      "s": "CafeF",
+      "d": "2027-01-01",
+      "q": "Dự kiến giá bán căn hộ 90-120 triệu đồng/m2, bàn giao vào năm 2027.",
+      "ai": "Gemini Lite"
+     }
+    ]
+   },
+   "tra": "2027-01-01"
   }
  },
  "dien": {
+  "green-paradise": {
+   "density": {
+    "v": 17,
+    "src": [
+     [
+      "CafeF",
+      "https://cafef.vn/dau-an-cua-vinhomes-green-paradise-trong-cuoc-tim-kiem-7-ky-quan-do-thi-tuong-lai-188261126185049539.chn"
+     ]
+    ],
+    "d": "2026-11-26"
+   }
+  },
   "royal-island": {
    "density": {
     "v": 22.5,
@@ -2256,6 +2696,22 @@
      ]
     ],
     "d": "2026-06-06"
+   }
+  },
+  "aqua-city": {
+   "green": {
+    "v": 70,
+    "src": [
+     [
+      "CafeF",
+      "https://cafef.vn/hon-10000-nguoi-do-ve-aqua-city-xem-ca-nhac-tha-dieu-188261226182703718.chn"
+     ],
+     [
+      "tphcm.chinhphu.vn",
+      "https://tphcm.chinhphu.vn/trai-nghiem-aqua-city-hon-500-nha-dau-tu-don-nhan-tin-vui-tu-ket-qua-kinh-doanh-quy-iii-2026-cua-novaland-101261108081850288.htm"
+     ]
+    ],
+    "d": "2026-12-26"
    }
   },
   "starlake": {
@@ -2403,6 +2859,18 @@
     "d": "2026-12-31"
    }
   },
+  "solaria-rise": {
+   "handover": {
+    "v": "quý III/2027",
+    "src": [
+     [
+      "VnExpress",
+      "https://vnexpress.net/nam-long-cat-noc-phan-khu-cao-tang-tai-waterpoint-5129997.html"
+     ]
+    ],
+    "d": "2027-01-01"
+   }
+  },
   "the-aristo": {
    "size": {
     "v": [
@@ -2455,6 +2923,22 @@
  },
  "lech": {},
  "tin_da_xet": {
+  "https://cafef.vn/du-an-du-lich-gan-3700-ty-dong-do-tt-group-cua-bau-hien-dau-tu-tai-quang-tri-co-dien-bien-moi-188270101153854761.chn": "2027-01-01",
+  "https://cafef.vn/tphcm-khoi-dau-nam-moi-voi-20-cong-trinh-du-an-188270101143403469.chn": "2027-01-01",
+  "https://cafef.vn/them-3-du-an-duoc-thao-go-vuong-mac-xem-xet-cap-so-188270101132650429.chn": "2027-01-01",
+  "https://vnexpress.net/du-an-san-van-dong-chi-lang-e-khach-sau-9-lan-dau-gia-5162642.html": "2027-01-01",
+  "https://tuoitre.vn/tphcm-sap-khanh-thanh-khoi-cong-20-du-an-goi-thau-chao-mung-nam-moi-2027-100270101114859534.htm": "2027-01-01",
+  "https://cafef.vn/van-phu-thu-ve-735-ty-dong-tu-chuyen-nhuong-co-phan-tai-cong-ty-tan-phu-chu-dau-tu-du-an-kdt-tan-kien-188270101123726844.chn": "2027-01-01",
+  "https://cafef.vn/10-dau-an-noi-bat-cua-sieu-do-thi-tphcm-nam-2026-188270101084925031.chn": "2027-01-01",
+  "https://cafef.vn/dau-an-ha-tang-giao-thong-tphcm-nam-2026-khoi-cong-dong-tho-loat-sieu-du-an-188270101080016234.chn": "2027-01-01",
+  "https://cafef.vn/tranh-chap-hon-45ha-dat-giua-anh-em-bi-an-giay-cho-dat-nam-1997-188270101081447028.chn": "2027-01-01",
+  "https://cafef.vn/nhom-khach-hang-mat-96-ty-dong-khi-mua-16ha-dat-rung-o-phu-quoc-188270101080318174.chn": "2027-01-01",
+  "https://cafef.vn/sun-group-dang-xay-cong-trinh-58000-ty-dong-rong-hon-50-san-bong-da-nhip-vom-lon-nhat-cua-mai-thep-33000-tan-cao-ngang-toa-nha-20-tang-ben-trong-co-day-chuyen-cong-nghe-tu-mot-nuoc-chau-au-18827010108390764.chn": "2027-01-01",
+  "https://cafef.vn/huy-dong-hon-800-nguoi-thi-cong-xuyen-tet-tai-sieu-cau-vuot-song-hong-16200-ty-dong-do-sun-group-dau-tu-188270101083525634.chn": "2027-01-01",
+  "https://vnexpress.net/cnt-group-gioi-thieu-du-an-can-ho-ven-song-cyra-estero-quy-nhon-5162422.html": "2027-01-01",
+  "https://cafef.vn/sieu-du-an-cocobay-da-nang-co-dien-bien-moi-188261231074030516.chn": "2027-01-01",
+  "https://cafef.vn/du-an-tai-so-6-8-chua-boc-cua-tong-cong-ty-36-duoc-chot-tong-von-dau-tu-hon-5036-ty-dong-188261231074211524.chn": "2027-01-01",
+  "https://tuoitre.vn/ha-tang-chien-luoc-tphcm-chao-2027-ky-cuoi-quyet-hoan-thanh-bo-khung-giao-thong-ket-noi-vung-thong-duong-cho-nhieu-du-an-100261231102626852.htm": "2027-01-01",
   "https://cafef.vn/bat-nguoi-dan-ong-lua-ban-16-ha-dat-rung-o-phu-quoc-chiem-doat-96-ty-dong-188261231194435051.chn": "2027-01-01",
   "https://cafef.vn/cnt-group-to-chuc-thanh-cong-su-kien-gioi-thieu-du-an-cyra-estero-quy-nhon-188261231192203239.chn": "2027-01-01",
   "https://vnexpress.net/ha-noi-de-xuat-them-4-du-an-nha-o-cho-thue-5162332.html": "2027-01-01",
