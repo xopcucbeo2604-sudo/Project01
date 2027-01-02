@@ -1,6 +1,22 @@
 {
- "updated": "2027-01-02T06:50+07:00",
+ "updated": "2027-01-02T17:49+07:00",
  "moi": [
+  {
+   "name": "Mailand Hanoi City",
+   "dev": "",
+   "place": "",
+   "ha": null,
+   "src": [
+    [
+     "Mailand Hanoi City rực sáng pháo hoa đón năm mới",
+     "https://vnexpress.net/mailand-hanoi-city-ruc-sang-phao-hoa-don-nam-moi-5162700.html",
+     "VnExpress",
+     "2027-01-02"
+    ]
+   ],
+   "first": "2027-01-02",
+   "last": "2027-01-02"
+  },
   {
    "name": "Cocobay Đà Nẵng",
    "dev": "",
@@ -3139,6 +3155,13 @@
  },
  "lech": {},
  "tin_da_xet": {
+  "https://cafef.vn/vinfast-chi-12-ty-usd-thau-tom-doanh-nghiep-bat-dong-san-sun-group-hoa-phat-va-phat-dat-cung-gay-chu-y-loat-thuong-vu-lon-trong-nam-2026-188270102113749494.chn": "2027-01-02",
+  "https://cafef.vn/hon-18000-nguoi-thi-cong-cac-du-an-apec-o-phu-quoc-xuyen-tet-188270102122835582.chn": "2027-01-02",
+  "https://vnexpress.net/mailand-hanoi-city-ruc-sang-phao-hoa-don-nam-moi-5162700.html": "2027-01-02",
+  "https://cafef.vn/giao-gan-1ha-dat-phuong-bo-de-cho-nha-minh-dung-de-lam-du-an-nha-o-188270102085416599.chn": "2027-01-02",
+  "https://cafef.vn/imperia-living-duoc-giao-chuyen-muc-dich-su-dung-gan-14ha-dat-de-lam-du-an-song-hong-tower-188270102085314527.chn": "2027-01-02",
+  "https://cafef.vn/chi-tien-mua-biet-thu-dau-gia-nhan-nha-moi-biet-bon-cau-cung-bi-thao-188270102082843949.chn": "2027-01-02",
+  "https://cafef.vn/tphcm-du-kien-khoi-cong-12-du-an-von-hon-38600-ty-dong-dau-nam-moi-2027-188270102074908387.chn": "2027-01-02",
   "https://cafef.vn/du-an-du-lich-gan-3700-ty-dong-do-tt-group-cua-bau-hien-dau-tu-tai-quang-tri-co-dien-bien-moi-188270101153854761.chn": "2027-01-01",
   "https://cafef.vn/tphcm-khoi-dau-nam-moi-voi-20-cong-trinh-du-an-188270101143403469.chn": "2027-01-01",
   "https://cafef.vn/them-3-du-an-duoc-thao-go-vuong-mac-xem-xet-cap-so-188270101132650429.chn": "2027-01-01",
